@@ -44,6 +44,7 @@ export default function EntryPage() {
               {e.subjects.map((s) => <Tag key={s} label={subjectLabel(s)} tone="grey" />)}
             </View>
             {e.body ? <T v="story" style={{ marginTop: 16, fontSize: 17, lineHeight: 28 }}>{e.body}</T> : null}
+            {e.org_id ? <Button title="Suggested by a verified organization" kind="ghost" small icon="bank" onPress={() => router.push(`/orgs/${e.org_id}`)} style={{ alignSelf: 'flex-start', marginTop: 8 }} /> : null}
 
             {alive.length ? (
               <Section title="In your family tree">

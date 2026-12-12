@@ -33,7 +33,7 @@ export default function Archive() {
     <Screen>
       <Header title="Archive" sub="Everything your family has saved." right={canEdit(role) ? <Button title="Add" icon="plus" small onPress={() => router.push('/add')} style={{ paddingHorizontal: 14 }} /> : undefined} />
       <View style={{ flexDirection: 'row', gap: 8, marginBottom: 14, flexWrap: 'wrap' }}>
-        {([['Timeline', 'share', '/timeline', 'Shared by families'], ['Country history', 'globe', '/history', 'Verified by admins'], ['Today in History', 'cal', '/history/today', 'Memorable dates'], ['Oral history', 'mic', '/stories', 'Recorded stories'], ['Hints', 'wand', '/hints', 'Possible relatives']] as const).map(([t, i, href, sub]) => (
+        {([['Timeline', 'share', '/timeline', 'Shared by families'], ['Country history', 'globe', '/history', 'Verified by admins'], ['Today in History', 'cal', '/history/today', 'Memorable dates'], ['Oral history', 'mic', '/stories', 'Recorded stories'], ['Hints', 'wand', '/hints', 'Possible relatives'], ['Organizations', 'bank', '/orgs', 'Company and community history']] as const).map(([t, i, href, sub]) => (
           <Card key={href} onPress={() => router.push(href)} style={{ flexGrow: 1, flexBasis: 150, paddingVertical: 10, paddingHorizontal: 12 }} accessibilityLabel={t}>
             <Row gap={10}><Icon name={i} color={color.emerald} /><View><T v="h3" style={{ fontSize: 14 }}>{t}</T><T v="caption">{sub}</T></View></Row>
           </Card>
