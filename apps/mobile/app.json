@@ -39,6 +39,12 @@
           "cameraPermission": "Nexuss uses the camera so you can photograph old family pictures and documents.",
           "microphonePermission": false
         }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#0E793C"
+        }
       ]
     ],
     "scheme": "nexuss",

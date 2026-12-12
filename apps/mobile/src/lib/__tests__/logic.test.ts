@@ -4,6 +4,10 @@ import { relationshipProblem, siblingsOf, connected } from '../family';
 import { layoutTree } from '../treeLayout';
 import { enqueue, mergeRows, pendingIds, newestStamp, isNetworkError } from '../syncCore';
 import type { Relationship, Person } from '../types';
+import { hideLivingNames } from '../privacy';
+import { aliveIn, familyDatesOn } from '../familyDates';
+import { matchEntry } from '../historyFilter';
+import { SAMPLE_HISTORY } from '../sampleHistory';
 
 const rel = (id: string, kind: 'parent' | 'spouse', a: string, b: string, deleted = false): Relationship => ({
   id, kind, person_a: a, person_b: b, tree_id: 't', created_by: null, updated_at: '2026-01-01', deleted_at: deleted ? '2026-01-02' : null,
@@ -108,5 +112,39 @@ describe('sync rules', () => {
     expect(newestStamp(null, [{ updated_at: '2026-01-02' }, { updated_at: '2026-01-05' }])).toBe('2026-01-05');
     expect(isNetworkError(new TypeError('Network request failed'))).toBe(true);
     expect(isNetworkError({ message: 'new row violates row-level security policy' })).toBe(false);
+  });
+});
+
+describe('privacy', () => {
+  const ppl = [
+    { given_name: 'Adaeze', family_name: 'Okafor', is_living: true, other_names: null },
+    { given_name: 'Lawrence', family_name: 'Okafor', is_living: false, other_names: null },
+    { given_name: 'Obi', family_name: 'Okafor', is_living: true, other_names: null },
+  ];
+  it('replaces living names with initials and keeps the dead', () => {
+    expect(hideLivingNames('Adaeze Okafor walked with Lawrence Okafor and Obi.', ppl)).toBe('A. O. walked with Lawrence Okafor and O. O..');
+  });
+  it('does not touch words that merely contain a name', () => {
+    expect(hideLivingNames('Obinna came, not Obi.', ppl)).toBe('Obinna came, not O. O..');
+  });
+  it('keeps family names on their own', () => expect(hideLivingNames('The Okafor family', ppl)).toBe('The Okafor family'));
+});
+
+describe('memorable dates', () => {
+  const p = (given: string, birth: string | null, death: string | null, living: boolean) =>
+    ({ id: given, given_name: given, family_name: 'Okafor', birth_date: birth, death_date: death, is_living: living, deleted_at: null }) as unknown as Person;
+  const fam = [p('Lawrence', '1931-01-15', '2004-06', false), p('Adaeze', '1988-05-21', null, true), p('Grace', '1936', '2011', false)];
+  it('finds family births and deaths on a day', () => {
+    expect(familyDatesOn(1, 15, fam).map((f) => f.person.given_name)).toEqual(['Lawrence']);
+    expect(familyDatesOn(6, 1, fam)).toEqual([]); // month-only death dates never match a day
+  });
+  it('knows who was alive in a year', () => {
+    expect(aliveIn(1970, fam).map((x) => x.given_name)).toEqual(['Lawrence', 'Grace']);
+    expect(aliveIn(2010, fam).map((x) => x.given_name)).toEqual(['Adaeze', 'Grace']);
+  });
+  it('filters entries by subject, year range and day', () => {
+    expect(SAMPLE_HISTORY.filter((e) => matchEntry(e, { month: 1, day: 15 })).length).toBe(4);
+    expect(SAMPLE_HISTORY.filter((e) => matchEntry(e, { subject: 'war', from: 1960, to: 1970 })).map((e) => e.year)).toEqual([1967, 1967, 1970]);
+    expect(SAMPLE_HISTORY.filter((e) => matchEntry(e, { q: 'abuja' })).length).toBe(2);
   });
 });

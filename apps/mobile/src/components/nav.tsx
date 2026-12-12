@@ -13,6 +13,12 @@ export const TABS: { href: '/' | '/tree' | '/archive' | '/you'; label: string; i
   { href: '/you', label: 'You', icon: 'user' },
 ];
 
+const EXTRA: { href: '/timeline' | '/history' | '/admin'; label: string; icon: IconName; admin?: boolean }[] = [
+  { href: '/timeline', label: 'Timeline', icon: 'share' },
+  { href: '/history', label: 'Country history', icon: 'globe' },
+  { href: '/admin', label: 'Review queue', icon: 'shield', admin: true },
+];
+
 const isActive = (path: string, href: string) => (href === '/' ? path === '/' : path.startsWith(href));
 
 export function Logo({ size = 28, withName = true }: { size?: number; withName?: boolean }) {
@@ -57,6 +63,7 @@ export function Sidebar() {
   const path = usePathname();
   const treeName = useStore((s) => s.treeName);
   const mode = useStore((s) => s.mode);
+  const isAdmin = useStore((s) => s.isAdmin);
   return (
     <View style={{ width: 248, backgroundColor: color.white, borderRightWidth: 1, borderRightColor: color.line, paddingVertical: 22, paddingHorizontal: 14 }}>
       <View style={{ paddingHorizontal: 8, marginBottom: 22 }}><Logo size={30} /></View>
@@ -65,7 +72,7 @@ export function Sidebar() {
         <Icon name="plus" size={18} color={color.white} />
         <Text style={{ fontFamily: font.semibold, fontSize: 15, color: color.white }}>Add</Text>
       </Pressable>
-      {TABS.map((t) => {
+      {[...TABS.slice(0, 3), ...EXTRA.filter((e) => !e.admin || isAdmin), TABS[3]].map((t) => {
         const on = isActive(path, t.href) || (t.href === '/tree' && path.startsWith('/person'));
         return (
           <Pressable key={t.href} accessibilityRole="link" accessibilityState={{ selected: on }} onPress={() => router.navigate(t.href)}

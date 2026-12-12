@@ -29,6 +29,19 @@ This repository holds the app (iOS, Android and web from one codebase) and its S
 | Photos | Choose or take a photo, caption it, date it and tag who is in it. Set a profile photo. Attach photos to stories and documents. A gallery for the whole family. |
 | Offline photos | Photos are copied into the app first and uploaded when online; the app shows how many are waiting. On the web, photos need a connection. |
 
+### Milestone 3: public Timeline, Country history and Memorable Dates
+
+| Area | What works |
+| --- | --- |
+| Public Timeline | Share any story, milestone or document publicly. Names of living relatives are replaced with initials, always. Choose whether to show your name and allow comments, and link the post to a verified event from the same year. Others react, comment and report. Authors unshare any time. |
+| Country history | Verified entries in seven categories (News, Dates, Events, Milestones, Government, Politics, People), a featured entry, and "who in your tree was alive then". |
+| Memorable Dates | Fourteen subjects (Education, Politics, Health, Military, War, Heroes & Heroines, Tourism, Literature, Culture, Security, Big News, Sports, Economy, Science & Tech). Search by words, year range, subject and category. |
+| Today in History | Every day's verified dates, plus births and deaths in your own tree on that day. On phones, an optional daily message at a time you choose, for the subjects you follow. |
+| Contributions | Anyone signed in suggests an entry with at least one source. It stays private until an admin approves it. Admins can ask for changes with a note; the contributor edits and resubmits. |
+| Admin | Review queue with a checklist, approve, ask for changes or decline, feature on Country history, post entries directly, and act on reports. Make someone an admin by adding their user id to `app_admins` in Supabase. |
+
+The history entries in the demo are sample content. Check each against a primary source before launch.
+
 Files are stored in a private Supabase Storage bucket, `media`, under `<tree id>/<media id>.<ext>`. Only members of that tree can open them, through links that expire after an hour.
 
 ## Layout

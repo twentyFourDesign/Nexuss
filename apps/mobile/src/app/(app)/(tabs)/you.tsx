@@ -46,6 +46,8 @@ export default function You() {
         <Card style={{ paddingVertical: 4 }}>
           <ListRow icon="users" title={treeName} sub={`${people.length} people · ${records.length} records · ${members.length} ${members.length === 1 ? 'member' : 'members'} · you are ${ROLE[role].toLowerCase()}`} onPress={() => router.push('/circle')} />
           <ListRow icon="image" title="Photos" sub="Every photo in this family archive" onPress={() => router.push('/gallery')} />
+          <ListRow icon="bell" title="Today in History" sub="Daily memorable dates" onPress={() => router.push('/settings/notifications')} />
+          {st.isAdmin ? <ListRow icon="shield" title="Review queue" sub="Nexuss admin" onPress={() => router.push('/admin')} /> : null}
           {mode === 'cloud' ? <ListRow icon="plus" title="Join another family tree" sub="Enter a code a relative sent you" onPress={() => router.push('/join')} /> : null}
         </Card>
       </Section>
