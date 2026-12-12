@@ -3,7 +3,8 @@ import { router } from 'expo-router';
 import { useEffect, useState } from 'react';
 import { Pressable, Share, View } from 'react-native';
 import { ConfirmDelete } from '../../components/forms';
-import { Banner, Button, Card, Chips, Field, Header, ListRow, Row, Screen, Section, T, Tag } from '../../components/ui';
+import { Banner, Button, Card, Chips, Field, Header, ListRow, Row, Screen, Section, T, Tag, Toggle } from '../../components/ui';
+import { getDiscovery, setDiscovery } from '../../lib/hints';
 import { createInvite, inviteMessage, listInvites, removeMember, revokeInvite, setMemberRole, type Invite } from '../../lib/circle';
 import { useStore } from '../../lib/store';
 import type { Role } from '../../lib/types';
@@ -28,6 +29,8 @@ export default function Circle() {
   const [copied, setCopied] = useState(false);
   const [editing, setEditing] = useState<string | null>(null);
 
+  const [discover, setDiscover] = useState(false);
+  useEffect(() => { if (cloud && owner) getDiscovery().then(setDiscover).catch(() => {}); }, [cloud, owner]);
   const load = () => { if (cloud && owner) listInvites().then(setInvites).catch((e) => setErr(e.message)); };
   useEffect(load, [cloud, owner]);
 
@@ -91,6 +94,16 @@ export default function Circle() {
           })}
         </Card>
       </Section>
+
+      {owner && cloud ? (
+        <Section title="Hints from other families">
+          <Card>
+            <Toggle label="Let other families find our ancestors" sub="Only people who have died are shown, with names, years and places. Living people never are." value={discover}
+              onChange={(v) => act(async () => { await setDiscovery(v); setDiscover(v); })} />
+            <T v="caption" style={{ marginTop: 8 }}>Turn this on to receive matches too: families find each other only when both allow it.</T>
+          </Card>
+        </Section>
+      ) : null}
 
       {owner && invites.length ? (
         <Section title="Codes not used yet">

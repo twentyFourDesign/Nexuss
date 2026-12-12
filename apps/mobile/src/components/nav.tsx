@@ -13,9 +13,11 @@ export const TABS: { href: '/' | '/tree' | '/archive' | '/you'; label: string; i
   { href: '/you', label: 'You', icon: 'user' },
 ];
 
-const EXTRA: { href: '/timeline' | '/history' | '/admin'; label: string; icon: IconName; admin?: boolean }[] = [
+const EXTRA: { href: '/timeline' | '/history' | '/admin' | '/stories' | '/hints'; label: string; icon: IconName; admin?: boolean }[] = [
   { href: '/timeline', label: 'Timeline', icon: 'share' },
   { href: '/history', label: 'Country history', icon: 'globe' },
+  { href: '/stories', label: 'Oral history', icon: 'mic' },
+  { href: '/hints', label: 'Hints', icon: 'wand' },
   { href: '/admin', label: 'Review queue', icon: 'shield', admin: true },
 ];
 

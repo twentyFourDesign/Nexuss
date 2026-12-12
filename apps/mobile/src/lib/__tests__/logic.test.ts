@@ -148,3 +148,18 @@ describe('memorable dates', () => {
     expect(SAMPLE_HISTORY.filter((e) => matchEntry(e, { q: 'abuja' })).length).toBe(2);
   });
 });
+
+describe('history hints', () => {
+  const person = (id: string, given: string, birth: string, place: string | null, death: string | null, living: boolean) =>
+    ({ id, given_name: given, family_name: 'Okafor', birth_date: birth, birth_place: place, death_date: death, death_place: null, is_living: living, deleted_at: null }) as unknown as Person;
+  it('prefers events in their own town, within their lifetime', async () => {
+    const { historyHints } = await import('../hintRules');
+    const fam = [person('l', 'Lawrence', '1931', 'Lagos', '2004', false), person('a', 'Adaeze', '1988', 'Lagos', null, true)];
+    const hints = historyHints(fam, SAMPLE_HISTORY, 2);
+    const law = hints.filter((h) => h.person.id === 'l');
+    expect(law[0].entry.place).toBe('Lagos');
+    expect(law.every((h) => (h.entry.year ?? 0) >= 1931 && (h.entry.year ?? 0) <= 2004)).toBe(true);
+    expect(hints.filter((h) => h.person.id === 'a').every((h) => (h.entry.year ?? 0) >= 1988)).toBe(true);
+    expect(hints.some((h) => h.entry.recurring)).toBe(false);
+  });
+});

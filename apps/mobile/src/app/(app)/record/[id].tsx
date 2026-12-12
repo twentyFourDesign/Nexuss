@@ -1,6 +1,7 @@
 import { router, useLocalSearchParams } from 'expo-router';
 import { Pressable, View } from 'react-native';
 import { KIND_LABEL } from '../../../components/RecordCard';
+import { AudioPlayer } from '../../../components/audio';
 import { AddPhotoButtons, PersonAvatar, PhotoGrid } from '../../../components/media';
 import { Button, Card, Empty, Header, Row, Screen, Serif, T } from '../../../components/ui';
 import { formatDate } from '../../../lib/dates';
@@ -12,7 +13,9 @@ export default function RecordPage() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const { records, people, role, members } = useStore();
   const r = records[id];
-  const photos = useMedia().filter((m) => m.record_id === id && m.kind === 'photo');
+  const attached = useMedia().filter((m) => m.record_id === id);
+  const photos = attached.filter((m) => m.kind === 'photo');
+  const audio = attached.filter((m) => m.kind === 'audio');
   if (!r || r.deleted_at) {
     return <Screen><Empty icon="book" title="This record was deleted" body="Someone in your family circle may have removed it." action="Go to the archive" onAction={() => router.replace('/archive')} /></Screen>;
   }
@@ -25,7 +28,8 @@ export default function RecordPage() {
       <Header back="Back" title="" />
       <T v="eyebrow">{KIND_LABEL[r.kind]}{meta ? ` · ${meta}` : ''}</T>
       <Serif size={26} style={{ marginTop: 6, marginBottom: 14 }}>{r.title}</Serif>
-      {r.body ? <T v="story" style={{ fontSize: 17, lineHeight: 28 }}>{r.body}</T> : <T v="muted">No text yet.</T>}
+      {audio.map((a) => <View key={a.id} style={{ marginBottom: 14 }}><AudioPlayer media={a} />{a.language ? <T v="caption" style={{ marginTop: 4 }}>{a.language}</T> : null}</View>)}
+      {r.body ? <T v="story" style={{ fontSize: 17, lineHeight: 28 }}>{r.body}</T> : audio.length ? null : <T v="muted">No text yet.</T>}
       {who.length ? (
         <Card style={{ marginTop: 22 }}>
           <T v="label" style={{ marginBottom: 6 }}>In this {KIND_LABEL[r.kind].toLowerCase()}</T>

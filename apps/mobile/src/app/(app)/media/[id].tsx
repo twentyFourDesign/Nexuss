@@ -2,6 +2,7 @@ import { router, useLocalSearchParams } from 'expo-router';
 import { useState } from 'react';
 import { View } from 'react-native';
 import { ConfirmDelete, DateField, PeoplePicker } from '../../../components/forms';
+import { AudioPlayer } from '../../../components/audio';
 import { Photo } from '../../../components/media';
 import { Button, Card, Empty, Field, Header, ListRow, Screen, T } from '../../../components/ui';
 import { formatDate } from '../../../lib/dates';
@@ -35,7 +36,7 @@ export default function MediaPage() {
   return (
     <Screen footer={editing ? <Button title="Save" onPress={save} /> : undefined}>
       <Header back="Back" title={m.caption || 'Photo'} sub={[formatDate(m.taken_date), waiting ? 'Waiting to upload' : null].filter(Boolean).join(' · ') || undefined} />
-      <Photo media={m} contentFit="contain" style={{ width: '100%', aspectRatio: m.width && m.height ? Math.max(0.6, Math.min(1.8, m.width / m.height)) : 4 / 3, borderRadius: 12 }} />
+      {m.kind === 'audio' ? <AudioPlayer media={m} /> : <Photo media={m} contentFit="contain" style={{ width: '100%', aspectRatio: m.width && m.height ? Math.max(0.6, Math.min(1.8, m.width / m.height)) : 4 / 3, borderRadius: 12 }} />}
       {editing ? (
         <View style={{ marginTop: 16 }}>
           <Field label="Caption" value={caption} onChangeText={setCaption} placeholder="Grandma at her wedding, Aba" maxLength={500} />
