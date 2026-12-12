@@ -1,102 +1,766 @@
 {
-  "wtl": { "title": "Timeline of Nigerian history (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Nigerian_history" },
-  "uca": { "title": "Nigeria (1960–present), Dynamic Analysis of Dispute Management Project, University of Central Arkansas", "url": "https://uca.edu/politicalscience/dadm-project/sub-saharan-africa-region/nigeria-1960-present/" },
-  "hosage": { "title": "List of Nigerian heads of state by age (Wikipedia)", "url": "https://en.wikipedia.org/wiki/List_of_Nigerian_heads_of_state_by_age" },
-  "hos": { "title": "List of heads of state of Nigeria (Wikipedia)", "url": "https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Nigeria" },
-  "presidents": { "title": "List of presidents of Nigeria (Wikipedia)", "url": "https://en.wikipedia.org/wiki/List_of_presidents_of_Nigeria" },
-  "states": { "title": "List of Nigerian states by date of statehood (Wikipedia)", "url": "https://en.wikipedia.org/wiki/List_of_Nigerian_states_by_date_of_statehood" },
-  "bdstates": { "title": "Full list: 36 Nigerian states, their dates of creation (BusinessDay)", "url": "https://businessday.ng/news/article/full-list-36-nigerian-states-their-dates-of-creation-and-how-they-were-created" },
-  "legitstates": { "title": "States creation in Nigeria and their creators (Legit.ng)", "url": "https://www.legit.ng/ask-legit/guides/1096789-states-creation-nigeria-creators/" },
-  "nggov": { "title": "History of Nigeria (Federal Government of Nigeria)", "url": "https://nigeria.gov.ng/?p=2563" },
-  "cbnhist": { "title": "History of Nigerian Currency (Central Bank of Nigeria)", "url": "https://www.cbn.gov.ng/currency/historycur.html" },
-  "cbnhist2": { "title": "Currency history (Central Bank of Nigeria)", "url": "https://cbn.gov.ng/Currency/history.asp" },
-  "naira": { "title": "Nigerian naira (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Nigerian_naira" },
-  "ui": { "title": "University of Ibadan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/University_of_Ibadan" },
-  "uibp": { "title": "University of Ibadan (BlackPast)", "url": "https://blackpast.org/gah/university-ibadan-founded-1948" },
-  "unn": { "title": "University of Nigeria (Wikipedia)", "url": "https://en.wikipedia.org/wiki/University_of_Nigeria" },
-  "unnsun": { "title": "5 oldest universities in Nigeria (The Sun)", "url": "https://thesun.ng/5-oldest-universities-in-nigeria/" },
-  "unsc160": { "title": "United Nations Security Council Resolution 160 (Wikipedia)", "url": "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_160" },
-  "unlib": { "title": "Security Council resolution on admission of Nigeria (UN Digital Library)", "url": "https://digitallibrary.un.org/record/620465" },
-  "festac": { "title": "FESTAC 77 (Wikipedia)", "url": "https://en.wikipedia.org/wiki/FESTAC_77" },
-  "apter": { "title": "Andrew Apter on FESTAC '77 (UCLA History)", "url": "https://history.ucla.edu/wp-content/uploads/2023/09/Apter_Festac_77_ore.pdf" },
-  "y1977": { "title": "1977 in Nigeria (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1977_in_Nigeria" },
-  "nobel86": { "title": "1986 Nobel Prize in Literature (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1986_Nobel_Prize_in_Literature" },
-  "nobelorg": { "title": "The Nobel Prize in Literature 1986 (NobelPrize.org)", "url": "https://www.nobelprize.org/prizes/literature/1986/summary/" },
-  "nobelsoy": { "title": "Wole Soyinka: facts (NobelPrize.org)", "url": "https://www.nobelprize.org/laureate/663" },
-  "nobelbanquet": { "title": "Nobel Prizes 1986: Soyinka's banquet speech, 10 December 1986 (NobelPrize.org)", "url": "https://www.nobelprize.org/page/5/?np-year=1986" },
-  "soyinka": { "title": "Wole Soyinka (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Wole_Soyinka" },
-  "awo": { "title": "Obafemi Awolowo (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Obafemi_Awolowo" },
-  "cbnawo": { "title": "Chief Obafemi Awolowo (1909–1987) (Central Bank of Nigeria)", "url": "https://www.cbn.gov.ng/currency/Biodata/Awolowo.html" },
-  "bpawo": { "title": "Awolowo, Obafemi (BlackPast)", "url": "https://blackpast.org/gah/awolowo-obafemi-1909-1985" },
-  "macaulay": { "title": "Herbert Macaulay (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Herbert_Macaulay" },
-  "legitnat": { "title": "Top 10 Nigerian nationalists (Legit.ng)", "url": "https://www.legit.ng/1204581-10-full-names-nigerian-nationalists.html" },
-  "withinng": { "title": "Profiles of national heroes named in the 65th Independence speech (Within Nigeria)", "url": "https://www.withinnigeria.com/2025/10/03/obafemi-awolowo-ahmadu-bello-nnamdi-azikiwe-profiles-of-national-heroes-highlighted-by-president-bola-tinubu-at-his-65th-independence-anniversary-speech/" },
-  "cableind": { "title": "Nigeria is 60: those whose labour led to independence (TheCable)", "url": "https://www.thecable.ng/nigeria-is-60-here-are-those-whose-labour-led-to-independence" },
-  "fela": { "title": "Fela Kuti (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Fela_Kuti" },
-  "felacom": { "title": "1938: Fela is born (felakuti.com)", "url": "https://felakuti.com/story/1938" },
-  "felabp": { "title": "Kuti, Fela (1938–1997) (BlackPast)", "url": "https://blackpast.org/gah/kuti-fela-1938-1997" },
-  "achebeasc": { "title": "Chinua Achebe (African Studies Centre Leiden)", "url": "https://www.ascleiden.nl/content/library-weekly/chinua-achebe" },
-  "achebecc": { "title": "Throwback Thursday: Chinua Achebe (Culture Custodian)", "url": "https://culturecustodian.com/throwback-thursday-chinua-achebe" },
-  "enahoro": { "title": "Anthony Enahoro (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Anthony_Enahoro" },
-  "enahorovg": { "title": "Elder statesman Enahoro dies at 87 (Vanguard)", "url": "https://www.vanguardngr.com/?p=119104" },
-  "ekpo": { "title": "Margaret Ekpo (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Margaret_Ekpo" },
-  "kudirat": { "title": "Kudirat Abiola (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kudirat_Abiola" },
-  "amnesty96": { "title": "Urgent Action UA 138/96, Nigeria (Amnesty International)", "url": "https://www.amnesty.org/ar/documents/AFR44/009/1996/en/" },
-  "mko": { "title": "Moshood Abiola (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Moshood_Abiola" },
-  "osgf": { "title": "Profiles of the National Awardees (Office of the Secretary to the Government of the Federation)", "url": "https://osgf.gov.ng/storage/app/media/pdf/Profiles%20of%20the%20National%20Awardees.pdf" },
-  "ganisr": { "title": "June 12: tribute to the heroes of hope '93 (Sahara Reporters)", "url": "https://saharareporters.com/2021/06/12/june-12-tribute-heroes-hope-93" },
-  "ganigd": { "title": "Heroes and villains of June 12 (The Guardian Nigeria)", "url": "https://guardian.ng/?p=946422" },
-  "emecheta": { "title": "Buchi Emecheta (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Buchi_Emecheta" },
-  "caine": { "title": "Tribute to Buchi Emecheta, 1944–2017 (Caine Prize)", "url": "https://caineprize.com/blog/2017/1/27/tribute-to-buchi-emecheta-1944-2017" },
-  "orlando": { "title": "Buchi Emecheta (Orlando, Cambridge University Press)", "url": "https://orlando.cambridge.org/index.php/profiles/emecbu" },
-  "nwapaasc": { "title": "Flora Nwapa (African Studies Centre Leiden)", "url": "https://www.ascleiden.nl/content/library-weekly/flora-nwapa" },
-  "upennwomen": { "title": "A Celebration of Women Writers: Nigeria (University of Pennsylvania)", "url": "https://digital.library.upenn.edu/women/_generate/NIGERIA.html" },
-  "okri": { "title": "Ben Okri wins the Booker Prize for The Famished Road (South African History Online)", "url": "https://sahistory.org.za/node/92741" },
-  "ojukwu": { "title": "Chukwuemeka Odumegwu Ojukwu (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Chukwuemeka_Odumegwu_Ojukwu" },
-  "ojukwubm": { "title": "Ikemba Chukwuemeka Odumegwu Ojukwu (British Museum)", "url": "https://www.britishmuseum.org/collection/term/BIOG213720" },
-  "sarowiwa": { "title": "Ken Saro-Wiwa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ken_Saro-Wiwa" },
-  "sarowiwasa": { "title": "Kenule Beeson Saro-Wiwa (South African History Online)", "url": "https://www.sahistory.org.za/people/kenule-beeson-saro-wiwa" },
-  "abuja": { "title": "Abuja (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Abuja" },
-  "abujalegit": { "title": "Why and how Nigeria's capital was moved from Lagos to Abuja (Legit.ng)", "url": "https://www.legit.ng/people/1472577-why-how-nigerias-capital-moved-lagos-abuja-31-years-ago" },
-  "e1993": { "title": "1993 Nigerian presidential election (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1993_Nigerian_presidential_election" },
-  "pulse93": { "title": "June 12 annulment: what happened? (Pulse Nigeria)", "url": "https://www.pulse.ng/story/june-12-1993-election-annulment-2025060506325055366" },
-  "gs93": { "title": "The Abortive Third Republic (GlobalSecurity.org)", "url": "https://www.globalsecurity.org/military/world/nigeria/history-05.htm" },
-  "thisday93": { "title": "June 12: twenty-three years after (ThisDay)", "url": "https://thisdaylive.com/index.php/2016/06/12/june-12-twenty-three-years-after" },
-  "democ": { "title": "Democracy Day (Nigeria) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Democracy_Day_(Nigeria)" },
-  "statehouse18": { "title": "President Buhari declares June 12 the new Democracy Day (State House)", "url": "https://statehouse.gov.ng/president-buhari-declares-june-12-the-new-democracy-day/" },
-  "afrd": { "title": "Armed Forces Remembrance Day (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Armed_Forces_Remembrance_Day" },
-  "afrdtd": { "title": "AFRD: honouring fallen heroes (ThisDay)", "url": "https://www.thisdaylive.com/2025/01/20/afrd-reaffirming-nigerias-commitment-to-upholding-the-dignity-of-fallen-heroes-support-for-armed-forces/" },
-  "oly96": { "title": "Nigeria at the 1996 Summer Olympics (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Nigeria_at_the_1996_Summer_Olympics" },
-  "olyfb": { "title": "When Nigeria's Super Eagles stunned the world (Olympics.com)", "url": "https://olympics.com/en/news/when-nigerias-super-eagles-stunned-the-world" },
-  "olyaj": { "title": "Ajunwa's leap of faith stuns Atlanta (Olympics.com)", "url": "https://olympics.com/en/news/ajunwa-s-leap-of-faith-stuns-atlanta" },
-  "guard96": { "title": "NSC celebrates Nigeria's Atlanta '96 gold medals (The Guardian Nigeria)", "url": "https://guardian.ng/sport/nsc-celebrates-29th-year-of-nigerias-historic-atlanta-96-gold-medals/" },
-  "afcon80": { "title": "1980 African Cup of Nations final (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1980_African_Cup_of_Nations_final" },
-  "v11": { "title": "Nigeria v Algeria, 22 March 1980 (11v11)", "url": "https://www.11v11.com/matches/nigeria-v-algeria-22-march-1980-235793" },
-  "afcon94": { "title": "1994 African Cup of Nations final (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1994_African_Cup_of_Nations_final" },
-  "afcon13": { "title": "2013 Africa Cup of Nations final (Wikipedia)", "url": "https://en.wikipedia.org/wiki/2013_Africa_Cup_of_Nations_final" },
-  "aj13": { "title": "Nigeria triumphs at Africa Cup of Nations (Al Jazeera)", "url": "https://www.aljazeera.com/sports/2013/2/11/nigeria-triumphs-at-africa-cup-of-nations" },
-  "ebola": { "title": "Ebola in Nigeria (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ebola_in_Nigeria" },
-  "fmino20oct": { "title": "20th October in Nigeria's history (Federal Ministry of Information)", "url": "https://fmino.gov.ng/20th-october-nigerias-history/" },
-  "timeebola": { "title": "Nigeria is Ebola-free (TIME)", "url": "https://time.com/3522984/ebola-nigeria-who/" },
-  "guardebola": { "title": "How Nigeria dealt with Ebola virus outbreak (The Guardian Nigeria)", "url": "https://guardian.ng/?p=1117962" },
-  "cablesawyer": { "title": "This day last year, Sawyer brought Ebola to Nigeria (TheCable)", "url": "https://www.thecable.ng/file-day-last-year-patrick-sawyer-brought-ebola-nigeria" },
-  "whong20": { "title": "WHO Nigeria annual report 2020 (World Health Organization)", "url": "https://www.afro.who.int/sites/default/files/2021-06/2020_WHO%20Nigeria%20Annual%20report_%2021_06_2021.pdf" },
-  "pmccovid": { "title": "Viral disease outbreaks in Nigeria (PubMed Central)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10406064" },
-  "osununesco": { "title": "Decision 29 COM 8B.23: Osun-Osogbo Sacred Grove (UNESCO)", "url": "https://whc.unesco.org/en/decisions/486" },
-  "osuncmp": { "title": "Osun-Osogbo Sacred Grove conservation management plan (UNESCO)", "url": "https://whc.unesco.org/document/224879" },
-  "whlist": { "title": "List of World Heritage Sites in Nigeria (Wikipedia)", "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Nigeria" },
-  "sukurunesco": { "title": "Decision 23 COM VIII.C.1: Sukur Cultural Landscape (UNESCO)", "url": "https://whc.unesco.org/en/decisions/?id_decision=2625" },
-  "lekki": { "title": "2020 Lekki shooting (Wikipedia)", "url": "https://en.wikipedia.org/wiki/2020_Lekki_shooting" },
-  "techcabal": { "title": "#EndSARS: updates since October 20 (TechCabal)", "url": "https://techcabal.com/2020/11/26/endsars_updates_since_october_20/" },
-  "e2023": { "title": "2023 Nigerian presidential election (Wikipedia)", "url": "https://en.wikipedia.org/wiki/2023_Nigerian_presidential_election" },
-  "abc23": { "title": "Bola Tinubu declared winner (ABC News)", "url": "https://www.goodmorningamerica.com/news/story/nigeria-presidential-election-2023-bola-tinubu-declared-winner-97543621" },
-  "aj23": { "title": "Nigeria 2023 election: Bola Tinubu declared winner (Al Jazeera)", "url": "https://www.aljazeera.com/news/liveblog/2023/3/1/nigeria-election-results-live-tinubu-declared-winner" },
-  "monitor": { "title": "Key dates in Nigeria's recent history (Monitor)", "url": "https://www.monitor.co.ug/uganda/news/key-dates-in-nigeria-s-recent-history-4137186" },
-  "buharish": { "title": "President Tinubu announces President Buhari's passing (State House)", "url": "https://statehouse.gov.ng/?p=56024" },
-  "buharipbs": { "title": "Former Nigerian President Buhari dies at 82 (PBS NewsHour / AP)", "url": "https://www.pbs.org/newshour/world/former-nigerian-president-buhari-twice-leader-of-africas-most-populous-nation-dies-at-82" },
-  "chibok": { "title": "Chibok schoolgirls kidnapping (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Chibok_schoolgirls_kidnapping" },
-  "refworld": { "title": "Country Reports on Human Rights Practices 2014: Nigeria (Refworld)", "url": "https://www.refworld.org/reference/annualreport/usdos/2015/105514" },
-  "danasr": { "title": "10 air crashes that shook Nigeria (Sahara Reporters)", "url": "https://saharareporters.com/2019/06/14/10-air-crashes-shook-nigeria" },
-  "foxdana": { "title": "Recent major airplane crashes in Nigeria (Fox News / AP)", "url": "https://www.foxnews.com/world/recent-major-airplane-crashes-in-nigeria.amp" },
-  "armoury": { "title": "2002 Lagos armoury explosion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/2002_Lagos_armoury_explosion" }
+  "wtl": {
+    "title": "Timeline of Nigerian history (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Timeline_of_Nigerian_history"
+  },
+  "uca": {
+    "title": "Nigeria (1960–present), Dynamic Analysis of Dispute Management Project, University of Central Arkansas",
+    "url": "https://uca.edu/politicalscience/dadm-project/sub-saharan-africa-region/nigeria-1960-present/"
+  },
+  "hosage": {
+    "title": "List of Nigerian heads of state by age (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/List_of_Nigerian_heads_of_state_by_age"
+  },
+  "hos": {
+    "title": "List of heads of state of Nigeria (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Nigeria"
+  },
+  "presidents": {
+    "title": "List of presidents of Nigeria (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/List_of_presidents_of_Nigeria"
+  },
+  "states": {
+    "title": "List of Nigerian states by date of statehood (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/List_of_Nigerian_states_by_date_of_statehood"
+  },
+  "bdstates": {
+    "title": "Full list: 36 Nigerian states, their dates of creation (BusinessDay)",
+    "url": "https://businessday.ng/news/article/full-list-36-nigerian-states-their-dates-of-creation-and-how-they-were-created"
+  },
+  "legitstates": {
+    "title": "States creation in Nigeria and their creators (Legit.ng)",
+    "url": "https://www.legit.ng/ask-legit/guides/1096789-states-creation-nigeria-creators/"
+  },
+  "nggov": {
+    "title": "History of Nigeria (Federal Government of Nigeria)",
+    "url": "https://nigeria.gov.ng/?p=2563"
+  },
+  "cbnhist": {
+    "title": "History of Nigerian Currency (Central Bank of Nigeria)",
+    "url": "https://www.cbn.gov.ng/currency/historycur.html"
+  },
+  "cbnhist2": {
+    "title": "Currency history (Central Bank of Nigeria)",
+    "url": "https://cbn.gov.ng/Currency/history.asp"
+  },
+  "naira": {
+    "title": "Nigerian naira (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Nigerian_naira"
+  },
+  "ui": {
+    "title": "University of Ibadan (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/University_of_Ibadan"
+  },
+  "uibp": {
+    "title": "University of Ibadan (BlackPast)",
+    "url": "https://blackpast.org/gah/university-ibadan-founded-1948"
+  },
+  "unn": {
+    "title": "University of Nigeria (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/University_of_Nigeria"
+  },
+  "unnsun": {
+    "title": "5 oldest universities in Nigeria (The Sun)",
+    "url": "https://thesun.ng/5-oldest-universities-in-nigeria/"
+  },
+  "unsc160": {
+    "title": "United Nations Security Council Resolution 160 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_160"
+  },
+  "unlib": {
+    "title": "Security Council resolution on admission of Nigeria (UN Digital Library)",
+    "url": "https://digitallibrary.un.org/record/620465"
+  },
+  "festac": {
+    "title": "FESTAC 77 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/FESTAC_77"
+  },
+  "apter": {
+    "title": "Andrew Apter on FESTAC '77 (UCLA History)",
+    "url": "https://history.ucla.edu/wp-content/uploads/2023/09/Apter_Festac_77_ore.pdf"
+  },
+  "y1977": {
+    "title": "1977 in Nigeria (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/1977_in_Nigeria"
+  },
+  "nobel86": {
+    "title": "1986 Nobel Prize in Literature (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/1986_Nobel_Prize_in_Literature"
+  },
+  "nobelorg": {
+    "title": "The Nobel Prize in Literature 1986 (NobelPrize.org)",
+    "url": "https://www.nobelprize.org/prizes/literature/1986/summary/"
+  },
+  "nobelsoy": {
+    "title": "Wole Soyinka: facts (NobelPrize.org)",
+    "url": "https://www.nobelprize.org/laureate/663"
+  },
+  "nobelbanquet": {
+    "title": "Nobel Prizes 1986: Soyinka's banquet speech, 10 December 1986 (NobelPrize.org)",
+    "url": "https://www.nobelprize.org/page/5/?np-year=1986"
+  },
+  "soyinka": {
+    "title": "Wole Soyinka (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Wole_Soyinka"
+  },
+  "awo": {
+    "title": "Obafemi Awolowo (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Obafemi_Awolowo"
+  },
+  "cbnawo": {
+    "title": "Chief Obafemi Awolowo (1909–1987) (Central Bank of Nigeria)",
+    "url": "https://www.cbn.gov.ng/currency/Biodata/Awolowo.html"
+  },
+  "bpawo": {
+    "title": "Awolowo, Obafemi (BlackPast)",
+    "url": "https://blackpast.org/gah/awolowo-obafemi-1909-1985"
+  },
+  "macaulay": {
+    "title": "Herbert Macaulay (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Herbert_Macaulay"
+  },
+  "legitnat": {
+    "title": "Top 10 Nigerian nationalists (Legit.ng)",
+    "url": "https://www.legit.ng/1204581-10-full-names-nigerian-nationalists.html"
+  },
+  "withinng": {
+    "title": "Profiles of national heroes named in the 65th Independence speech (Within Nigeria)",
+    "url": "https://www.withinnigeria.com/2025/10/03/obafemi-awolowo-ahmadu-bello-nnamdi-azikiwe-profiles-of-national-heroes-highlighted-by-president-bola-tinubu-at-his-65th-independence-anniversary-speech/"
+  },
+  "cableind": {
+    "title": "Nigeria is 60: those whose labour led to independence (TheCable)",
+    "url": "https://www.thecable.ng/nigeria-is-60-here-are-those-whose-labour-led-to-independence"
+  },
+  "fela": {
+    "title": "Fela Kuti (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Fela_Kuti"
+  },
+  "felacom": {
+    "title": "1938: Fela is born (felakuti.com)",
+    "url": "https://felakuti.com/story/1938"
+  },
+  "felabp": {
+    "title": "Kuti, Fela (1938–1997) (BlackPast)",
+    "url": "https://blackpast.org/gah/kuti-fela-1938-1997"
+  },
+  "achebeasc": {
+    "title": "Chinua Achebe (African Studies Centre Leiden)",
+    "url": "https://www.ascleiden.nl/content/library-weekly/chinua-achebe"
+  },
+  "achebecc": {
+    "title": "Throwback Thursday: Chinua Achebe (Culture Custodian)",
+    "url": "https://culturecustodian.com/throwback-thursday-chinua-achebe"
+  },
+  "enahoro": {
+    "title": "Anthony Enahoro (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Anthony_Enahoro"
+  },
+  "enahorovg": {
+    "title": "Elder statesman Enahoro dies at 87 (Vanguard)",
+    "url": "https://www.vanguardngr.com/?p=119104"
+  },
+  "ekpo": {
+    "title": "Margaret Ekpo (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Margaret_Ekpo"
+  },
+  "kudirat": {
+    "title": "Kudirat Abiola (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kudirat_Abiola"
+  },
+  "amnesty96": {
+    "title": "Urgent Action UA 138/96, Nigeria (Amnesty International)",
+    "url": "https://www.amnesty.org/ar/documents/AFR44/009/1996/en/"
+  },
+  "mko": {
+    "title": "Moshood Abiola (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Moshood_Abiola"
+  },
+  "osgf": {
+    "title": "Profiles of the National Awardees (Office of the Secretary to the Government of the Federation)",
+    "url": "https://osgf.gov.ng/storage/app/media/pdf/Profiles%20of%20the%20National%20Awardees.pdf"
+  },
+  "ganisr": {
+    "title": "June 12: tribute to the heroes of hope '93 (Sahara Reporters)",
+    "url": "https://saharareporters.com/2021/06/12/june-12-tribute-heroes-hope-93"
+  },
+  "ganigd": {
+    "title": "Heroes and villains of June 12 (The Guardian Nigeria)",
+    "url": "https://guardian.ng/?p=946422"
+  },
+  "emecheta": {
+    "title": "Buchi Emecheta (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Buchi_Emecheta"
+  },
+  "caine": {
+    "title": "Tribute to Buchi Emecheta, 1944–2017 (Caine Prize)",
+    "url": "https://caineprize.com/blog/2017/1/27/tribute-to-buchi-emecheta-1944-2017"
+  },
+  "orlando": {
+    "title": "Buchi Emecheta (Orlando, Cambridge University Press)",
+    "url": "https://orlando.cambridge.org/index.php/profiles/emecbu"
+  },
+  "nwapaasc": {
+    "title": "Flora Nwapa (African Studies Centre Leiden)",
+    "url": "https://www.ascleiden.nl/content/library-weekly/flora-nwapa"
+  },
+  "upennwomen": {
+    "title": "A Celebration of Women Writers: Nigeria (University of Pennsylvania)",
+    "url": "https://digital.library.upenn.edu/women/_generate/NIGERIA.html"
+  },
+  "okri": {
+    "title": "Ben Okri wins the Booker Prize for The Famished Road (South African History Online)",
+    "url": "https://sahistory.org.za/node/92741"
+  },
+  "ojukwu": {
+    "title": "Chukwuemeka Odumegwu Ojukwu (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Chukwuemeka_Odumegwu_Ojukwu"
+  },
+  "ojukwubm": {
+    "title": "Ikemba Chukwuemeka Odumegwu Ojukwu (British Museum)",
+    "url": "https://www.britishmuseum.org/collection/term/BIOG213720"
+  },
+  "sarowiwa": {
+    "title": "Ken Saro-Wiwa (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Ken_Saro-Wiwa"
+  },
+  "sarowiwasa": {
+    "title": "Kenule Beeson Saro-Wiwa (South African History Online)",
+    "url": "https://www.sahistory.org.za/people/kenule-beeson-saro-wiwa"
+  },
+  "abuja": {
+    "title": "Abuja (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Abuja"
+  },
+  "abujalegit": {
+    "title": "Why and how Nigeria's capital was moved from Lagos to Abuja (Legit.ng)",
+    "url": "https://www.legit.ng/people/1472577-why-how-nigerias-capital-moved-lagos-abuja-31-years-ago"
+  },
+  "e1993": {
+    "title": "1993 Nigerian presidential election (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/1993_Nigerian_presidential_election"
+  },
+  "pulse93": {
+    "title": "June 12 annulment: what happened? (Pulse Nigeria)",
+    "url": "https://www.pulse.ng/story/june-12-1993-election-annulment-2025060506325055366"
+  },
+  "gs93": {
+    "title": "The Abortive Third Republic (GlobalSecurity.org)",
+    "url": "https://www.globalsecurity.org/military/world/nigeria/history-05.htm"
+  },
+  "thisday93": {
+    "title": "June 12: twenty-three years after (ThisDay)",
+    "url": "https://thisdaylive.com/index.php/2016/06/12/june-12-twenty-three-years-after"
+  },
+  "democ": {
+    "title": "Democracy Day (Nigeria) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Democracy_Day_(Nigeria)"
+  },
+  "statehouse18": {
+    "title": "President Buhari declares June 12 the new Democracy Day (State House)",
+    "url": "https://statehouse.gov.ng/president-buhari-declares-june-12-the-new-democracy-day/"
+  },
+  "afrd": {
+    "title": "Armed Forces Remembrance Day (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Armed_Forces_Remembrance_Day"
+  },
+  "afrdtd": {
+    "title": "AFRD: honouring fallen heroes (ThisDay)",
+    "url": "https://www.thisdaylive.com/2025/01/20/afrd-reaffirming-nigerias-commitment-to-upholding-the-dignity-of-fallen-heroes-support-for-armed-forces/"
+  },
+  "oly96": {
+    "title": "Nigeria at the 1996 Summer Olympics (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Nigeria_at_the_1996_Summer_Olympics"
+  },
+  "olyfb": {
+    "title": "When Nigeria's Super Eagles stunned the world (Olympics.com)",
+    "url": "https://olympics.com/en/news/when-nigerias-super-eagles-stunned-the-world"
+  },
+  "olyaj": {
+    "title": "Ajunwa's leap of faith stuns Atlanta (Olympics.com)",
+    "url": "https://olympics.com/en/news/ajunwa-s-leap-of-faith-stuns-atlanta"
+  },
+  "guard96": {
+    "title": "NSC celebrates Nigeria's Atlanta '96 gold medals (The Guardian Nigeria)",
+    "url": "https://guardian.ng/sport/nsc-celebrates-29th-year-of-nigerias-historic-atlanta-96-gold-medals/"
+  },
+  "afcon80": {
+    "title": "1980 African Cup of Nations final (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/1980_African_Cup_of_Nations_final"
+  },
+  "v11": {
+    "title": "Nigeria v Algeria, 22 March 1980 (11v11)",
+    "url": "https://www.11v11.com/matches/nigeria-v-algeria-22-march-1980-235793"
+  },
+  "afcon94": {
+    "title": "1994 African Cup of Nations final (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/1994_African_Cup_of_Nations_final"
+  },
+  "afcon13": {
+    "title": "2013 Africa Cup of Nations final (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/2013_Africa_Cup_of_Nations_final"
+  },
+  "aj13": {
+    "title": "Nigeria triumphs at Africa Cup of Nations (Al Jazeera)",
+    "url": "https://www.aljazeera.com/sports/2013/2/11/nigeria-triumphs-at-africa-cup-of-nations"
+  },
+  "ebola": {
+    "title": "Ebola in Nigeria (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Ebola_in_Nigeria"
+  },
+  "fmino20oct": {
+    "title": "20th October in Nigeria's history (Federal Ministry of Information)",
+    "url": "https://fmino.gov.ng/20th-october-nigerias-history/"
+  },
+  "timeebola": {
+    "title": "Nigeria is Ebola-free (TIME)",
+    "url": "https://time.com/3522984/ebola-nigeria-who/"
+  },
+  "guardebola": {
+    "title": "How Nigeria dealt with Ebola virus outbreak (The Guardian Nigeria)",
+    "url": "https://guardian.ng/?p=1117962"
+  },
+  "cablesawyer": {
+    "title": "This day last year, Sawyer brought Ebola to Nigeria (TheCable)",
+    "url": "https://www.thecable.ng/file-day-last-year-patrick-sawyer-brought-ebola-nigeria"
+  },
+  "whong20": {
+    "title": "WHO Nigeria annual report 2020 (World Health Organization)",
+    "url": "https://www.afro.who.int/sites/default/files/2021-06/2020_WHO%20Nigeria%20Annual%20report_%2021_06_2021.pdf"
+  },
+  "pmccovid": {
+    "title": "Viral disease outbreaks in Nigeria (PubMed Central)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10406064"
+  },
+  "osununesco": {
+    "title": "Decision 29 COM 8B.23: Osun-Osogbo Sacred Grove (UNESCO)",
+    "url": "https://whc.unesco.org/en/decisions/486"
+  },
+  "osuncmp": {
+    "title": "Osun-Osogbo Sacred Grove conservation management plan (UNESCO)",
+    "url": "https://whc.unesco.org/document/224879"
+  },
+  "whlist": {
+    "title": "List of World Heritage Sites in Nigeria (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Nigeria"
+  },
+  "sukurunesco": {
+    "title": "Decision 23 COM VIII.C.1: Sukur Cultural Landscape (UNESCO)",
+    "url": "https://whc.unesco.org/en/decisions/?id_decision=2625"
+  },
+  "lekki": {
+    "title": "2020 Lekki shooting (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/2020_Lekki_shooting"
+  },
+  "techcabal": {
+    "title": "#EndSARS: updates since October 20 (TechCabal)",
+    "url": "https://techcabal.com/2020/11/26/endsars_updates_since_october_20/"
+  },
+  "e2023": {
+    "title": "2023 Nigerian presidential election (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/2023_Nigerian_presidential_election"
+  },
+  "abc23": {
+    "title": "Bola Tinubu declared winner (ABC News)",
+    "url": "https://www.goodmorningamerica.com/news/story/nigeria-presidential-election-2023-bola-tinubu-declared-winner-97543621"
+  },
+  "aj23": {
+    "title": "Nigeria 2023 election: Bola Tinubu declared winner (Al Jazeera)",
+    "url": "https://www.aljazeera.com/news/liveblog/2023/3/1/nigeria-election-results-live-tinubu-declared-winner"
+  },
+  "monitor": {
+    "title": "Key dates in Nigeria's recent history (Monitor)",
+    "url": "https://www.monitor.co.ug/uganda/news/key-dates-in-nigeria-s-recent-history-4137186"
+  },
+  "buharish": {
+    "title": "President Tinubu announces President Buhari's passing (State House)",
+    "url": "https://statehouse.gov.ng/?p=56024"
+  },
+  "buharipbs": {
+    "title": "Former Nigerian President Buhari dies at 82 (PBS NewsHour / AP)",
+    "url": "https://www.pbs.org/newshour/world/former-nigerian-president-buhari-twice-leader-of-africas-most-populous-nation-dies-at-82"
+  },
+  "chibok": {
+    "title": "Chibok schoolgirls kidnapping (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Chibok_schoolgirls_kidnapping"
+  },
+  "refworld": {
+    "title": "Country Reports on Human Rights Practices 2014: Nigeria (Refworld)",
+    "url": "https://www.refworld.org/reference/annualreport/usdos/2015/105514"
+  },
+  "danasr": {
+    "title": "10 air crashes that shook Nigeria (Sahara Reporters)",
+    "url": "https://saharareporters.com/2019/06/14/10-air-crashes-shook-nigeria"
+  },
+  "foxdana": {
+    "title": "Recent major airplane crashes in Nigeria (Fox News / AP)",
+    "url": "https://www.foxnews.com/world/recent-major-airplane-crashes-in-nigeria.amp"
+  },
+  "armoury": {
+    "title": "2002 Lagos armoury explosion (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/2002_Lagos_armoury_explosion"
+  },
+  "nyscwiki": {
+    "title": "National Youth Service Corps (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/National_Youth_Service_Corps"
+  },
+  "nyscthisday": {
+    "title": "Gowon: NYSC one of most far-reaching decisions of my govt (ThisDay)",
+    "url": "https://thisdaylive.com/index.php/2023/05/18/gowon-nysc-one-of-most-far-reaching-decisions-of-my-govt"
+  },
+  "ecowasint": {
+    "title": "ECOWAS Treaty (ECOWAS Commission)",
+    "url": "https://ecowas.int/?p=40"
+  },
+  "ecowasun": {
+    "title": "Treaty of the Economic Community of West African States, Lagos, 28 May 1975 (UN Treaty Series)",
+    "url": "https://www.unhcr.org/sites/default/files/legacy-pdf/49e47c892.pdf"
+  },
+  "unoosa": {
+    "title": "NigeriaSat-1 registration data (UN Office for Outer Space Affairs)",
+    "url": "https://www.unoosa.org/documents/pdf/inf411E.pdf"
+  },
+  "nasrda": {
+    "title": "National Space Research and Development Agency (Wikipedia)",
+    "url": "https://en.wikipedia.com/wiki/NASRDA"
+  },
+  "nigcomsat": {
+    "title": "NigComSat-1 (NIGCOMSAT Ltd)",
+    "url": "https://nigcomsat.gov.ng/fleet/nigcomsat"
+  },
+  "gsmthisday": {
+    "title": "How telecoms impacted lives, economy in 20 years of GSM rollout (ThisDay)",
+    "url": "https://www.thisdaylive.com/2021/08/08/how-telecoms-impacted-lives-economy-in-20-years-of-gsm-rollout/"
+  },
+  "gsmthisday2": {
+    "title": "Counting gains of GSM revolution in 20 years (ThisDay)",
+    "url": "https://www.thisdaylive.com/2021/08/12/counting-gains-of-gsm-revolution-in-20-years"
+  },
+  "dicktiger": {
+    "title": "Dick Tiger (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Dick_Tiger"
+  },
+  "dicktigerbn": {
+    "title": "On this day: Dick Tiger passes away aged just 42 (Boxing News)",
+    "url": "https://boxingnewsonline.net/features/on-this-day-dick-tiger-passes-away-aged-just-42/"
+  },
+  "bassey": {
+    "title": "Hogan (Kid) Bassey (BoxRec)",
+    "url": "https://boxrec.com/wiki/index.php/Hogan_Bassey"
+  },
+  "basseywiki": {
+    "title": "Hogan Bassey (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hogan_Bassey"
+  },
+  "missworld": {
+    "title": "Miss World 2001 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Miss_World_2001"
+  },
+  "deseret": {
+    "title": "Nigerian becomes first black African to win Miss World (Deseret News / AP)",
+    "url": "https://www.deseret.com/2001/11/17/19617172/nigerian-becomes-first-black-african-to-win-miss-world/"
+  },
+  "adichiefmino": {
+    "title": "Chimamanda Ngozi Adichie (Federal Ministry of Information)",
+    "url": "https://fmino.gov.ng/?p=4538"
+  },
+  "adichiebiz": {
+    "title": "Chimamanda Ngozi Adichie wins Orange Prize (Bizcommunity)",
+    "url": "https://www.bizcommunity.com/Article/157/15/15324.html"
+  },
+  "grammy": {
+    "title": "Best Global Music Album 2021 (Recording Academy)",
+    "url": "https://www.grammy.com/awards/categories/best-global-music-album/2021/"
+  },
+  "burnaun": {
+    "title": "Grammy Awards 2021: Burna Boy wins (Africa Renewal, UN)",
+    "url": "https://africarenewal.un.org/en/magazine/grammy-awards-2021-nigerian-music-sensation-burna-boy-wins-global-award"
+  },
+  "burnathisday": {
+    "title": "Big day for Afrobeats as Burna Boy clinches Grammy (ThisDay)",
+    "url": "https://thisdaylive.com/index.php/2021/03/15/big-day-for-afrobeats-as-burna-boy-clinches-grammy-award"
+  },
+  "ivawiki": {
+    "title": "1949 Enugu Colliery Massacre (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/1949_Enugu_Colliery_Massacre"
+  },
+  "ivajurist": {
+    "title": "Nigeria court orders UK to pay reparations for deaths of 21 coal miners (JURIST)",
+    "url": "https://www.jurist.org/news/?p=305532"
+  },
+  "nationalism": {
+    "title": "Nigerian nationalism (Wikipedia)",
+    "url": "https://en.wikipedia.com/wiki/Nigerian_nationalism"
+  },
+  "ncncrun": {
+    "title": "Herbert Macaulay and the NNDP; NCNC inaugural meeting (Redeemer's University repository)",
+    "url": "https://repository.run.edu.ng/bitstreams/260c3e28-f5eb-4e1a-94e3-d6c8479ba103/download"
+  },
+  "ncncwbhr": {
+    "title": "NCNC inaugural meeting, 26 August 1944 (West Bohemian Historical Review)",
+    "url": "https://dspace5old.zcu.cz/bitstream/11025/44892/1/WBHR_2021_1-75-94.pdf"
+  },
+  "agwiki": {
+    "title": "Action Group (Nigeria) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Action_Group_(Nigeria)"
+  },
+  "hansard58": {
+    "title": "Nigeria constitutional conference, HC Deb 4 November 1958 (Hansard)",
+    "url": "https://api.parliament.uk/historic-hansard/commons/1958/nov/04/constitutional-conference"
+  },
+  "hansard58b": {
+    "title": "Northern Region self-government, HC Deb 18 February 1958 (Hansard)",
+    "url": "https://api.parliament.uk/historic-hansard/commons/1958/feb/18/self-government-universal-adult-suffrage"
+  },
+  "ct57": {
+    "title": "Nigeria News, September 2, 1957 (Christianity Today)",
+    "url": "https://christianitytoday.com/1957/09/nigeria"
+  },
+  "midwest": {
+    "title": "Mid-Western Region, Nigeria (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mid-Western_Region,_Nigeria"
+  },
+  "midwestnln": {
+    "title": "Mid-Western Nigeria Development Plan 1964-68 (National Library of Nigeria)",
+    "url": "https://nigeriareposit.nln.gov.ng/handle/20.500.14186/451"
+  },
+  "dangotesp": {
+    "title": "Dangote refinery opens amid fanfare (S&P Global)",
+    "url": "https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/052223-dangote-refinery-opens-amid-fanfare-hopes-to-match-nigerian-fuel-demand-in-2023"
+  },
+  "dangoteaj": {
+    "title": "Nigeria commissions Dangote Refinery in bid to end fuel imports (Al Jazeera)",
+    "url": "https://www.aljazeera.com/economy/2023/5/22/nigeria-commissions-dangote-refinery-seeks-to-end-fuel-imports"
+  },
+  "railsh": {
+    "title": "President Buhari inaugurates Lagos-Ibadan railway commercial operations (State House)",
+    "url": "https://statehouse.gov.ng/?p=29958"
+  },
+  "railfmino": {
+    "title": "President Buhari commissions Lagos-Ibadan Standard Gauge Rail Project (Federal Ministry of Information)",
+    "url": "https://fmino.gov.ng/president-buhari-commissions-lagos-ibadan-standard-guage-rail-project/"
+  },
+  "opecpr": {
+    "title": "OPEC to mark 50th anniversary of Nigeria's membership (OPEC)",
+    "url": "https://www.opec.org/pr-detail/224-22-jun-2021.html"
+  },
+  "opecnews": {
+    "title": "Barkindo congratulates Nigeria on its 50th anniversary in OPEC (OPEC)",
+    "url": "https://www.opec.org/pn-detail/78-12-july-2021.html"
+  },
+  "nnpcenc": {
+    "title": "Nigerian National Petroleum Corporation (Encyclopedia.com)",
+    "url": "https://encyclopedia.com/books/politics-and-business-magazines/nigerian-national-petroleum-corporation"
+  },
+  "nnpctf": {
+    "title": "NNPC established by Act of 1 April 1977 (Taylor & Francis)",
+    "url": "https://www.taylorfrancis.com/books/9780429239595/chapters/10.4324/9780203891995-15"
+  },
+  "oloibiri": {
+    "title": "Oloibiri (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Oloibiri"
+  },
+  "petres": {
+    "title": "Our History (Ministry of Petroleum Resources)",
+    "url": "https://petroleumresources.gov.ng/?p=4625"
+  },
+  "tutuola": {
+    "title": "Amos Tutuola (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Amos_Tutuola"
+  },
+  "tutuolaeb": {
+    "title": "Amos Tutuola (EBSCO Research Starters)",
+    "url": "https://ebsco.com/research-starters/history/amos-tutuola"
+  },
+  "ekwensi": {
+    "title": "Cyprian Ekwensi (Wikipedia)",
+    "url": "https://www.wikipedia.org/wiki/Cyprian_Ekwensi"
+  },
+  "ekwensiasc": {
+    "title": "Cyprian Ekwensi (African Studies Centre Leiden)",
+    "url": "https://www.ascleiden.nl/content/library-weekly/cyprian-ekwensi"
+  },
+  "ekwensigd": {
+    "title": "Remembering Cyprian Ekwensi and his phenomenal works (The Guardian Nigeria)",
+    "url": "https://guardian.ng/life/748052/"
+  },
+  "jpclarkasc": {
+    "title": "J.P. Clark (African Studies Centre Leiden)",
+    "url": "https://www.ascleiden.nl/content/library-weekly/jp-clark"
+  },
+  "jpclarkdt": {
+    "title": "Poet JP Clark is dead, aged 85 (Daily Trust)",
+    "url": "https://dailytrust.com/poet-jp-clark-is-dead"
+  },
+  "okaraasc": {
+    "title": "Gabriel Okara (African Studies Centre Leiden)",
+    "url": "https://www.ascleiden.nl/content/library-weekly/gabriel-okara"
+  },
+  "okarabd": {
+    "title": "Nigerian literary community mourns Gabriel Okara (BusinessDay)",
+    "url": "https://businessday.ng/life-arts/article/nigerian-literary-community-mourns-gabriel-okara/"
+  },
+  "cablefallen": {
+    "title": "Fallen Eagles: members of Nigeria's 1994 AFCON-winning squad who have died (TheCable)",
+    "url": "https://www.thecable.ng/fallen-eagles-rufai-keshi-members-of-nigerias-1994-afcon-winning-squad-who-have-died"
+  },
+  "keshi": {
+    "title": "Stephen Keshi (Wikipedia)",
+    "url": "https://www.wikipedia.org/wiki/Stephen_Keshi"
+  },
+  "monitor94": {
+    "title": "Nigeria 1994: where are they today? (Monitor)",
+    "url": "https://monitor.co.ug/uganda/magazines/score/nigeria-1994-where-are-they-today--1559704"
+  },
+  "okwaraji11": {
+    "title": "Stephen Keshi match record incl. Nigeria v Angola, 12 Aug 1989 (11v11)",
+    "url": "https://www.11v11.com/players/stephen-keshi-74861/"
+  },
+  "okwarajijoy": {
+    "title": "Tribute recalling the Angola match in which Sam Okwaraji collapsed (MyJoyOnline)",
+    "url": "https://www.myjoyonline.com/?p=100542752"
+  },
+  "akunyili": {
+    "title": "Dora Akunyili (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Dora_Akunyili"
+  },
+  "akunyilivg": {
+    "title": "Dora Akunyili is dead (Vanguard)",
+    "url": "https://www.vanguardngr.com/?p=449059"
+  },
+  "solarin": {
+    "title": "Tai Solarin (Wikipedia)",
+    "url": "https://www.wikipedia.com/wiki/Tai_Solarin"
+  },
+  "solarincable": {
+    "title": "Unraveling the life and times of Tai Solarin (TheCable)",
+    "url": "https://cp.thecable.ng/unraveling-the-life-and-times-b1d0.html"
+  },
+  "rsssfwc": {
+    "title": "Nigeria at the World Cup (RSSSF)",
+    "url": "https://www.rsssf.org/tablesn/nig-wc.html"
+  },
+  "wc94v11": {
+    "title": "Nigeria v Bulgaria, 21 June 1994 (11v11)",
+    "url": "https://www.11v11.com/matches/nigeria-v-bulgaria-21-june-1994-245131/"
+  },
+  "amusanwa": {
+    "title": "Ratified: world records for Amusan, Duplantis and McLaughlin (World Athletics)",
+    "url": "https://worldathletics.org/news/press-releases/ratified-world-records-amusan-duplantis-mclaughlin-oregon"
+  },
+  "amusanoly": {
+    "title": "Tobi Amusan breaks world record before winning gold (Olympics.com)",
+    "url": "https://olympics.com/en/news/track-field-worlds-tobi-amusan-breaks-world-record-in-100m-hurdles"
+  },
+  "wntv": {
+    "title": "Western Nigeria Television (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Western_Nigeria_Television"
+  },
+  "wntvdt": {
+    "title": "WNTV, first television station in tropical Africa (Daily Trust)",
+    "url": "https://dailytrust.com/?p=740672"
+  },
+  "slessor": {
+    "title": "Mary Slessor (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mary_Slessor"
+  },
+  "slessoreb": {
+    "title": "Mary Slessor (EBSCO Research Starters)",
+    "url": "https://ebsco.com/research-starters/womens-studies-and-feminism/mary-slessor"
+  },
+  "ghanago": {
+    "title": "Nigeria expels West African migrant workers (EBSCO Research Starters)",
+    "url": "https://www.ebsco.com/research-starters/anthropology/nigeria-expels-west-african-migrant-workers"
+  },
+  "ghanagocsm": {
+    "title": "Behind Nigerian exodus: nation on economic slide (Christian Science Monitor)",
+    "url": "https://www.csmonitor.com/1983/0202/020261.html"
+  },
+  "ogoniunpo": {
+    "title": "On Ogoni Day (UNPO)",
+    "url": "https://unpo.org/article/20540"
+  },
+  "ogoniswat": {
+    "title": "Ogoni people struggle with Shell Oil, Nigeria, 1990-1995 (Global Nonviolent Action Database)",
+    "url": "https://nvdatabase.swarthmore.edu/content/ogoni-people-struggle-shell-oil-nigeria-1990-1995"
+  },
+  "lekkiport": {
+    "title": "Lekki Deep Sea Port roars to life (State House)",
+    "url": "https://statehouse.gov.ng/?p=36203"
+  },
+  "lekkiportntu": {
+    "title": "Nigerian President inaugurates Lekki Deep Sea Port (Nanyang Technological University)",
+    "url": "https://www.ntu.edu.sg/cas/news-events/news/details/nigerian-president-inaugurates-lekki-deep-sea-port"
+  },
+  "blueline": {
+    "title": "Buhari, Sanwo-Olu commission Lagos Blue Rail Line (Channels TV)",
+    "url": "https://www.channelstv.com/?p=712809"
+  },
+  "bluelinecd": {
+    "title": "Lekki port and Blue Line light rail open (China Daily)",
+    "url": "https://www.chinadaily.com.cn/a/202301/27/WS63d31b4fa31057c47ebab545.html"
+  },
+  "ngxdates": {
+    "title": "Notable dates (Nigerian Exchange Group)",
+    "url": "https://doclib.ngxgroup.com/about-us/about-the-nse/notable-dates"
+  },
+  "ngxhist": {
+    "title": "History (Nigerian Exchange Group)",
+    "url": "https://ngxgroup.com/?p=7113"
+  },
+  "wafconaj": {
+    "title": "Nigeria beat Morocco to claim WAFCON title (Al Jazeera)",
+    "url": "https://www.aljazeera.com/sports/2025/7/26/nigeria-beat-morocco-to-claim-wafcon-title-and-complete-mission-x"
+  },
+  "wafconcaf": {
+    "title": "Nigeria produce stunning comeback to win 10th WAFCON title (CAF)",
+    "url": "https://www.cafonline.com/caf-womens-africa-cup-of-nations/news/nigeria-produce-stunning-comeback-to-beat-morocco-and-win-10th-wafcon-title/"
+  },
+  "ngoziiisd": {
+    "title": "Ngozi Okonjo-Iweala selected WTO's seventh Director-General (IISD)",
+    "url": "https://sdg.iisd.org/?p=726747"
+  },
+  "ngoziun": {
+    "title": "History made as Ngozi Okonjo-Iweala picked to head WTO (Africa Renewal, UN)",
+    "url": "https://africarenewal.un.org/en/magazine/history-made-dr-ngozi-okonjo-iweala-picked-head-wto"
+  },
+  "abu": {
+    "title": "History (Ahmadu Bello University)",
+    "url": "https://abu.edu.ng/history/"
+  },
+  "abuwiki": {
+    "title": "Ahmadu Bello University (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Ahmadu_Bello_University"
+  },
+  "unilag": {
+    "title": "UNILAG historical odyssey (University of Lagos)",
+    "url": "https://unilag.edu.ng/unilag-historical-odyssey/"
+  },
+  "u16wiki": {
+    "title": "1985 FIFA U-16 World Championship (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/1985_FIFA_U-16_World_Championship"
+  },
+  "u16rsssf": {
+    "title": "World Championship for U-16/U-17 teams (RSSSF)",
+    "url": "https://rsssf.org/tablesw/wyc16hist.html"
+  },
+  "achebemg": {
+    "title": "Nigeria's Chinua Achebe lands Man Booker (Mail & Guardian)",
+    "url": "https://mg.co.za/?p=447823"
+  },
+  "achebebooker": {
+    "title": "The Man Booker International Prize 2007 (The Booker Prizes)",
+    "url": "https://thebookerprizes.com/man-booker-international-prize-2007"
+  },
+  "maiyegun": {
+    "title": "Nojim Maiyegun (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Nojim_Maiyegun"
+  },
+  "maiyegungiba": {
+    "title": "Big-punching Nojim Maiyegun will be remembered (IBA)",
+    "url": "https://iba.sport/?p=52642"
+  },
+  "balewa": {
+    "title": "Abubakar Tafawa Balewa (Wikipedia)",
+    "url": "https://www.wikipedia.org/wiki/Tafawa_Balewa"
+  }
 }

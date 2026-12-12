@@ -144,7 +144,7 @@ describe('memorable dates', () => {
   });
   it('filters entries by subject, year range and day', () => {
     expect(SAMPLE_HISTORY.filter((e) => matchEntry(e, { month: 1, day: 15 })).map((e) => e.id).sort()).toEqual(['ng-1966-coup', 'ng-1970-war-ends', 'ng-1977-festac-opens', 'ng-afrd']);
-    expect(SAMPLE_HISTORY.filter((e) => matchEntry(e, { subject: 'war', from: 1960, to: 1970 })).map((e) => e.year)).toEqual([1967, 1967, 1967, 1970]);
+    expect(SAMPLE_HISTORY.filter((e) => matchEntry(e, { subject: 'war', from: 1960, to: 1970 })).map((e) => e.year)).toEqual([1967, 1967, 1967, 1968, 1968, 1968, 1970]);
     expect(SAMPLE_HISTORY.filter((e) => matchEntry(e, { q: 'abuja' })).some((e) => e.id === 'ng-1991-abuja')).toBe(true);
   });
   it('picks a featured or big event as the day\'s headline', () => {

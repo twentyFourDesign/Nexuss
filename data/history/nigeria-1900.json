@@ -1853,5 +1853,1035 @@
    "nwapaasc",
    "upennwomen"
   ]
+ },
+ {
+  "key": "ng-1915-slessor-dies",
+  "date": "1915-01-13",
+  "title": "Mary Slessor dies",
+  "category": "people",
+  "subjects": [
+   "heroes",
+   "health"
+  ],
+  "place": "Calabar",
+  "body": "The Scottish missionary, who spent nearly four decades in the Calabar area and campaigned to save twins from infanticide, died at Use Ikot Oku.",
+  "sources": [
+   "slessor",
+   "slessoreb"
+  ]
+ },
+ {
+  "key": "ng-1923-nndp",
+  "date": "1923-06-24",
+  "title": "Herbert Macaulay founds the NNDP, Nigeria's first political party",
+  "category": "politics",
+  "subjects": [
+   "politics",
+   "heroes"
+  ],
+  "place": "Lagos",
+  "body": "The Nigerian National Democratic Party won every Lagos seat in the elections of 1923, 1928 and 1933.",
+  "sources": [
+   "nationalism",
+   "ncncrun"
+  ]
+ },
+ {
+  "key": "ng-1944-ncnc",
+  "date": "1944-08-26",
+  "title": "The NCNC holds its inaugural meeting",
+  "category": "politics",
+  "subjects": [
+   "politics",
+   "heroes"
+  ],
+  "place": "Lagos",
+  "body": "More than forty organisations met to form the National Council of Nigeria and the Cameroons. Herbert Macaulay was elected president and Nnamdi Azikiwe general secretary.",
+  "sources": [
+   "ncncwbhr",
+   "ncncrun"
+  ]
+ },
+ {
+  "key": "ng-1949-iva-valley",
+  "date": "1949-11-18",
+  "title": "Colonial police kill striking coal miners at Iva Valley",
+  "category": "news",
+  "subjects": [
+   "heroes",
+   "economy",
+   "security"
+  ],
+  "place": "Enugu",
+  "body": "Police opened fire on striking miners at the Iva Valley mine, killing 21 and wounding 51. The killings stirred nationalist feeling across the country.",
+  "sources": [
+   "ivawiki",
+   "ivajurist"
+  ]
+ },
+ {
+  "key": "ng-1951-action-group",
+  "date": "1951-03-21",
+  "title": "The Action Group is founded",
+  "category": "politics",
+  "subjects": [
+   "politics"
+  ],
+  "place": "Ibadan",
+  "body": "Obafemi Awolowo founded the Action Group, which became the governing party of the Western Region.",
+  "sources": [
+   "agwiki"
+  ]
+ },
+ {
+  "key": "ng-1957-self-govt",
+  "date": "1957-08",
+  "title": "Eastern and Western Regions become self-governing",
+  "category": "government",
+  "subjects": [
+   "politics"
+  ],
+  "place": null,
+  "body": "The two southern regions took charge of their internal affairs, ahead of the Northern Region and independence.",
+  "sources": [
+   "ct57"
+  ]
+ },
+ {
+  "key": "ng-1958-first-export",
+  "date": "1958-02",
+  "title": "Nigeria exports its first crude oil",
+  "category": "milestone",
+  "subjects": [
+   "economy"
+  ],
+  "place": null,
+  "body": "The first cargo of crude oil left from the Oloibiri field, two years after oil was found there in commercial quantities.",
+  "sources": [
+   "oloibiri",
+   "petres"
+  ]
+ },
+ {
+  "key": "ng-1959-north-self-govt",
+  "date": "1959-03-15",
+  "title": "Northern Region becomes self-governing",
+  "category": "government",
+  "subjects": [
+   "politics"
+  ],
+  "place": "Kaduna",
+  "body": "The Northern Region took charge of its internal affairs, completing regional self-government before independence.",
+  "sources": [
+   "hansard58",
+   "hansard58b"
+  ]
+ },
+ {
+  "key": "ng-1959-wntv",
+  "date": "1959-10-31",
+  "title": "Western Nigeria Television goes on air",
+  "category": "milestone",
+  "subjects": [
+   "science",
+   "culture"
+  ],
+  "place": "Ibadan",
+  "body": "WNTV, set up by the Western Region government under Obafemi Awolowo, began broadcasting with the slogan 'First in Africa'.",
+  "sources": [
+   "wntv",
+   "wntvdt"
+  ]
+ },
+ {
+  "key": "ng-1960-ngx",
+  "date": "1960-09-15",
+  "title": "The Lagos Stock Exchange is founded",
+  "category": "milestone",
+  "subjects": [
+   "economy"
+  ],
+  "place": "Lagos",
+  "body": "The exchange, now the Nigerian Exchange Group, was founded weeks before independence. Trading began in 1961.",
+  "sources": [
+   "ngxdates",
+   "ngxhist"
+  ]
+ },
+ {
+  "key": "ng-1962-abu",
+  "date": "1962-10-04",
+  "title": "Ahmadu Bello University opens",
+  "category": "milestone",
+  "subjects": [
+   "education"
+  ],
+  "place": "Zaria",
+  "body": "The University of Northern Nigeria, named after the Sardauna, opened with four faculties and 426 students.",
+  "sources": [
+   "abu",
+   "abuwiki"
+  ]
+ },
+ {
+  "key": "ng-1962-unilag",
+  "date": "1962-10-22",
+  "title": "University of Lagos takes its first students",
+  "category": "milestone",
+  "subjects": [
+   "education"
+  ],
+  "place": "Lagos",
+  "body": "The federal university began its first academic year with 131 students.",
+  "sources": [
+   "unilag"
+  ]
+ },
+ {
+  "key": "ng-1962-dick-tiger",
+  "date": "1962-10-23",
+  "title": "Dick Tiger becomes world middleweight champion",
+  "category": "event",
+  "subjects": [
+   "sports",
+   "heroes"
+  ],
+  "place": "San Francisco",
+  "body": "Dick Tiger beat Gene Fullmer to win the WBA middleweight title.",
+  "sources": [
+   "dicktiger",
+   "bassey"
+  ]
+ },
+ {
+  "key": "ng-1963-midwest",
+  "date": "1963-08",
+  "title": "The Mid-Western Region is created",
+  "category": "government",
+  "subjects": [
+   "politics"
+  ],
+  "place": "Benin City",
+  "body": "Created from the Western Region after a referendum, the new region was later renamed Bendel State and divided into Edo and Delta.",
+  "sources": [
+   "midwest",
+   "midwestnln"
+  ]
+ },
+ {
+  "key": "ng-1957-bassey",
+  "date": "1957-06-24",
+  "title": "Hogan 'Kid' Bassey becomes world featherweight champion",
+  "category": "event",
+  "subjects": [
+   "sports",
+   "heroes"
+  ],
+  "place": "Paris",
+  "body": "He beat Cherif Hamia to become the first Nigerian boxer to hold a world title.",
+  "sources": [
+   "bassey",
+   "basseywiki"
+  ]
+ },
+ {
+  "key": "ng-1971-opec",
+  "date": "1971-07-12",
+  "title": "Nigeria joins OPEC",
+  "category": "milestone",
+  "subjects": [
+   "economy"
+  ],
+  "place": null,
+  "body": "Nigeria became the eleventh member of the Organization of the Petroleum Exporting Countries.",
+  "sources": [
+   "opecpr",
+   "opecnews"
+  ]
+ },
+ {
+  "key": "ng-1971-dick-tiger-dies",
+  "date": "1971-12-14",
+  "title": "Dick Tiger dies",
+  "category": "people",
+  "subjects": [
+   "sports",
+   "heroes"
+  ],
+  "place": "Aba",
+  "body": "The two-weight world boxing champion died aged 42.",
+  "sources": [
+   "dicktiger",
+   "dicktigerbn"
+  ]
+ },
+ {
+  "key": "ng-1973-nysc",
+  "date": "1973-05-22",
+  "title": "National Youth Service Corps is created",
+  "category": "government",
+  "subjects": [
+   "education",
+   "politics"
+  ],
+  "place": null,
+  "body": "The Gowon government set up the NYSC by Decree No. 24, sending graduates to serve in other parts of the country to build national unity after the war.",
+  "sources": [
+   "nyscwiki",
+   "nyscthisday"
+  ]
+ },
+ {
+  "key": "ng-1975-ecowas",
+  "date": "1975-05-28",
+  "title": "ECOWAS is founded in Lagos",
+  "category": "milestone",
+  "subjects": [
+   "economy",
+   "politics"
+  ],
+  "place": "Lagos",
+  "body": "Fifteen West African heads of state signed the Treaty of Lagos, creating the Economic Community of West African States.",
+  "sources": [
+   "ecowasint",
+   "ecowasun"
+  ]
+ },
+ {
+  "key": "ng-1977-nnpc",
+  "date": "1977-04-01",
+  "title": "NNPC is established",
+  "category": "government",
+  "subjects": [
+   "economy"
+  ],
+  "place": null,
+  "body": "The Nigerian National Oil Corporation and the petroleum ministry were merged to form the Nigerian National Petroleum Corporation.",
+  "sources": [
+   "nnpcenc",
+   "nnpctf"
+  ]
+ },
+ {
+  "key": "ng-1983-ghana-must-go",
+  "date": "1983-01-17",
+  "title": "Nigeria orders undocumented migrants to leave",
+  "category": "news",
+  "subjects": [
+   "politics",
+   "economy"
+  ],
+  "place": null,
+  "body": "The government gave undocumented West African migrants two weeks to leave. Around two million people left, many carrying the bags still called 'Ghana Must Go'.",
+  "sources": [
+   "ghanago",
+   "ghanagocsm"
+  ]
+ },
+ {
+  "key": "ng-1985-golden-eaglets",
+  "date": "1985-08-11",
+  "title": "Golden Eaglets win the first U-16 World Championship",
+  "category": "event",
+  "subjects": [
+   "sports"
+  ],
+  "place": "Beijing",
+  "body": "Nigeria beat West Germany 2-0 in the final of the first FIFA U-16 World Championship.",
+  "sources": [
+   "u16wiki",
+   "u16rsssf"
+  ]
+ },
+ {
+  "key": "ng-1989-okwaraji",
+  "date": "1989-08-12",
+  "title": "Sam Okwaraji collapses and dies during a World Cup qualifier",
+  "category": "people",
+  "subjects": [
+   "sports",
+   "heroes"
+  ],
+  "place": "Lagos",
+  "body": "The midfielder collapsed during Nigeria's 1-0 win over Angola in Lagos.",
+  "sources": [
+   "okwaraji11",
+   "okwarajijoy"
+  ]
+ },
+ {
+  "key": "ng-1993-ogoni-day",
+  "date": "1993-01-04",
+  "title": "Ogoni Day: 300,000 march against oil pollution",
+  "category": "event",
+  "subjects": [
+   "heroes",
+   "culture"
+  ],
+  "place": "Ogoniland",
+  "body": "Hundreds of thousands of Ogoni people, led by MOSOP, marched peacefully against environmental damage from oil production. The day is marked every year.",
+  "sources": [
+   "ogoniunpo",
+   "ogoniswat"
+  ]
+ },
+ {
+  "key": "ng-1994-world-cup",
+  "date": "1994-06-21",
+  "title": "Super Eagles win their first World Cup match",
+  "category": "event",
+  "subjects": [
+   "sports"
+  ],
+  "place": "Dallas",
+  "body": "On their World Cup debut, Nigeria beat Bulgaria 3-0. Rashidi Yekini scored the country's first World Cup goal.",
+  "sources": [
+   "rsssfwc",
+   "wc94v11"
+  ]
+ },
+ {
+  "key": "ng-1994-solarin-dies",
+  "date": "1994-07-27",
+  "title": "Tai Solarin dies",
+  "category": "people",
+  "subjects": [
+   "education",
+   "heroes"
+  ],
+  "place": "Ikenne",
+  "body": "The educator, founder of Mayflower School and outspoken social critic, died aged 77.",
+  "sources": [
+   "solarin",
+   "solarincable"
+  ]
+ },
+ {
+  "key": "ng-1997-tutuola-dies",
+  "date": "1997-06-08",
+  "title": "Amos Tutuola dies",
+  "category": "people",
+  "subjects": [
+   "literature"
+  ],
+  "place": "Ibadan",
+  "body": "The author of The Palm-Wine Drinkard died aged 76.",
+  "sources": [
+   "tutuola",
+   "tutuolaeb"
+  ]
+ },
+ {
+  "key": "ng-2001-gsm",
+  "date": "2001-08-08",
+  "title": "Mobile (GSM) phone services launch",
+  "category": "milestone",
+  "subjects": [
+   "science",
+   "economy"
+  ],
+  "place": null,
+  "body": "Commercial GSM services began on the Econet network, opening the mobile phone era. MTN rolled out days later.",
+  "sources": [
+   "gsmthisday",
+   "gsmthisday2"
+  ]
+ },
+ {
+  "key": "ng-2001-miss-world",
+  "date": "2001-11-16",
+  "title": "Agbani Darego is crowned Miss World",
+  "category": "event",
+  "subjects": [
+   "culture"
+  ],
+  "place": "Sun City",
+  "body": "Agbani Darego became the first Black African woman to win the Miss World title.",
+  "sources": [
+   "missworld",
+   "deseret"
+  ]
+ },
+ {
+  "key": "ng-2003-nigeriasat",
+  "date": "2003-09-27",
+  "title": "NigeriaSat-1, the country's first satellite, is launched",
+  "category": "milestone",
+  "subjects": [
+   "science"
+  ],
+  "place": "Plesetsk",
+  "body": "The earth-observation satellite was launched from Russia to help monitor disasters and land use.",
+  "sources": [
+   "unoosa",
+   "nasrda"
+  ]
+ },
+ {
+  "key": "ng-2007-nigcomsat",
+  "date": "2007-05-13",
+  "title": "NigComSat-1 is launched",
+  "category": "milestone",
+  "subjects": [
+   "science"
+  ],
+  "place": "Xichang",
+  "body": "Nigeria's first communications satellite was launched from China. It failed in orbit in 2008 and was replaced in 2011.",
+  "sources": [
+   "nigcomsat",
+   "nasrda"
+  ]
+ },
+ {
+  "key": "ng-2007-adichie",
+  "date": "2007-06-06",
+  "title": "Chimamanda Ngozi Adichie wins the Orange Prize",
+  "category": "people",
+  "subjects": [
+   "literature"
+  ],
+  "place": "London",
+  "body": "Half of a Yellow Sun, set during the Civil War, won Britain's prize for fiction by women. She was the first African winner.",
+  "sources": [
+   "adichiefmino",
+   "adichiebiz"
+  ]
+ },
+ {
+  "key": "ng-2007-achebe-booker",
+  "date": "2007-06-13",
+  "title": "Chinua Achebe wins the Man Booker International Prize",
+  "category": "people",
+  "subjects": [
+   "literature",
+   "heroes"
+  ],
+  "place": null,
+  "body": "Achebe was honoured for his body of work, which the judges said had inaugurated the modern African novel.",
+  "sources": [
+   "achebemg",
+   "achebebooker"
+  ]
+ },
+ {
+  "key": "ng-2007-ekwensi-dies",
+  "date": "2007-11-04",
+  "title": "Cyprian Ekwensi dies",
+  "category": "people",
+  "subjects": [
+   "literature"
+  ],
+  "place": "Enugu",
+  "body": "The novelist, short-story writer and children's author died aged 86.",
+  "sources": [
+   "ekwensi",
+   "ekwensiasc"
+  ]
+ },
+ {
+  "key": "ng-2012-yekini-dies",
+  "date": "2012-05-04",
+  "title": "Rashidi Yekini dies",
+  "category": "people",
+  "subjects": [
+   "sports"
+  ],
+  "place": "Ibadan",
+  "body": "Nigeria's record goalscorer, with 37 international goals, died aged 48.",
+  "sources": [
+   "cablefallen",
+   "monitor94"
+  ]
+ },
+ {
+  "key": "ng-2014-akunyili-dies",
+  "date": "2014-06-07",
+  "title": "Dora Akunyili dies",
+  "category": "people",
+  "subjects": [
+   "health",
+   "heroes"
+  ],
+  "place": null,
+  "body": "The former NAFDAC chief, who led the fight against fake drugs, died aged 59.",
+  "sources": [
+   "akunyili",
+   "akunyilivg"
+  ]
+ },
+ {
+  "key": "ng-2016-keshi-dies",
+  "date": "2016-06-07",
+  "title": "Stephen Keshi dies",
+  "category": "people",
+  "subjects": [
+   "sports",
+   "heroes"
+  ],
+  "place": "Benin City",
+  "body": "The 1994 AFCON-winning captain, who also coached Nigeria to the 2013 title, died aged 54.",
+  "sources": [
+   "cablefallen",
+   "keshi"
+  ]
+ },
+ {
+  "key": "ng-2019-okara-dies",
+  "date": "2019-03-25",
+  "title": "Gabriel Okara dies",
+  "category": "people",
+  "subjects": [
+   "literature"
+  ],
+  "place": "Yenagoa",
+  "body": "The poet and novelist, author of The Voice, died aged 97.",
+  "sources": [
+   "okaraasc",
+   "okarabd"
+  ]
+ },
+ {
+  "key": "ng-2020-jpclark-dies",
+  "date": "2020-10-13",
+  "title": "J.P. Clark dies",
+  "category": "people",
+  "subjects": [
+   "literature"
+  ],
+  "place": "Lagos",
+  "body": "The poet and playwright, one of the pioneers of modern Nigerian literature, died aged 85.",
+  "sources": [
+   "jpclarkasc",
+   "jpclarkdt"
+  ]
+ },
+ {
+  "key": "ng-2021-ngozi-wto",
+  "date": "2021-03-01",
+  "title": "Ngozi Okonjo-Iweala takes office at the WTO",
+  "category": "people",
+  "subjects": [
+   "economy",
+   "heroes"
+  ],
+  "place": "Geneva",
+  "body": "The former finance minister became Director-General of the World Trade Organization, the first woman and first African in the role.",
+  "sources": [
+   "ngoziiisd",
+   "ngoziun"
+  ]
+ },
+ {
+  "key": "ng-2021-grammy",
+  "date": "2021-03-14",
+  "title": "Burna Boy and Wizkid win Grammys",
+  "category": "event",
+  "subjects": [
+   "culture"
+  ],
+  "place": "Los Angeles",
+  "body": "Burna Boy won Best Global Music Album for Twice As Tall, and Wizkid shared Best Music Video for Brown Skin Girl.",
+  "sources": [
+   "grammy",
+   "burnathisday"
+  ]
+ },
+ {
+  "key": "ng-2021-lagos-ibadan-rail",
+  "date": "2021-06-10",
+  "title": "Lagos-Ibadan standard gauge railway opens",
+  "category": "milestone",
+  "subjects": [
+   "economy"
+  ],
+  "place": "Lagos",
+  "body": "The 157-kilometre double-track line was commissioned for commercial service.",
+  "sources": [
+   "railsh",
+   "railfmino"
+  ]
+ },
+ {
+  "key": "ng-2022-amusan",
+  "date": "2022-07-24",
+  "title": "Tobi Amusan sets a world record and wins world gold",
+  "category": "event",
+  "subjects": [
+   "sports",
+   "heroes"
+  ],
+  "place": "Eugene",
+  "body": "She ran 12.12 seconds in the 100m hurdles semi-final, a world record, then won the final.",
+  "sources": [
+   "amusanwa",
+   "amusanoly"
+  ]
+ },
+ {
+  "key": "ng-2023-lekki-port",
+  "date": "2023-01-23",
+  "title": "Lekki Deep Sea Port is commissioned",
+  "category": "milestone",
+  "subjects": [
+   "economy"
+  ],
+  "place": "Lagos",
+  "body": "Nigeria's first deep sea port opened in the Lekki Free Zone.",
+  "sources": [
+   "lekkiport",
+   "lekkiportntu"
+  ]
+ },
+ {
+  "key": "ng-2023-blue-line",
+  "date": "2023-01-24",
+  "title": "Lagos Blue Line rail is commissioned",
+  "category": "milestone",
+  "subjects": [
+   "economy"
+  ],
+  "place": "Lagos",
+  "body": "The first phase of the electric light rail line, from Marina to Mile 2, was inaugurated.",
+  "sources": [
+   "blueline",
+   "bluelinecd"
+  ]
+ },
+ {
+  "key": "ng-2023-dangote",
+  "date": "2023-05-22",
+  "title": "Dangote Petroleum Refinery is commissioned",
+  "category": "milestone",
+  "subjects": [
+   "economy",
+   "big-news"
+  ],
+  "place": "Lagos",
+  "body": "The 650,000-barrel-a-day refinery was commissioned at Ibeju-Lekki.",
+  "sources": [
+   "dangotesp",
+   "dangoteaj"
+  ]
+ },
+ {
+  "key": "ng-2024-maiyegun-dies",
+  "date": "2024-08-26",
+  "title": "Nojim Maiyegun dies",
+  "category": "people",
+  "subjects": [
+   "sports",
+   "heroes"
+  ],
+  "place": null,
+  "body": "The boxer who won Nigeria's first Olympic medal, a bronze at Tokyo 1964, died aged 83.",
+  "sources": [
+   "maiyegun",
+   "maiyegungiba"
+  ]
+ },
+ {
+  "key": "ng-2025-wafcon",
+  "date": "2025-07-26",
+  "title": "Super Falcons win a tenth Women's Africa Cup of Nations",
+  "category": "event",
+  "subjects": [
+   "sports",
+   "big-news"
+  ],
+  "place": "Rabat",
+  "body": "Nigeria came from two goals down to beat hosts Morocco 3-2 in the final.",
+  "sources": [
+   "wafconaj",
+   "wafconcaf"
+  ]
+ },
+ {
+  "key": "ng-born-tutuola",
+  "date": "1920-06-20",
+  "title": "Amos Tutuola is born",
+  "category": "people",
+  "subjects": [
+   "literature"
+  ],
+  "place": "Abeokuta",
+  "body": "Author of The Palm-Wine Drinkard, built on Yoruba folk tales.",
+  "sources": [
+   "tutuola",
+   "tutuolaeb"
+  ]
+ },
+ {
+  "key": "ng-born-okara",
+  "date": "1921-04-24",
+  "title": "Gabriel Okara is born",
+  "category": "people",
+  "subjects": [
+   "literature"
+  ],
+  "place": null,
+  "body": "Poet and novelist, author of The Voice.",
+  "sources": [
+   "okaraasc",
+   "okarabd"
+  ]
+ },
+ {
+  "key": "ng-born-ekwensi",
+  "date": "1921-09-26",
+  "title": "Cyprian Ekwensi is born",
+  "category": "people",
+  "subjects": [
+   "literature"
+  ],
+  "place": "Minna",
+  "body": "Novelist, broadcaster and pharmacist.",
+  "sources": [
+   "ekwensi",
+   "ekwensigd"
+  ]
+ },
+ {
+  "key": "ng-born-dicktiger",
+  "date": "1929-08-14",
+  "title": "Dick Tiger is born",
+  "category": "people",
+  "subjects": [
+   "sports"
+  ],
+  "place": null,
+  "body": "Born Richard Ihetu, he became a world champion at two weights.",
+  "sources": [
+   "dicktiger"
+  ]
+ },
+ {
+  "key": "ng-born-akunyili",
+  "date": "1954-07-14",
+  "title": "Dora Akunyili is born",
+  "category": "people",
+  "subjects": [
+   "health",
+   "heroes"
+  ],
+  "place": "Makurdi",
+  "body": "Pharmacist and head of NAFDAC who fought counterfeit medicines.",
+  "sources": [
+   "akunyili",
+   "akunyilivg"
+  ]
+ },
+ {
+  "key": "ng-born-solarin",
+  "date": "1916-08-20",
+  "title": "Tai Solarin is born",
+  "category": "people",
+  "subjects": [
+   "education",
+   "heroes"
+  ],
+  "place": "Ikenne",
+  "body": "Educator and social critic who founded Mayflower School.",
+  "sources": [
+   "solarin"
+  ]
+ },
+ {
+  "key": "ng-1968-onitsha",
+  "date": "1968-03-22",
+  "title": "Federal troops capture Onitsha",
+  "category": "event",
+  "subjects": [
+   "war",
+   "military"
+  ],
+  "place": null,
+  "body": "Federal forces took the Niger river town of Onitsha during the Civil War.",
+  "sources": [
+   "uca"
+  ]
+ },
+ {
+  "key": "ng-1968-port-harcourt",
+  "date": "1968-05-18",
+  "title": "Federal troops capture Port Harcourt",
+  "category": "event",
+  "subjects": [
+   "war",
+   "military"
+  ],
+  "place": null,
+  "body": "Federal forces took the port city of Port Harcourt during the Civil War.",
+  "sources": [
+   "uca"
+  ]
+ },
+ {
+  "key": "ng-1968-aba",
+  "date": "1968-09-04",
+  "title": "Federal troops capture Aba",
+  "category": "event",
+  "subjects": [
+   "war",
+   "military"
+  ],
+  "place": null,
+  "body": "Aba fell to federal forces during the Civil War.",
+  "sources": [
+   "uca"
+  ]
+ },
+ {
+  "key": "ng-1977-constituent-assembly",
+  "date": "1977-10-06",
+  "title": "Constituent Assembly opens",
+  "category": "government",
+  "subjects": [
+   "politics"
+  ],
+  "place": null,
+  "body": "The assembly met to debate the draft constitution for a return to civilian rule.",
+  "sources": [
+   "uca"
+  ]
+ },
+ {
+  "key": "ng-1978-parties",
+  "date": "1978-09-21",
+  "title": "Ban on political parties is lifted",
+  "category": "politics",
+  "subjects": [
+   "politics"
+  ],
+  "place": null,
+  "body": "The military government allowed political parties to form ahead of the 1979 elections.",
+  "sources": [
+   "uca"
+  ]
+ },
+ {
+  "key": "ng-1979-election",
+  "date": "1979-08-11",
+  "title": "Shehu Shagari wins the presidential election",
+  "category": "politics",
+  "subjects": [
+   "politics"
+  ],
+  "place": null,
+  "body": "Shagari of the NPN won the first presidential election of the Second Republic.",
+  "sources": [
+   "uca"
+  ]
+ },
+ {
+  "key": "ng-1983-election",
+  "date": "1983-08-06",
+  "title": "Presidential election returns Shagari",
+  "category": "politics",
+  "subjects": [
+   "politics"
+  ],
+  "place": null,
+  "body": "Shehu Shagari was re-elected, months before the Second Republic ended.",
+  "sources": [
+   "uca"
+  ]
+ },
+ {
+  "key": "ng-1989-constitution",
+  "date": "1989-05-03",
+  "title": "New constitution is published",
+  "category": "government",
+  "subjects": [
+   "politics"
+  ],
+  "place": null,
+  "body": "The Babangida government promulgated the constitution for the planned Third Republic.",
+  "sources": [
+   "uca"
+  ]
+ },
+ {
+  "key": "ng-1999-constitution",
+  "date": "1999-05-05",
+  "title": "1999 Constitution is signed into law",
+  "category": "government",
+  "subjects": [
+   "politics"
+  ],
+  "place": null,
+  "body": "General Abdulsalami Abubakar signed the constitution that came into force with civilian rule on 29 May.",
+  "sources": [
+   "uca"
+  ]
+ },
+ {
+  "key": "ng-2003-election",
+  "date": "2003-04-19",
+  "title": "Olusegun Obasanjo is re-elected",
+  "category": "politics",
+  "subjects": [
+   "politics"
+  ],
+  "place": null,
+  "body": "Obasanjo won a second term as President.",
+  "sources": [
+   "uca"
+  ]
+ },
+ {
+  "key": "ng-2007-election",
+  "date": "2007-04-21",
+  "title": "Umaru Musa Yar'Adua is elected President",
+  "category": "politics",
+  "subjects": [
+   "politics"
+  ],
+  "place": null,
+  "body": "The election paved the way for the first civilian-to-civilian handover.",
+  "sources": [
+   "uca"
+  ]
+ },
+ {
+  "key": "ng-2011-election",
+  "date": "2011-04-16",
+  "title": "Goodluck Jonathan wins the presidential election",
+  "category": "politics",
+  "subjects": [
+   "politics"
+  ],
+  "place": null,
+  "body": "Jonathan won a full term after serving out Yar'Adua's.",
+  "sources": [
+   "uca"
+  ]
+ },
+ {
+  "key": "ng-2013-emergency",
+  "date": "2013-05-14",
+  "title": "State of emergency declared in Borno, Yobe and Adamawa",
+  "category": "government",
+  "subjects": [
+   "security"
+  ],
+  "place": null,
+  "body": "The federal government declared emergency rule in three north-eastern states to fight the Boko Haram insurgency.",
+  "sources": [
+   "uca"
+  ]
+ },
+ {
+  "key": "ng-2019-election",
+  "date": "2019-02-23",
+  "title": "Muhammadu Buhari is re-elected",
+  "category": "politics",
+  "subjects": [
+   "politics"
+  ],
+  "place": null,
+  "body": "Buhari won a second term in the general election.",
+  "sources": [
+   "uca"
+  ]
  }
 ]
