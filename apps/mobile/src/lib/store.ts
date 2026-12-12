@@ -1,0 +1,166 @@
+import AsyncStorage from '@react-native-async-storage/async-storage';
+import { randomUUID } from 'expo-crypto';
+import { create } from 'zustand';
+import { createJSONStorage, persist } from 'zustand/middleware';
+import { demoFamily } from './demo';
+import { enqueue } from './syncCore';
+import type { Change, FamilyRecord, Person, RelKind, Relationship, Role, TableName, TreeMember } from './types';
+
+export const newId = () => randomUUID();
+const now = () => new Date().toISOString();
+
+export type Mode = 'demo' | 'cloud';
+export type SyncStatus = 'idle' | 'syncing' | 'offline' | 'error';
+
+interface State {
+  mode: Mode | null;
+  userId: string | null;
+  email: string | null;
+  treeId: string | null;
+  treeName: string;
+  role: Role;
+  selfId: string | null;
+  focusId: string | null;
+  members: TreeMember[];
+  people: Record<string, Person>;
+  relationships: Record<string, Relationship>;
+  records: Record<string, FamilyRecord>;
+  outbox: Change[];
+  lastPulledAt: string | null;
+  syncStatus: SyncStatus;
+  syncError: string | null;
+  lastSyncedAt: string | null;
+  hydrated: boolean;
+}
+
+interface Actions {
+  startDemo(): void;
+  startCloud(userId: string, email: string | null): void;
+  setTree(treeId: string, name: string, role: Role): void;
+  reset(): void;
+  setFocus(id: string | null): void;
+  setSelf(id: string): void;
+  savePerson(p: Partial<Person> & { id?: string }): Person;
+  deletePerson(id: string): void;
+  link(kind: RelKind, a: string, b: string): Relationship;
+  unlink(relId: string): void;
+  saveRecord(r: Partial<FamilyRecord> & { id?: string }): FamilyRecord;
+  deleteRecord(id: string): void;
+  _patch(p: Partial<State>): void;
+}
+
+const empty: Omit<State, 'hydrated'> = {
+  mode: null, userId: null, email: null, treeId: null, treeName: 'My family', role: 'owner', selfId: null, focusId: null,
+  members: [], people: {}, relationships: {}, records: {}, outbox: [], lastPulledAt: null,
+  syncStatus: 'idle', syncError: null, lastSyncedAt: null,
+};
+
+/** Called after each local change; the sync module registers itself here to avoid an import cycle. */
+let onChange: () => void = () => {};
+export const setChangeListener = (fn: () => void) => { onChange = fn; };
+
+export const useStore = create<State & Actions>()(
+  persist(
+    (set, get) => {
+      /** Applies a row locally and queues it for the server (cloud mode only). */
+      const put = <T extends Person | Relationship | FamilyRecord>(table: TableName, row: T) => {
+        const s = get();
+        const patch = { [table]: { ...s[table], [row.id]: row } } as Partial<State>;
+        if (s.mode === 'cloud') patch.outbox = enqueue(s.outbox, table, row, newId(), now());
+        set(patch);
+        onChange();
+        return row;
+      };
+      const stamp = () => ({ updated_at: now(), created_by: get().userId });
+
+      return {
+        ...empty,
+        hydrated: false,
+        startDemo() {
+          const treeId = newId();
+          const fam = demoFamily(treeId, newId, now());
+          const byId = <T extends { id: string }>(xs: T[]) => Object.fromEntries(xs.map((x) => [x.id, x]));
+          set({
+            ...empty, mode: 'demo', userId: 'demo', treeId, treeName: 'Okafor family (sample)', role: 'owner',
+            selfId: fam.selfId, focusId: fam.selfId,
+            people: byId(fam.people), relationships: byId(fam.relationships), records: byId(fam.records),
+            members: [{ tree_id: treeId, user_id: 'demo', role: 'owner', display_name: 'You' }],
+          });
+        },
+        startCloud(userId, email) {
+          const s = get();
+          // A different account on this device starts from a clean slate.
+          if (s.mode !== 'cloud' || s.userId !== userId) set({ ...empty, mode: 'cloud', userId, email });
+          else set({ email });
+        },
+        setTree(treeId, name, role) {
+          const s = get();
+          if (s.treeId && s.treeId !== treeId) set({ people: {}, relationships: {}, records: {}, outbox: [], lastPulledAt: null, selfId: null, focusId: null });
+          set({ treeId, treeName: name, role });
+        },
+        reset() { set({ ...empty }); },
+        setFocus(id) { set({ focusId: id }); },
+        setSelf(id) { set({ selfId: id, focusId: get().focusId ?? id }); },
+
+        savePerson(p) {
+          const s = get();
+          const prev = p.id ? s.people[p.id] : undefined;
+          const row: Person = {
+            given_name: '', family_name: '', other_names: null, sex: 'unknown', birth_date: null, birth_place: null,
+            death_date: null, death_place: null, is_living: true, bio: null, linked_user_id: null, deleted_at: null,
+            ...prev, ...p, id: p.id ?? newId(), tree_id: s.treeId!, ...stamp(),
+            created_by: prev?.created_by ?? s.userId,
+          };
+          return put('people', row);
+        },
+        deletePerson(id) {
+          const s = get();
+          const p = s.people[id];
+          if (!p) return;
+          for (const r of Object.values(s.relationships)) {
+            if (!r.deleted_at && (r.person_a === id || r.person_b === id)) get().unlink(r.id);
+          }
+          put('people', { ...p, deleted_at: now(), updated_at: now() });
+          if (get().focusId === id) set({ focusId: get().selfId });
+        },
+        link(kind, a, b) {
+          const s = get();
+          const row: Relationship = { id: newId(), tree_id: s.treeId!, kind, person_a: a, person_b: b, deleted_at: null, ...stamp() };
+          return put('relationships', row);
+        },
+        unlink(relId) {
+          const r = get().relationships[relId];
+          if (r) put('relationships', { ...r, deleted_at: now(), updated_at: now() });
+        },
+        saveRecord(r) {
+          const s = get();
+          const prev = r.id ? s.records[r.id] : undefined;
+          const row: FamilyRecord = {
+            kind: 'story', title: '', body: '', event_date: null, place: null, person_ids: [], deleted_at: null,
+            ...prev, ...r, id: r.id ?? newId(), tree_id: s.treeId!, ...stamp(),
+            created_by: prev?.created_by ?? s.userId,
+          };
+          return put('records', row);
+        },
+        deleteRecord(id) {
+          const r = get().records[id];
+          if (r) put('records', { ...r, deleted_at: now(), updated_at: now() });
+        },
+        _patch(p) { set(p); },
+      };
+    },
+    {
+      name: 'nexuss-store-v1',
+      storage: createJSONStorage(() => AsyncStorage),
+      partialize: ({ hydrated, syncStatus, syncError, ...rest }) => rest,
+      onRehydrateStorage: () => () => useStore.setState({ hydrated: true }),
+    },
+  ),
+);
+
+// ---- Selectors ----
+const alive = <T extends { deleted_at: string | null }>(m: Record<string, T>) => Object.values(m).filter((x) => !x.deleted_at);
+export const usePeople = () => alive(useStore((s) => s.people));
+export const useRels = () => alive(useStore((s) => s.relationships));
+export const useRecords = () => alive(useStore((s) => s.records));
+export const canEdit = (role: Role) => role === 'owner' || role === 'editor';

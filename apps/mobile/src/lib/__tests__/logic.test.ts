@@ -1,0 +1,112 @@
+import { describe, expect, it } from 'vitest';
+import { composeDate, formatDate, isValidPartialDate, lifespan, dateSortKey } from '../dates';
+import { relationshipProblem, siblingsOf, connected } from '../family';
+import { layoutTree } from '../treeLayout';
+import { enqueue, mergeRows, pendingIds, newestStamp, isNetworkError } from '../syncCore';
+import type { Relationship, Person } from '../types';
+
+const rel = (id: string, kind: 'parent' | 'spouse', a: string, b: string, deleted = false): Relationship => ({
+  id, kind, person_a: a, person_b: b, tree_id: 't', created_by: null, updated_at: '2026-01-01', deleted_at: deleted ? '2026-01-02' : null,
+});
+
+describe('dates', () => {
+  it('accepts partial dates and rejects impossible ones', () => {
+    expect(isValidPartialDate('1960')).toBe(true);
+    expect(isValidPartialDate('1960-10')).toBe(true);
+    expect(isValidPartialDate('1960-10-01')).toBe(true);
+    expect(isValidPartialDate('1961-02-29')).toBe(false);
+    expect(isValidPartialDate('1960-02-29')).toBe(true);
+    expect(isValidPartialDate('1960-13')).toBe(false);
+    expect(isValidPartialDate('60')).toBe(false);
+  });
+  it('composes from inputs', () => {
+    expect(composeDate('', null, '')).toBeNull();
+    expect(composeDate('', null, '1931')).toBe('1931');
+    expect(composeDate('', 10, '1960')).toBe('1960-10');
+    expect(composeDate('1', 10, '1960')).toBe('1960-10-01');
+    expect(composeDate('31', 2, '1960')).toBeUndefined();
+    expect(composeDate('5', null, '1960')).toBeUndefined();
+    expect(composeDate('', 3, '')).toBeUndefined();
+  });
+  it('formats', () => {
+    expect(formatDate('1960-10-01')).toBe('1 October 1960');
+    expect(formatDate('1960-10')).toBe('October 1960');
+    expect(lifespan('1931', '2004', false)).toBe('1931 to 2004');
+    expect(lifespan('1988-05', null, true)).toBe('Born 1988');
+    expect(dateSortKey('1960') < dateSortKey('1960-01-02')).toBe(true);
+  });
+});
+
+describe('family rules', () => {
+  const rels = [rel('1', 'parent', 'gp', 'dad'), rel('2', 'parent', 'dad', 'me'), rel('3', 'parent', 'dad', 'sis'), rel('4', 'parent', 'mum', 'me')];
+  it('finds siblings', () => expect(siblingsOf('me', rels)).toEqual(['sis']));
+  it('blocks loops, duplicates and a third parent', () => {
+    expect(relationshipProblem('parent', 'me', 'gp', rels)).toMatch(/ancestor/);
+    expect(relationshipProblem('parent', 'dad', 'me', rels)).toMatch(/already/);
+    expect(relationshipProblem('parent', 'x', 'me', rels)).toMatch(/two parents/);
+    expect(relationshipProblem('spouse', 'me', 'me', rels)).toMatch(/themselves/);
+    expect(relationshipProblem('spouse', 'dad', 'mum', rels)).toBeNull();
+  });
+  it('ignores deleted links', () => {
+    expect(connected('me', [rel('9', 'parent', 'a', 'me', true)]).has('a')).toBe(false);
+  });
+});
+
+describe('tree layout', () => {
+  const rels = [
+    rel('s1', 'spouse', 'gp', 'gm'), rel('p1', 'parent', 'gp', 'dad'), rel('p2', 'parent', 'gm', 'dad'),
+    rel('s2', 'spouse', 'dad', 'mum'), rel('p3', 'parent', 'dad', 'me'), rel('p4', 'parent', 'mum', 'me'),
+    rel('p5', 'parent', 'dad', 'sis'), rel('p6', 'parent', 'mum', 'sis'),
+  ];
+  const ids = ['me', 'dad', 'mum', 'gp', 'gm', 'sis', 'stranger'];
+  const L = layoutTree(ids, rels, 'me');
+  const at = (id: string) => L.nodes.find((n) => n.id === id)!;
+  it('puts ancestors above and descendants below', () => {
+    expect(at('gp').y).toBeLessThan(at('dad').y);
+    expect(at('dad').y).toBeLessThan(at('me').y);
+    expect(at('me').y).toBe(at('sis').y);
+    expect(at('dad').y).toBe(at('mum').y);
+  });
+  it('keeps partners next to each other', () => {
+    expect(Math.abs(at('dad').x - at('mum').x)).toBe(120);
+    expect(Math.abs(at('gp').x - at('gm').x)).toBe(120);
+  });
+  it('keeps brothers and sisters together, with in-laws outside', () => {
+    const r2 = [...rels, rel('u1', 'parent', 'gp', 'uncle'), rel('u2', 'parent', 'gm', 'uncle')];
+    const L2 = layoutTree([...ids, 'uncle'], r2, 'me');
+    const x = (id: string) => L2.nodes.find((n) => n.id === id)!.x;
+    const between = (v: number, a: number, b: number) => v > Math.min(a, b) && v < Math.max(a, b);
+    expect(between(x('mum'), x('dad'), x('uncle'))).toBe(false);
+    expect(Math.abs(x('dad') - x('mum'))).toBe(120);
+  });
+  it('reports people with no link', () => expect(L.unlinked).toEqual(['stranger']));
+  it('draws one line per child and per couple', () => {
+    expect(L.edges.filter((e) => e.kind === 'child')).toHaveLength(3);
+    expect(L.edges.filter((e) => e.kind === 'spouse')).toHaveLength(2);
+  });
+  it('handles an empty tree', () => expect(layoutTree([], [], null).nodes).toEqual([]));
+});
+
+describe('sync rules', () => {
+  const p = (id: string, updated: string, name = 'A') => ({ id, updated_at: updated, given_name: name }) as unknown as Person;
+  it('keeps only the latest change per row', () => {
+    let ob = enqueue([], 'people', p('a', '1', 'A'), 'c1', 't1');
+    ob = enqueue(ob, 'people', p('b', '1'), 'c2', 't2');
+    ob = enqueue(ob, 'people', p('a', '2', 'B'), 'c3', 't3');
+    expect(ob.map((c) => c.id)).toEqual(['c2', 'c3']);
+    expect((ob[1].row as Person).given_name).toBe('B');
+  });
+  it('does not let the server overwrite unsent edits', () => {
+    const local = { a: p('a', '2026-01-05', 'Local'), b: p('b', '2026-01-01', 'Old') };
+    const out = mergeRows(local, [p('a', '2026-01-09', 'Server'), p('b', '2026-01-03', 'New'), p('c', '2026-01-02', 'C')], new Set(['a']));
+    expect(out.a.given_name).toBe('Local');
+    expect(out.b.given_name).toBe('New');
+    expect(out.c.given_name).toBe('C');
+    expect(pendingIds(enqueue([], 'records', p('z', '1') as never, 'x', 't'), 'records').has('z')).toBe(true);
+  });
+  it('tracks the newest stamp and spots network errors', () => {
+    expect(newestStamp(null, [{ updated_at: '2026-01-02' }, { updated_at: '2026-01-05' }])).toBe('2026-01-05');
+    expect(isNetworkError(new TypeError('Network request failed'))).toBe(true);
+    expect(isNetworkError({ message: 'new row violates row-level security policy' })).toBe(false);
+  });
+});
