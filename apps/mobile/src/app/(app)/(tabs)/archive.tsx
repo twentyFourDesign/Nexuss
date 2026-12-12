@@ -1,0 +1,59 @@
+import { router } from 'expo-router';
+import { useState } from 'react';
+import { View } from 'react-native';
+import { RecordCard } from '../../../components/RecordCard';
+import { Avatar, Button, Card, Chips, Empty, Field, Header, ListRow, Screen, T } from '../../../components/ui';
+import { dateSortKey, lifespan } from '../../../lib/dates';
+import { fullName, initials } from '../../../lib/family';
+import { canEdit, usePeople, useRecords, useStore } from '../../../lib/store';
+import type { RecordKind } from '../../../lib/types';
+
+type Filter = 'all' | RecordKind | 'people';
+
+export default function Archive() {
+  const { people: byId, role } = useStore();
+  const records = useRecords();
+  const people = usePeople();
+  const [q, setQ] = useState('');
+  const [f, setF] = useState<Filter>('all');
+  const needle = q.trim().toLowerCase();
+
+  const recs = records
+    .filter((r) => f === 'all' || r.kind === f)
+    .filter((r) => !needle || [r.title, r.body, r.place ?? '', ...r.person_ids.map((id) => fullName(byId[id]))].join(' ').toLowerCase().includes(needle))
+    .sort((a, b) => dateSortKey(b.event_date).localeCompare(dateSortKey(a.event_date)));
+  const ppl = people
+    .filter((p) => !needle || [fullName(p), p.other_names ?? '', p.birth_place ?? ''].join(' ').toLowerCase().includes(needle))
+    .sort((a, b) => fullName(a).localeCompare(fullName(b)));
+
+  return (
+    <Screen>
+      <Header title="Archive" sub="Everything your family has saved." right={canEdit(role) ? <Button title="Add" icon="plus" small onPress={() => router.push('/add')} style={{ paddingHorizontal: 14 }} /> : undefined} />
+      <Field label="Search" value={q} onChangeText={setQ} placeholder="Names, places, words in a story" returnKeyType="search" />
+      <Chips value={f} onChange={setF} options={[
+        { value: 'all', label: 'All records' }, { value: 'story', label: 'Stories' }, { value: 'milestone', label: 'Milestones' },
+        { value: 'document', label: 'Documents' }, { value: 'people', label: `People (${people.length})` },
+      ]} />
+      {f === 'people' ? (
+        ppl.length ? (
+          <Card style={{ paddingVertical: 4 }}>
+            {ppl.map((p) => (
+              <ListRow key={p.id} title={fullName(p)} sub={[lifespan(p.birth_date, p.death_date, p.is_living), p.birth_place].filter(Boolean).join(' · ')}
+                onPress={() => router.push(`/person/${p.id}`)} right={<Avatar label={initials(p)} size={32} tone={p.is_living ? 'emerald' : 'bronze'} />} />
+            ))}
+          </Card>
+        ) : <Empty icon="search" title="No one found" body="Try another spelling, or search by town." />
+      ) : recs.length ? (
+        <View>
+          <T v="caption" style={{ marginBottom: 8 }}>{recs.length} {recs.length === 1 ? 'record' : 'records'} · newest event first</T>
+          {recs.map((r) => <RecordCard key={r.id} r={r} people={byId} />)}
+        </View>
+      ) : needle ? (
+        <Empty icon="search" title="Nothing matches" body={`No records mention "${q.trim()}".`} />
+      ) : (
+        <Empty icon="book" title="Nothing here yet" body="Write a story, add a milestone, or describe a family document."
+          action={canEdit(role) ? 'Add a record' : undefined} onAction={() => router.push('/add')} />
+      )}
+    </Screen>
+  );
+}

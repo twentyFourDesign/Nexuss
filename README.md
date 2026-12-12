@@ -1,0 +1,81 @@
+# Nexuss
+
+Nexuss maps family lineage, the places families moved between, and the history they lived through. *Connecting Nigeria's stories.*
+
+This repository holds the app (iOS, Android and web from one codebase) and its Supabase backend.
+
+## What is built (milestone 1: core)
+
+| Area | What works |
+| --- | --- |
+| Accounts | Email sign-in with a 6-digit code. First sign-in creates the user's family tree and asks them to add themselves. |
+| Family tree | Drawn tree with ancestors above and descendants below. Tap a person to open them, add a relative or re-centre the tree. |
+| People | Add, edit and remove people. Dates can be just a year, or a month and year. Living or remembered. |
+| Relatives | Add a parent, partner, child or sibling, as a new person or by linking someone already in the tree. The app blocks a third parent, duplicates and loops (someone becoming their own ancestor). |
+| Records | Stories, milestones and documents, each with a date, place and the people in it. Each person has a life story built from their dates and records. |
+| Archive | Search across records and people, filtered by type. |
+| Offline | Everything is saved on the device first. Changes queue and sync when a connection returns, and the app shows what is waiting. |
+| Desktop | On wide screens (900 px and up, mainly the web app) a sidebar replaces the bottom tabs. |
+| Demo mode | "Explore a sample family" works without an account or a backend. |
+
+Not in this milestone (planned next): inviting relatives to the family circle, photos and media, public Timeline, Country history, Memorable Dates, hints, oral history recording, store and payments, organizations.
+
+## Layout
+
+```
+apps/mobile/            Expo app (expo-router), runs on iOS, Android and web
+  src/app/              Screens. (auth) = sign-in, (app) = signed-in area, (app)/(tabs) = Home, Tree, Archive, You
+  src/components/       Shared UI, built on the Nexuss brand (Emerald, Bronze, Parchment; Outfit and Lora)
+  src/lib/              Data model, local store, sync, tree layout, date and family rules
+supabase/migrations/    Database schema with row level security
+supabase/tests/         Access-rule tests that run the schema on an in-memory Postgres
+```
+
+## Run it
+
+Requires Node 20 or later.
+
+```sh
+cd apps/mobile
+npm install
+npx expo start          # press w for web, or scan the QR code with Expo Go
+```
+
+Without Supabase keys the app runs in demo mode only.
+
+## Connect Supabase
+
+1. Create a Supabase project.
+2. Run `supabase/migrations/20261212000000_core.sql` in the SQL editor, or `npx supabase db push` with the Supabase CLI.
+3. In **Authentication > Email Templates > Magic Link**, include the code so users can type it: `Your Nexuss code is {{ .Token }}`.
+4. Copy `apps/mobile/.env.example` to `apps/mobile/.env.local` and fill in the project URL and **publishable** key. Never use the secret key in the app.
+5. Restart `npx expo start`.
+
+## Checks
+
+```sh
+cd apps/mobile
+npm test                # tree layout, family rules, dates and sync rules
+npm run typecheck
+npx expo lint
+npm run build:web       # web build into apps/mobile/dist
+
+cd ../..
+npm install && npm run test:db   # database access rules
+```
+
+## How sync works
+
+- Every row has a client-made id, so people and records can be created offline.
+- Each change is applied on the device and added to an outbox. A newer edit to the same row replaces the queued one.
+- Sync sends the outbox (people first, then relationships, then records), then pulls everything changed on the server since the last pull.
+- The server stamps `updated_at` and `created_by`. Deletes are soft (`deleted_at`), so other devices learn about them.
+- A row with unsent local changes is never overwritten by a pull. Otherwise the newest server copy wins.
+
+## Access rules
+
+Members of a tree can read it. Owners and editors can write; viewers cannot. Nobody outside a tree can see or change it, and people cannot be linked across trees. `npm run test:db` checks each of these.
+
+## Building for the stores
+
+Use EAS: `npx eas-cli@latest build --platform all`. Bundle id: `com.nexussapp.app`.
