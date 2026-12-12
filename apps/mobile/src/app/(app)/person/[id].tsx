@@ -1,21 +1,26 @@
 import { router, useLocalSearchParams } from 'expo-router';
 import { useState } from 'react';
 import { Pressable, View } from 'react-native';
-import { Avatar, Button, Card, Empty, Icon, ListRow, Row, Screen, Section, Serif, T, Tag } from '../../../components/ui';
+import { AddPhotoButtons, PersonAvatar, PhotoGrid } from '../../../components/media';
+import { Banner, Button, Card, Empty, Icon, ListRow, Row, Screen, Section, Serif, T, Tag } from '../../../components/ui';
+import { claimPerson } from '../../../lib/circle';
 import { KIND_LABEL } from '../../../components/RecordCard';
 import { dateSortKey, formatDate, lifespan } from '../../../lib/dates';
-import { childrenOf, fullName, initials, parentsOf, siblingsOf, spousesOf } from '../../../lib/family';
+import { childrenOf, fullName, parentsOf, siblingsOf, spousesOf } from '../../../lib/family';
 import { RELATION_LABEL, type Relation } from '../../../lib/relate';
-import { canEdit, useRecords, useRels, useStore } from '../../../lib/store';
+import { canEdit, useMedia, useRecords, useRels, useStore } from '../../../lib/store';
 import { color } from '../../../theme';
 
 export default function PersonPage() {
   const { id, add } = useLocalSearchParams<{ id: string; add?: string }>();
-  const { people: byId, selfId, role, setFocus, unlink } = useStore();
+  const { people: byId, selfId, role, setFocus, unlink, savePerson, mode } = useStore();
+  const allMedia = useMedia();
+  const [claimErr, setClaimErr] = useState<string | null>(null);
   const rels = useRels();
   const records = useRecords();
   const [adding, setAdding] = useState(add === '1');
   const [editLinks, setEditLinks] = useState(false);
+  const [showPhotos, setShowPhotos] = useState(false);
   const p = byId[id];
   const editable = canEdit(role);
 
@@ -35,6 +40,7 @@ export default function PersonPage() {
     ...(!p.is_living ? [{ key: 'd', date: p.death_date, title: `Died${p.death_place ? ' in ' + p.death_place : ''}`, kind: 'Death', go: undefined }] : []),
   ].sort((a, b) => dateSortKey(a.date).localeCompare(dateSortKey(b.date)));
 
+  const photos = allMedia.filter((m) => m.kind === 'photo' && m.person_ids.includes(p.id));
   const addRel = (relation: Relation) => router.push({ pathname: '/person/edit', params: { relation, of: p.id } });
 
   return (
@@ -44,7 +50,9 @@ export default function PersonPage() {
       </Pressable>
 
       <Row gap={16} style={{ alignItems: 'center', marginTop: 4 }}>
-        <Avatar label={initials(p)} size={72} tone={p.is_living ? 'emerald' : 'bronze'} />
+        <Pressable accessibilityRole="button" accessibilityLabel="Profile photo" disabled={!editable} onPress={() => setShowPhotos(true)}>
+          <PersonAvatar person={p} size={76} />
+        </Pressable>
         <View style={{ flex: 1 }}>
           <T v="h1">{name}</T>
           {p.other_names ? <T v="muted">{p.other_names}</T> : null}
@@ -69,6 +77,13 @@ export default function PersonPage() {
             <ListRow key={r} icon={r === 'parent' ? 'users' : r === 'spouse' ? 'heart' : r === 'child' ? 'user' : 'users'} title={RELATION_LABEL[r]} onPress={() => addRel(r)} />
           ))}
         </Card>
+      ) : null}
+
+      {!selfId && !p.linked_user_id ? (
+        <View style={{ marginTop: 12 }}>
+          {claimErr ? <Banner tone="red"><T v="caption">{claimErr}</T></Banner> : null}
+          <Button title="This is me" kind="bronze" small onPress={() => claimPerson(p.id).catch((e) => setClaimErr((e as Error).message))} />
+        </View>
       ) : null}
 
       {p.bio ? <Card style={{ marginTop: 16 }}><T v="story">{p.bio}</T></Card> : null}
@@ -97,6 +112,16 @@ export default function PersonPage() {
         ) : (
           <Card><T v="muted">No relatives linked yet.{editable ? ' Use Add relative to connect them.' : ''}</T></Card>
         )}
+      </Section>
+
+      <Section title={`Photos${photos.length ? ` (${photos.length})` : ''}`}>
+        {photos.length ? <PhotoGrid items={photos.slice(0, 9)} /> : !editable ? <Card><T v="muted">No photos yet.</T></Card> : null}
+        {editable && (showPhotos || !photos.length) ? (
+          <View style={{ marginTop: 10 }}>
+            <AddPhotoButtons personIds={[p.id]} onAdded={(m) => { if (!p.photo_media_id) savePerson({ id: p.id, photo_media_id: m.id }); router.push(`/media/${m.id}?new=1`); }} />
+            {mode !== 'cloud' ? <T v="caption" style={{ marginTop: 6 }}>In the sample family, photos stay on this device.</T> : null}
+          </View>
+        ) : editable ? <Button title="Add a photo" kind="ghost" small icon="plus" onPress={() => setShowPhotos(true)} style={{ marginTop: 6, alignSelf: 'flex-start' }} /> : null}
       </Section>
 
       <Section title="Life story" action={editable ? 'Add' : undefined} onAction={() => router.push({ pathname: '/record/edit', params: { kind: 'milestone', person: p.id } })}>

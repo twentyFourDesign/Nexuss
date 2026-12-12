@@ -3,18 +3,19 @@ import { useState } from 'react';
 import { View } from 'react-native';
 import { ConfirmDelete } from '../../../components/forms';
 import { SyncPill } from '../../../components/SyncPill';
-import { Avatar, Banner, Button, Card, Header, ListRow, Screen, Section, T, Tag } from '../../../components/ui';
+import { PersonAvatar } from '../../../components/media';
+import { Banner, Button, Card, Header, ListRow, Screen, Section, T, Tag } from '../../../components/ui';
 import { lifespan } from '../../../lib/dates';
-import { fullName, initials } from '../../../lib/family';
+import { fullName } from '../../../lib/family';
 import { usePeople, useRecords, useStore } from '../../../lib/store';
-import { syncNow } from '../../../lib/sync';
+import { switchTree, syncNow } from '../../../lib/sync';
 import { supabase } from '../../../lib/supabase';
 
 const ROLE = { owner: 'Owner', editor: 'Editor', viewer: 'Viewer' } as const;
 
 export default function You() {
   const st = useStore();
-  const { mode, email, selfId, people: byId, treeName, members, outbox, lastSyncedAt, syncError, role } = st;
+  const { mode, email, selfId, people: byId, treeName, members, outbox, lastSyncedAt, syncError, role, trees, treeId, uploads } = st;
   const me = selfId ? byId[selfId] : undefined;
   const people = usePeople();
   const records = useRecords();
@@ -32,7 +33,7 @@ export default function You() {
       {me ? (
         <Card onPress={() => router.push(`/person/${me.id}`)} accessibilityLabel="Open your profile">
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 14 }}>
-            <Avatar label={initials(me)} size={56} />
+            <PersonAvatar person={me} size={56} />
             <View style={{ flex: 1 }}>
               <T v="h2">{fullName(me)}</T>
               <T v="caption">{[lifespan(me.birth_date, null, true), email].filter(Boolean).join(' · ') || 'Your place in the tree'}</T>
@@ -43,20 +44,30 @@ export default function You() {
 
       <Section title="Family circle">
         <Card style={{ paddingVertical: 4 }}>
-          <ListRow icon="tree" title={treeName} sub={`${people.length} people · ${records.length} records · you are ${ROLE[role].toLowerCase()}`} />
-          {members.map((m) => (
-            <ListRow key={m.user_id} icon="user" title={m.user_id === st.userId ? `${m.display_name ?? 'You'} (you)` : m.display_name ?? 'Family member'} right={<Tag label={ROLE[m.role]} tone={m.role === 'owner' ? 'green' : 'bronze'} />} />
-          ))}
+          <ListRow icon="users" title={treeName} sub={`${people.length} people · ${records.length} records · ${members.length} ${members.length === 1 ? 'member' : 'members'} · you are ${ROLE[role].toLowerCase()}`} onPress={() => router.push('/circle')} />
+          <ListRow icon="image" title="Photos" sub="Every photo in this family archive" onPress={() => router.push('/gallery')} />
+          {mode === 'cloud' ? <ListRow icon="plus" title="Join another family tree" sub="Enter a code a relative sent you" onPress={() => router.push('/join')} /> : null}
         </Card>
-        <T v="caption" style={{ marginTop: 6 }}>Inviting relatives to edit with you comes in the next release.</T>
       </Section>
+
+      {trees.length > 1 ? (
+        <Section title="Your family trees">
+          <Card style={{ paddingVertical: 4 }}>
+            {trees.map((t) => (
+              <ListRow key={t.id} icon="tree" title={t.name} sub={ROLE[t.role]}
+                onPress={t.id === treeId ? undefined : async () => { setBusy(true); await switchTree(t.id); setBusy(false); router.navigate('/'); }}
+                right={t.id === treeId ? <Tag label="Open now" /> : undefined} />
+            ))}
+          </Card>
+        </Section>
+      ) : null}
 
       <Section title="Saving and sync">
         <Card>
           <SyncPill />
           {mode === 'cloud' ? (
             <View style={{ marginTop: 10, gap: 4 }}>
-              <T v="body">{outbox.length ? `${outbox.length} change${outbox.length > 1 ? 's' : ''} saved on this device, waiting to send.` : 'Everything on this device is saved to your account.'}</T>
+              <T v="body">{outbox.length || uploads.length ? `${outbox.length + uploads.length} change${outbox.length + uploads.length > 1 ? 's' : ''} saved on this device, waiting to send.` : 'Everything on this device is saved to your account.'}</T>
               {lastSyncedAt ? <T v="caption">Last synced {new Date(lastSyncedAt).toLocaleString()}</T> : null}
               {syncError ? <Banner tone="red" icon="refresh"><T v="caption">{syncError}</T></Banner> : null}
               <Button title="Sync now" kind="secondary" small busy={busy} onPress={async () => { setBusy(true); await syncNow(); setBusy(false); }} style={{ marginTop: 8 }} />

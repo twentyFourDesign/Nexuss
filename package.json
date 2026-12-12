@@ -2,7 +2,7 @@
   "name": "nexuss-monorepo",
   "private": true,
   "scripts": {
-    "test:db": "node supabase/tests/rls.test.mjs"
+    "test:db": "node supabase/tests/run.mjs"
   },
   "devDependencies": {
     "@electric-sql/pglite": "^0.6.3"

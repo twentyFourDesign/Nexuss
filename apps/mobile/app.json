@@ -28,7 +28,18 @@
     "plugins": [
       "expo-router",
       "expo-font",
-      "expo-splash-screen"
+      "expo-splash-screen",
+      "expo-image",
+      "expo-audio",
+      "expo-web-browser",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Nexuss uses your photos so you can add family pictures and documents to your tree.",
+          "cameraPermission": "Nexuss uses the camera so you can photograph old family pictures and documents.",
+          "microphonePermission": false
+        }
+      ]
     ],
     "scheme": "nexuss",
     "experiments": {

@@ -43,6 +43,7 @@ export interface Person extends Row {
   is_living: boolean;
   bio: string | null;
   linked_user_id: string | null;
+  photo_media_id?: string | null;
 }
 
 /** kind 'parent': person_a is a parent of person_b. kind 'spouse': a and b are partners. */
@@ -61,18 +62,41 @@ export interface FamilyRecord extends Row {
   person_ids: string[];
 }
 
-export type TableName = 'people' | 'relationships' | 'records';
+export type MediaKind = 'photo' | 'audio' | 'document';
+export interface Media extends Row {
+  kind: MediaKind;
+  storage_path: string;
+  mime_type: string | null;
+  width: number | null;
+  height: number | null;
+  duration_ms: number | null;
+  size_bytes: number | null;
+  caption: string | null;
+  taken_date: PartialDate | null;
+  language: string | null;
+  person_ids: string[];
+  record_id: string | null;
+}
+
+/** A file waiting to be uploaded before its media row is sent. */
+export interface Upload { mediaId: string; path: string; uri: string; mime: string; attempts: number; error?: string }
+
+export interface TreeSummary { id: string; name: string; role: Role }
+
+export type TableName = 'people' | 'relationships' | 'records' | 'media';
 export type RowFor<T extends TableName> = T extends 'people'
   ? Person
   : T extends 'relationships'
     ? Relationship
-    : FamilyRecord;
+    : T extends 'records'
+      ? FamilyRecord
+      : Media;
 
 /** One local change waiting to be sent to the server. */
 export interface Change {
   id: string;
   table: TableName;
-  row: Person | Relationship | FamilyRecord;
+  row: Person | Relationship | FamilyRecord | Media;
   at: string;
   attempts: number;
   error?: string;

@@ -10,10 +10,11 @@ export default function AppLayout() {
   const mode = useStore((s) => s.mode);
   const treeId = useStore((s) => s.treeId);
   const selfId = useStore((s) => s.selfId);
+  const selfSkipped = useStore((s) => s.selfSkipped);
   const wide = useWide();
 
   if (!mode || !treeId) return <Redirect href="/start" />;
-  if (mode === 'cloud' && !selfId) return <Redirect href="/setup" />;
+  if (mode === 'cloud' && !selfId && !selfSkipped) return <Redirect href="/setup" />;
 
   const stack = (
     <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: color.parchment }, animation: wide ? 'none' : 'default' }}>

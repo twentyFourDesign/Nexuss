@@ -2,10 +2,14 @@ import NetInfo from '@react-native-community/netinfo';
 import { AppState } from 'react-native';
 import { newId, setChangeListener, useStore } from './store';
 import { supabase } from './supabase';
+import { pushUploads } from './media';
 import { isNetworkError, MAX_ATTEMPTS, mergeRows, newestStamp, pendingIds } from './syncCore';
 import type { Change, Role, TableName } from './types';
 
-const TABLES: TableName[] = ['people', 'relationships', 'records'];
+// Pull order. Push order differs: see push().
+const TABLES: TableName[] = ['people', 'relationships', 'records', 'media'];
+// records and media must exist before a person points at a photo; relationships need their people.
+const PUSH_ORDER: TableName[] = ['records', 'media', 'people', 'relationships'];
 let running: Promise<void> | null = null;
 let again = false;
 
@@ -28,8 +32,10 @@ async function syncOnce() {
   st._patch({ syncStatus: 'syncing', syncError: null });
 
   try {
+    await pushUploads();
     await push();
     await pull();
+    await refreshTrees();
     const left = useStore.getState().outbox.filter((c) => c.error);
     useStore.getState()._patch({
       syncStatus: left.length ? 'error' : 'idle',
@@ -48,9 +54,12 @@ function toServer(table: TableName, row: Change['row']) {
 }
 
 async function push() {
-  const queue = [...useStore.getState().outbox].filter((c) => c.attempts < MAX_ATTEMPTS);
-  // People first, so relationships and records never point at a person the server has not seen.
-  queue.sort((a, b) => TABLES.indexOf(a.table) - TABLES.indexOf(b.table));
+  const waitingFiles = new Set(useStore.getState().uploads.map((u) => u.mediaId));
+  const queue = [...useStore.getState().outbox]
+    .filter((c) => c.attempts < MAX_ATTEMPTS)
+    // A media row is sent only once its file is uploaded.
+    .filter((c) => !(c.table === 'media' && waitingFiles.has(c.row.id)));
+  queue.sort((a, b) => PUSH_ORDER.indexOf(a.table) - PUSH_ORDER.indexOf(b.table));
   for (const ch of queue) {
     const { error } = await supabase!.from(ch.table).upsert(toServer(ch.table, ch.row));
     if (error && isNetworkError(error)) throw error;
@@ -100,6 +109,26 @@ async function pull() {
     const me = Object.values(after.people).find((p) => p.linked_user_id === after.userId && !p.deleted_at);
     if (me) after.setSelf(me.id);
   }
+}
+
+/** The family trees this user belongs to, for the tree switcher. */
+export async function refreshTrees() {
+  const st = useStore.getState();
+  if (st.mode !== 'cloud' || !supabase || !st.userId) return;
+  const { data } = await supabase.from('tree_members').select('tree_id,role,trees(name)').eq('user_id', st.userId).order('joined_at');
+  if (!data) return;
+  const trees = (data as unknown as { tree_id: string; role: Role; trees: { name: string } | null }[]).map((m) => ({ id: m.tree_id, name: m.trees?.name ?? 'Family tree', role: m.role }));
+  const cur = trees.find((t) => t.id === st.treeId);
+  useStore.getState()._patch({ trees, ...(cur ? { role: cur.role, treeName: cur.name } : {}) });
+}
+
+/** Switches to another family tree the user belongs to and loads it. */
+export async function switchTree(id: string) {
+  const st = useStore.getState();
+  const t = st.trees.find((x) => x.id === id);
+  if (!t || id === st.treeId) return;
+  st.setTree(t.id, t.name, t.role);
+  await syncNow();
 }
 
 /**

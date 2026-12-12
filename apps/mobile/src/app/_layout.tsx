@@ -39,6 +39,7 @@ export default function RootLayout() {
         <Stack.Screen name="(auth)" />
         <Stack.Screen name="(app)" />
         <Stack.Screen name="setup" />
+        <Stack.Screen name="join" />
       </Stack>
     </SafeAreaProvider>
   );
