@@ -1,5 +1,5 @@
 import { SAMPLE_HISTORY } from './sampleHistory';
-import { byDate, matchEntry, safeSearch, type EntryFilter } from './historyFilter';
+import { byDate, headlineOrder, matchEntry, safeSearch, type EntryFilter } from './historyFilter';
 import { useStore } from './store';
 import { supabase } from './supabase';
 import type { HistoryEntry, Source } from './types';
@@ -34,8 +34,8 @@ export async function getEntry(id: string): Promise<HistoryEntry | null> {
   return data as HistoryEntry | null;
 }
 
-/** Entries on this day of the year, newest year first. */
-export const onThisDay = async (month: number, day: number) => (await listEntries({ month, day })).sort((a, b) => (b.year ?? 0) - (a.year ?? 0));
+/** Entries on this day of the year, the headline first (see headlineOrder). */
+export const onThisDay = async (month: number, day: number) => headlineOrder(await listEntries({ month, day }));
 
 export async function categoryCounts(): Promise<Record<string, number>> {
   const sb = cloud();

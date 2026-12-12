@@ -10,8 +10,8 @@ const [{ id: E1 }] = await as(A, () => q(`insert into history_entries (title,cat
 const e1 = (await q(`select status, featured, month, day, year, submitted_by from history_entries where id=$1`, [E1]))[0];
 ok(e1.status === 'pending' && !e1.featured, 'contributor cannot self-approve or feature');
 ok(e1.month === 1 && e1.day === 15 && e1.year === 1966 && e1.submitted_by === A, 'date parts and submitter set by the server');
-ok((await as(B, () => q(`select count(*)::int n from history_entries`)))[0].n === 0, 'others cannot see a pending entry');
-ok((await as(null, () => q(`select count(*)::int n from history_entries`)))[0].n === 0, 'signed-out visitors cannot see it either');
+ok((await as(B, () => q(`select count(*)::int n from history_entries where seed_key is null`)))[0].n === 0, 'others cannot see a pending entry');
+ok((await as(null, () => q(`select count(*)::int n from history_entries where seed_key is null`)))[0].n === 0, 'signed-out visitors cannot see it either');
 ok(/Only Nexuss admins/.test(await fails(() => as(A, () => q(`select review_history_entry($1,'approved')`, [E1])))), 'contributor cannot review');
 ok(/what to change/.test(await fails(() => as(ADM, () => q(`select review_history_entry($1,'changes','')`, [E1])))), 'asking for changes needs a note');
 await as(ADM, () => q(`select review_history_entry($1,'changes','Add the source page number')`, [E1]));
@@ -20,12 +20,12 @@ ok((await q(`select status, review_note from history_entries where id=$1`, [E1])
 await as(ADM, () => q(`select review_history_entry($1,'approved')`, [E1]));
 const ap = (await q(`select status, published_at, reviewed_by from history_entries where id=$1`, [E1]))[0];
 ok(ap.status === 'approved' && ap.published_at && ap.reviewed_by === ADM, 'admin approves; published time recorded');
-ok((await as(null, () => q(`select count(*)::int n from history_entries where month=1 and day=15`)))[0].n === 1, 'approved entry is public, found by day of year');
+ok((await as(null, () => q(`select count(*)::int n from history_entries where month=1 and day=15 and seed_key is null`)))[0].n === 1, 'approved entry is public, found by day of year');
 await fails(() => as(A, () => db.query(`update history_entries set title='Changed' where id=$1`, [E1])));
 ok((await q(`select title from history_entries where id=$1`, [E1]))[0].title === 'Fall of the First Republic', 'contributor cannot edit after approval');
 ok(await fails(() => as(A, () => db.query(`insert into history_entries (title,category,subjects,sources) values ('X entry','news','{astrology}',${src})`))), 'unknown subject rejected');
 await as(ADM, () => db.query(`insert into history_entries (title,category,event_date,status) values ('Abuja becomes the capital','government','1991-12-12','approved')`));
-ok((await q(`select count(*)::int n from history_entries where status='approved'`))[0].n === 2, 'admin posts directly, without a source requirement');
+ok((await q(`select count(*)::int n from history_entries where status='approved' and seed_key is null`))[0].n === 2, 'admin posts directly, without a source requirement');
 
 // posts
 ok(/own family tree/.test(await fails(() => as(B, () => db.query(`insert into public_posts (title,tree_id) values ('Not mine',$1)`, [T])))), 'cannot share from a tree you are not in');

@@ -84,11 +84,19 @@ All prices and delivery fees are placeholders in `supabase/migrations/2026121600
 | Team | Owner, editor, contributor; team codes like family invites; an organization always keeps an owner. |
 | Privacy | Organizations are never members of a family tree, so they cannot see any. Who follows an organization is private. |
 
+### Milestone 7: history data (Today in History)
+
+| Part | What it does |
+| --- | --- |
+| Dataset | 120 Nigerian events from 1 January 1900 to July 2025 in `data/history/nigeria-1900.json`: politics and government, the Civil War, state creation, heroes' births and deaths, literature, sport, health, education, culture and tourism. Every event names its sources (100 in `data/history/sources.json`, from Wikipedia, the Central Bank of Nigeria, UNESCO, the UN, the State House, the WHO, NobelPrize.org, university and news archives). 91 events have two or more sources. |
+| Seed | `scripts/build-history.mjs` checks the data and writes `supabase/migrations/20261218000000_history_seed.sql` and `apps/mobile/src/lib/historyData.ts`. Seeded rows are approved, carry a `seed_key` and update in place when the seed runs again. Run `npm run history` after editing the JSON; `npm run history:check` fails if the generated files are stale. |
+| Today in History | Notifications and the Today screen read these entries by day of the year. The day's headline is a featured event, then big national news, then the newest; yearly observances (Independence Day, Democracy Day, Armed Forces Remembrance Day) come last. Demo mode uses the same data. |
+
 Files are stored in a private Supabase Storage bucket, `media`, under `<tree id>/<media id>.<ext>`. Only members of that tree can open them, through links that expire after an hour.
 
 ## Status
 
-All six milestones are built. Before launch: connect Supabase and Paystack (below), check the sample history entries against sources, set real prices, and test on real phones with `npx expo run:ios` / `run:android` or an EAS development build.
+All seven milestones are built. Before launch: connect Supabase and Paystack (below), have an editor read the history seed (the events with a single source are listed by `npm run history`), set real prices, and test on real phones with `npx expo run:ios` / `run:android` or an EAS development build.
 
 ## Layout
 
@@ -132,6 +140,7 @@ npm run build:web       # web build into apps/mobile/dist
 
 cd ../..
 npm install && npm run test:db   # database access rules (one file per milestone)
+npm run history:check            # history seed is valid and up to date
 ```
 
 ## How sync works

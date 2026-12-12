@@ -33,3 +33,14 @@ export const byDate = (a: HistoryEntry, b: HistoryEntry) =>
 
 /** Removes characters that would break a PostgREST "or" filter. */
 export const safeSearch = (q: string) => q.replace(/[,().%*\\]/g, ' ').trim().slice(0, 60);
+
+/**
+ * Orders a day's entries for "Today in History": featured first, then big national news,
+ * then events that happened on that exact date before yearly observances, newest year first.
+ */
+export const headlineOrder = (entries: HistoryEntry[]) =>
+  [...entries].sort((a, b) =>
+    Number(b.featured) - Number(a.featured) ||
+    Number(b.subjects.includes('big-news')) - Number(a.subjects.includes('big-news')) ||
+    Number(a.recurring) - Number(b.recurring) ||
+    (b.year ?? 0) - (a.year ?? 0));

@@ -6,7 +6,7 @@ import { enqueue, mergeRows, pendingIds, newestStamp, isNetworkError } from '../
 import type { Relationship, Person } from '../types';
 import { hideLivingNames } from '../privacy';
 import { aliveIn, familyDatesOn } from '../familyDates';
-import { matchEntry } from '../historyFilter';
+import { headlineOrder, matchEntry } from '../historyFilter';
 import { SAMPLE_HISTORY } from '../sampleHistory';
 
 const rel = (id: string, kind: 'parent' | 'spouse', a: string, b: string, deleted = false): Relationship => ({
@@ -143,9 +143,29 @@ describe('memorable dates', () => {
     expect(aliveIn(2010, fam).map((x) => x.given_name)).toEqual(['Adaeze', 'Grace']);
   });
   it('filters entries by subject, year range and day', () => {
-    expect(SAMPLE_HISTORY.filter((e) => matchEntry(e, { month: 1, day: 15 })).length).toBe(4);
-    expect(SAMPLE_HISTORY.filter((e) => matchEntry(e, { subject: 'war', from: 1960, to: 1970 })).map((e) => e.year)).toEqual([1967, 1967, 1970]);
-    expect(SAMPLE_HISTORY.filter((e) => matchEntry(e, { q: 'abuja' })).length).toBe(2);
+    expect(SAMPLE_HISTORY.filter((e) => matchEntry(e, { month: 1, day: 15 })).map((e) => e.id).sort()).toEqual(['ng-1966-coup', 'ng-1970-war-ends', 'ng-1977-festac-opens', 'ng-afrd']);
+    expect(SAMPLE_HISTORY.filter((e) => matchEntry(e, { subject: 'war', from: 1960, to: 1970 })).map((e) => e.year)).toEqual([1967, 1967, 1967, 1970]);
+    expect(SAMPLE_HISTORY.filter((e) => matchEntry(e, { q: 'abuja' })).some((e) => e.id === 'ng-1991-abuja')).toBe(true);
+  });
+  it('picks a featured or big event as the day\'s headline', () => {
+    const jan15 = headlineOrder(SAMPLE_HISTORY.filter((e) => matchEntry(e, { month: 1, day: 15 })));
+    expect(jan15[0].id).toBe('ng-1970-war-ends');
+    expect(jan15.at(-1)?.recurring).toBe(true);
+    const oct1 = headlineOrder(SAMPLE_HISTORY.filter((e) => matchEntry(e, { month: 10, day: 1 })));
+    expect(oct1[0].id).toBe('ng-1960-independence');
+  });
+});
+
+describe('history dataset', () => {
+  it('is sourced, dated from 1900 and uses known subjects', () => {
+    expect(SAMPLE_HISTORY.length).toBeGreaterThanOrEqual(100);
+    for (const e of SAMPLE_HISTORY) {
+      expect(e.sources.length).toBeGreaterThan(0);
+      expect(e.sources.every((s) => s.url?.startsWith('https://'))).toBe(true);
+      expect(e.year).toBeGreaterThanOrEqual(1900);
+      expect(e.subjects.length).toBeGreaterThan(0);
+    }
+    expect(new Set(SAMPLE_HISTORY.map((e) => e.id)).size).toBe(SAMPLE_HISTORY.length);
   });
 });
 
