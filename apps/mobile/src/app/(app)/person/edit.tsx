@@ -5,6 +5,7 @@ import { ConfirmDelete, DateField, PeoplePicker } from '../../../components/form
 import { Banner, Button, Chips, Field, Header, Screen, T, Toggle } from '../../../components/ui';
 import { fullName } from '../../../lib/family';
 import { linkProblem, linksFor, relationBlocked, RELATION_LABEL, singlePartner, type Relation } from '../../../lib/relate';
+import { canAddPerson } from '../../../lib/shop';
 import { usePeople, useRels, useStore } from '../../../lib/store';
 import type { PartialDate, Sex } from '../../../lib/types';
 
@@ -51,6 +52,10 @@ export default function EditPerson() {
       for (const l of linksFor(relation, anchor.id, picked, rels, coParent)) link(l.kind, l.a, l.b);
       return done(anchor.id);
     }
+    if (!existing) {
+      const lim = canAddPerson();
+      if (!lim.ok) { setErr({ limit: `The free plan holds ${lim.limit} people. Upgrade to Plus to add more.` }); return; }
+    }
     const e: Record<string, string> = {};
     if (!given.trim() && !family.trim()) e.given = 'Enter at least a first name or a family name.';
     if (birth === undefined) e.birth = 'Check the birth date: the year needs 4 digits and the day must exist in that month.';
@@ -88,6 +93,7 @@ export default function EditPerson() {
         <Toggle label={`Also ${fullName(byId[partner])}'s child`} sub={`${anchorName}'s partner`} value={withPartner} onChange={setWithPartner} />
       ) : null}
       <View style={{ height: 12 }} />
+      {err.limit ? <Banner tone="red"><T v="body">{err.limit}</T><Button title="See plans" small onPress={() => router.push('/store/plans')} style={{ marginTop: 8, alignSelf: 'flex-start', paddingHorizontal: 14 }} /></Banner> : null}
 
       {mode === 'existing' ? (
         <View>
