@@ -1,4 +1,5 @@
-import { router } from 'expo-router';
+import { Redirect, router } from 'expo-router';
+import { BrandIcon, type BrandIconName } from '../../components/BrandIcon';
 import { Image, View } from 'react-native';
 import { Button, Screen, T, useWide } from '../../components/ui';
 import { useStore } from '../../lib/store';
@@ -8,6 +9,8 @@ import { color, font } from '../../theme';
 export default function Start() {
   const startDemo = useStore((s) => s.startDemo);
   const wide = useWide();
+  const introSeen = useStore((s) => s.introSeen);
+  if (!introSeen) return <Redirect href="/welcome" />;
   return (
     <Screen maxWidth={520}
       footer={
@@ -27,16 +30,17 @@ export default function Start() {
           Map your family, keep its stories, and see the history it lived through.
         </T>
         <View style={{ gap: 10, marginTop: 12, alignSelf: 'stretch', maxWidth: 380, marginHorizontal: 'auto' }}>
-          {[
-            ['Build your family tree together', 'Parents, grandparents, cousins and in-laws'],
-            ['Keep stories in one place', 'Memories, milestones and documents'],
-            ['Works without a connection', 'Changes save on your phone and sync later'],
-          ].map(([a, b]) => (
-            <View key={a} style={{ flexDirection: 'row', gap: 12, alignItems: 'flex-start' }}>
-              <View style={{ width: 8, height: 8, borderRadius: 4, backgroundColor: color.bronze, marginTop: 8 }} />
+          {([
+            ['lineage', 'Build your family tree together', 'Parents, grandparents, cousins and in-laws'],
+            ['voice', 'Keep every voice and memory', 'Oral history, photos, documents and milestones'],
+            ['history', 'See the history they lived through', 'Sourced Nigerian history and Today in History'],
+          ] as [BrandIconName, string, string][]).map(([icon, a, b]) => (
+            <View key={a} style={{ flexDirection: 'row', gap: 14, alignItems: 'center' }}>
+              <BrandIcon name={icon} size={44} badge />
               <View style={{ flex: 1 }}><T v="h3">{a}</T><T v="caption">{b}</T></View>
             </View>
           ))}
+          <Button title="Take the tour" kind="ghost" small onPress={() => router.push({ pathname: '/welcome', params: { replay: '1' } })} style={{ alignSelf: 'center', marginTop: 4 }} />
         </View>
       </View>
     </Screen>

@@ -45,9 +45,12 @@ interface State {
   syncError: string | null;
   lastSyncedAt: string | null;
   hydrated: boolean;
+  /** The welcome tour has been seen on this device (kept across sign-outs). */
+  introSeen: boolean;
 }
 
 interface Actions {
+  seeIntro(): void;
   startDemo(): void;
   startCloud(userId: string, email: string | null): void;
   setTree(treeId: string, name: string, role: Role): void;
@@ -68,7 +71,7 @@ interface Actions {
   _patch(p: Partial<State>): void;
 }
 
-const empty: Omit<State, 'hydrated'> = {
+const empty: Omit<State, 'hydrated' | 'introSeen'> = {
   mode: null, userId: null, email: null, treeId: null, treeName: 'My family', role: 'owner', selfId: null, focusId: null,
   members: [], people: {}, relationships: {}, records: {}, media: {}, localFiles: {}, uploads: [], trees: [], selfSkipped: false, isAdmin: false, hintStates: {}, cart: [], currency: 'NGN', plan: null, freeLimit: 25,
   notify: { enabled: false, hour: 7, minute: 0, subjects: [], familyDates: true },
@@ -97,6 +100,8 @@ export const useStore = create<State & Actions>()(
       return {
         ...empty,
         hydrated: false,
+        introSeen: false,
+        seeIntro() { set({ introSeen: true }); },
         startDemo() {
           const treeId = newId();
           const fam = demoFamily(treeId, newId, now());

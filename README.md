@@ -96,6 +96,15 @@ All prices and delivery fees are placeholders in `supabase/migrations/2026121600
 
 Files are stored in a private Supabase Storage bucket, `media`, under `<tree id>/<media id>.<ext>`. Only members of that tree can open them, through links that expire after an hour.
 
+## Brand: icons and splash
+
+| Part | What it does |
+| --- | --- |
+| App icons | Built from the master logo in `apps/mobile/assets/brand/` by `python3 scripts/make-brand-assets.py`. iOS gets light, dark and tinted icons; Android an adaptive icon (parchment with faint bronze rings behind the mark) plus a monochrome layer for themed icons; a white notification icon; a parchment favicon. Rerun the script after changing the master logo; never edit the outputs. |
+| Splash | The native splash is the NEXUSS lockup on parchment. The app then plays a two-second launch (`components/BrandSplash.tsx`): the logo lifts, a bronze ripple spreads from the core, and "Connecting Nigeria's Stories" and "Lineage · Culture · Milestones · History" appear. It is skipped when the phone has reduced motion turned on. |
+| Welcome tour | Six pages on first launch (`app/welcome.tsx`, text in `lib/welcome.ts`): what Nexuss is, the family tree, stories and voices, Country history, Today in History, and getting started. It can be replayed from the start screen and from You → About Nexuss. |
+| Feature icons | `components/BrandIcon.tsx`: duotone icons in the mark's style (round bronze strokes with one emerald core) for the tour, the start screen and feature cards. Small stroke icons for buttons stay in `components/icons.ts`. |
+
 ## Status
 
 All seven milestones are built. Before launch: connect Supabase and Paystack (below), have an editor read the history seed (the events with a single source are listed by `npm run history`), set real prices, and test on real phones with `npx expo run:ios` / `run:android` or an EAS development build.

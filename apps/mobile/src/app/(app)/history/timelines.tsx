@@ -1,5 +1,6 @@
 import { router } from 'expo-router';
 import { View } from 'react-native';
+import { BrandIcon } from '../../../components/BrandIcon';
 import { LoadState, useLoad, VerifiedTag } from '../../../components/history';
 import { Card, Header, Icon, Row, Screen, Serif, T } from '../../../components/ui';
 import { listTimelines } from '../../../lib/history';
@@ -15,9 +16,7 @@ export default function Timelines() {
         {data?.map((t) => (
           <Card key={t.id} onPress={() => router.push(`/history/timeline/${t.id}`)} accessibilityLabel={`${t.title}, ${t.period}`} style={{ marginBottom: 10 }}>
             <Row gap={12} style={{ alignItems: 'flex-start' }}>
-              <View style={{ width: 40, height: 40, borderRadius: 20, backgroundColor: color.sand, alignItems: 'center', justifyContent: 'center' }}>
-                <Icon name="clock" color={color.emerald} />
-              </View>
+              <BrandIcon name="timeline" size={44} badge />
               <View style={{ flex: 1, minWidth: 0 }}>
                 <T v="eyebrow">{`${t.period} · ${t.count} ${t.count === 1 ? 'event' : 'events'}`}</T>
                 <Serif size={18} style={{ marginTop: 2 }}>{t.title}</Serif>
