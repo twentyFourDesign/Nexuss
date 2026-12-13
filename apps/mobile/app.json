@@ -30,7 +30,6 @@
       "expo-font",
       "expo-splash-screen",
       "expo-image",
-      "expo-audio",
       "expo-web-browser",
       [
         "expo-image-picker",
@@ -44,6 +43,12 @@
         "expo-notifications",
         {
           "color": "#0E793C"
+        }
+      ],
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "Nexuss uses the microphone so you can record family members telling their stories."
         }
       ]
     ],

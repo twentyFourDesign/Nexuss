@@ -32,6 +32,7 @@ interface State {
   trees: TreeSummary[];
   selfSkipped: boolean;
   isAdmin: boolean;
+  hintStates: Record<string, 'saved' | 'dismissed'>;
   /** Today in History notifications. */
   notify: { enabled: boolean; hour: number; minute: number; subjects: string[]; familyDates: boolean };
   outbox: Change[];
@@ -65,7 +66,7 @@ interface Actions {
 
 const empty: Omit<State, 'hydrated'> = {
   mode: null, userId: null, email: null, treeId: null, treeName: 'My family', role: 'owner', selfId: null, focusId: null,
-  members: [], people: {}, relationships: {}, records: {}, media: {}, localFiles: {}, uploads: [], trees: [], selfSkipped: false, isAdmin: false,
+  members: [], people: {}, relationships: {}, records: {}, media: {}, localFiles: {}, uploads: [], trees: [], selfSkipped: false, isAdmin: false, hintStates: {},
   notify: { enabled: false, hour: 7, minute: 0, subjects: [], familyDates: true },
   outbox: [], lastPulledAt: null,
   syncStatus: 'idle', syncError: null, lastSyncedAt: null,
@@ -112,7 +113,7 @@ export const useStore = create<State & Actions>()(
         setTree(treeId, name, role) {
           const s = get();
           if (s.treeId && s.treeId !== treeId) {
-            set({ people: {}, relationships: {}, records: {}, media: {}, outbox: [], uploads: [], lastPulledAt: null, selfId: null, focusId: null, selfSkipped: false, members: [] });
+            set({ people: {}, relationships: {}, records: {}, media: {}, outbox: [], uploads: [], lastPulledAt: null, selfId: null, focusId: null, selfSkipped: false, members: [], hintStates: {} });
           }
           set({ treeId, treeName: name, role });
         },

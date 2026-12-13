@@ -42,6 +42,18 @@ This repository holds the app (iOS, Android and web from one codebase) and its S
 
 The history entries in the demo are sample content. Check each against a primary source before launch.
 
+### Milestone 4: hints and oral history
+
+| Area | What works |
+| --- | --- |
+| Matches between families | Finds people with the same family name and a similar first name, birth year and place in other families' trees, scored and labelled strong or possible. Only families who switch on "Let other families find our ancestors" are searched, and only people who have died are shown. |
+| Ask to connect | Send a message to the other family. Their owner sees it under Hints and can let you view their tree; you then get a view-only invite code. |
+| History hints | Events from Country history that each person lived through, with events in their own town first. Add their memory of it in one tap. |
+| Save or dismiss | Hints can be saved or marked not relevant, shared by the whole family circle. |
+| Oral history | Record an elder with guided questions (childhood, family, work and moving, culture and faith, history). Pause and resume, live level meter, listen back, title and language tag. Recordings save on the phone and upload later; each becomes a story in the archive with a player. |
+
+Written transcripts are planned for a later release, once a speech service is chosen.
+
 Files are stored in a private Supabase Storage bucket, `media`, under `<tree id>/<media id>.<ext>`. Only members of that tree can open them, through links that expire after an hour.
 
 ## Layout
