@@ -163,3 +163,47 @@ describe('history hints', () => {
     expect(hints.some((h) => h.entry.recurring)).toBe(false);
   });
 });
+
+describe('paystack webhook signatures', () => {
+  const body = '{"event":"charge.success","data":{"reference":"NX-1"}}';
+  const hmac = async (key: string, msg: string) => {
+    const e = new TextEncoder();
+    const k = await crypto.subtle.importKey('raw', e.encode(key), { name: 'HMAC', hash: 'SHA-512' }, false, ['sign']);
+    return Array.from(new Uint8Array(await crypto.subtle.sign('HMAC', k, e.encode(msg))), (b) => b.toString(16).padStart(2, '0')).join('');
+  };
+  const headers = (h: Record<string, string>) => ({ get: (n: string) => h[n.toLowerCase()] ?? null });
+  it('accepts the current Paystack-Signature scheme and rejects stale or altered ones', async () => {
+    const { verifyWebhook } = await import('../../../../../supabase/functions/_shared/paystack');
+    const secret = 'whsec_test123';
+    const t = 1_800_000_000;
+    const sig = await hmac(secret, `${t}.${body}`);
+    const h = headers({ 'paystack-signature': `t=${t},v1=whk_abc:${sig}` });
+    expect(await verifyWebhook(body, h, { webhookSecret: secret }, t + 10)).toBe(true);
+    expect(await verifyWebhook(body, h, { webhookSecret: secret }, t + 301)).toBe(false);
+    expect(await verifyWebhook(body + ' ', h, { webhookSecret: secret }, t)).toBe(false);
+    const rotated = headers({ 'paystack-signature': `t=${t},v1=whk_old:${'0'.repeat(128)},v1=whk_new:${sig}` });
+    expect(await verifyWebhook(body, rotated, { webhookSecret: secret }, t)).toBe(true);
+  });
+  it('falls back to the older X-Paystack-Signature', async () => {
+    const { verifyWebhook } = await import('../../../../../supabase/functions/_shared/paystack');
+    const key = 'sk_test_abc';
+    const good = headers({ 'x-paystack-signature': await hmac(key, body) });
+    expect(await verifyWebhook(body, good, { secretKey: key })).toBe(true);
+    expect(await verifyWebhook(body, headers({ 'x-paystack-signature': 'f'.repeat(128) }), { secretKey: key })).toBe(false);
+    expect(await verifyWebhook(body, headers({}), { secretKey: key })).toBe(false);
+  });
+});
+
+describe('cart', () => {
+  it('totals match the server rules', async () => {
+    const { cartTotals, DEMO_PRODUCTS, money } = await import('../shopRules');
+    const cart = [{ product_id: 'poster', qty: 2, options: {} }, { product_id: 'book', qty: 1, options: {} }];
+    const ng = cartTotals(cart, DEMO_PRODUCTS, 'NGN', 'Lagos');
+    expect(ng.subtotal).toBe(2 * 1250000 + 3800000);
+    expect(ng.fee).toBe(300000);
+    expect(money(ng.total, 'NGN')).toBe('₦66,000');
+    const plan = cartTotals([{ product_id: 'plan-plus', qty: 1, options: {} }], DEMO_PRODUCTS, 'USD', null);
+    expect(plan.physical).toBe(false);
+    expect(money(plan.total, 'USD')).toBe('$3.00');
+  });
+});

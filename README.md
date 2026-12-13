@@ -54,6 +54,25 @@ The history entries in the demo are sample content. Check each against a primary
 
 Written transcripts are planned for a later release, once a speech service is chosen.
 
+### Milestone 5: store and payments
+
+| Area | What works |
+| --- | --- |
+| Store | Family tree posters, family books, ceremony programmes (funeral, wedding, naming) and reunion kits, with options and quantities. Prices in Naira, or US dollars for relatives abroad. Delivery anywhere in Nigeria. |
+| Checkout | Paystack checkout (card, bank transfer, USSD). The server prices every order from its own product table; the app never decides the amount. |
+| Confirmation | Paystack's webhook confirms payment; the app also checks when the buyer returns, in case the webhook is slow. Amount and currency must match the order, and a repeated webhook does nothing. |
+| Plans | Free (up to 25 people, changeable in `app_settings`), Plus and Family, monthly or yearly. Paying adds time to the family tree's plan; nothing renews automatically. |
+| Orders | Order history and status; unpaid orders can be paid later or cancelled. Admins mark orders delivered. |
+
+All prices and delivery fees are placeholders in `supabase/migrations/20261216000000_store.sql`. Paystack does not take pounds, so diaspora prices are in US dollars.
+
+#### Setting up Paystack
+
+1. Deploy the functions: `npx supabase functions deploy paystack-init paystack-verify paystack-webhook` (the webhook is deployed without sign-in checks, set in `supabase/config.toml`; it checks Paystack's signature instead).
+2. Set the secrets: `npx supabase secrets set PAYSTACK_SECRET_KEY=sk_... APP_URL=https://nexussapp.com`. When your Paystack dashboard gives you a webhook signing secret, also set `PAYSTACK_WEBHOOK_SECRET=whsec_...`.
+3. In the Paystack dashboard, set the webhook URL to `https://<project>.supabase.co/functions/v1/paystack-webhook`.
+4. Use test keys first. Switch to live keys only after a test payment shows as paid in the app.
+
 Files are stored in a private Supabase Storage bucket, `media`, under `<tree id>/<media id>.<ext>`. Only members of that tree can open them, through links that expire after an hour.
 
 ## Layout

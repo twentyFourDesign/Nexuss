@@ -1,0 +1,50 @@
+import { setup } from './harness.mjs';
+const { db, q, as, ok, fails, U, done } = await setup();
+const [A, B, ADM] = [U(1), U(2), U(9)]; const T = U(100);
+await db.exec(`insert into auth.users values ('${A}','a@x.ng'),('${B}','b@x.ng'),('${ADM}','adm@x.ng'); insert into app_admins values ('${ADM}');`);
+await as(A, () => db.query(`insert into trees (id,name,owner_id) values ($1,'Okafor',$2)`, [T, A]));
+const deliv = `'{"name":"Ade","phone":"0803","address":"1 Road","city":"Ikeja","state":"Lagos"}'`;
+
+ok((await as(null, () => q(`select count(*)::int n from products`)))[0].n === 8, 'anyone can see the catalogue');
+ok(/delivery/.test(await fails(() => as(A, () => q(`select create_order('[{"product_id":"poster","qty":1}]','NGN')`)))), 'physical items need a delivery address');
+const [{ o: O1 }] = await as(A, () => q(`select create_order('[{"product_id":"poster","qty":2,"options":{"Size":"A2"}},{"product_id":"book","qty":1,"unit_amount":1}]','NGN',${deliv}) o`));
+const o1 = (await q(`select * from orders where id=$1`, [O1]))[0];
+ok(o1.subtotal === 2 * 1250000 + 3800000 && o1.delivery_fee === 300000 && o1.total === o1.subtotal + 300000, 'server prices the order; client amounts ignored');
+ok(/^NX-[0-9A-F]{32}$/.test(o1.reference), 'unique payment reference');
+ok((await as(B, () => q(`select count(*)::int n from orders`)))[0].n === 0, 'buyers cannot see others\' orders');
+ok(await fails(() => as(A, () => db.query(`insert into orders (currency,items,subtotal,total,reference) values ('NGN','[]',1,1,'X')`))), 'orders cannot be inserted directly');
+const u = await as(A, () => db.query(`update orders set status='paid' where id=$1`, [O1]));
+ok(u.affectedRows === 0 && (await q(`select status from orders where id=$1`, [O1]))[0].status === 'pending', 'buyer cannot mark an order paid');
+ok(await fails(() => as(A, () => q(`select mark_order_paid($1, 1, 1, 'NGN')`, [o1.reference]))), 'only the payment function can confirm payment');
+
+ok((await q(`select mark_order_paid($1, 99, 100, 'NGN') r`, [o1.reference]))[0].r === 'amount-mismatch', 'wrong amount is rejected');
+const [{ o: O2 }] = await as(A, () => q(`select create_order('[{"product_id":"plan-plus","qty":1}]','USD',null,$1) o`, [T]));
+const o2 = (await q(`select * from orders where id=$1`, [O2]))[0];
+ok(o2.total === 300 && o2.delivery_fee === 0 && o2.delivery === null, 'plans need no delivery; priced in USD');
+ok((await q(`select mark_order_paid($1, 77, $2, 'USD') r`, [o2.reference, o2.total]))[0].r === 'paid', 'correct payment marks the order paid');
+ok((await q(`select mark_order_paid($1, 77, $2, 'USD') r`, [o2.reference, o2.total]))[0].r === 'already-paid', 'a repeated webhook does nothing');
+const plan = (await as(A, () => q(`select plan, expires_at > now() + interval '27 days' as long from tree_plans where tree_id=$1`, [T])))[0];
+ok(plan?.plan === 'plus' && plan.long, 'plan starts for about a month');
+const [{ o: O3 }] = await as(A, () => q(`select create_order('[{"product_id":"plan-family-year","qty":1}]','NGN',null,$1) o`, [T]));
+const o3 = (await q(`select * from orders where id=$1`, [O3]))[0];
+await q(`select mark_order_paid($1, 78, $2, 'NGN')`, [o3.reference, o3.total]);
+const p2 = (await q(`select plan, expires_at > now() + interval '12 months' as extended from tree_plans where tree_id=$1`, [T]))[0];
+ok(p2.plan === 'family' && p2.extended, 'upgrading adds time and moves to the Family plan');
+ok(/Choose the family tree/.test(await fails(() => as(A, () => q(`select create_order('[{"product_id":"plan-plus","qty":1}]','NGN')`)))), 'a plan must name a tree');
+ok(/not in that family tree/.test(await fails(() => as(B, () => q(`select create_order('[{"product_id":"plan-plus","qty":1}]','NGN',null,$1)`, [T])))), 'cannot buy for a tree you are not in');
+
+// people limit
+const T2 = U(101);
+await as(B, () => db.query(`insert into trees (id,name,owner_id) values ($1,'Free',$2)`, [T2, B]));
+await db.exec(`update app_settings set value='3' where key='free_people_limit'`);
+for (let i = 0; i < 3; i++) await as(B, () => db.query(`insert into people (id,tree_id,given_name) values (gen_random_uuid(),$1,'P')`, [T2]));
+ok(/free plan holds 3/.test(await fails(() => as(B, () => db.query(`insert into people (id,tree_id,given_name) values (gen_random_uuid(),$1,'P4')`, [T2])))), 'free tree stops at the limit');
+for (let i = 0; i < 4; i++) await as(A, () => db.query(`insert into people (id,tree_id,given_name) values (gen_random_uuid(),$1,'Q')`, [T]));
+ok((await q(`select count(*)::int n from people where tree_id=$1`, [T]))[0].n === 4, 'a tree with a plan has no limit');
+ok((await q(`select status from orders where id=$1`, [O1]))[0].status === 'failed', 'mismatched payment leaves the order failed');
+const [{ o: O4 }] = await as(A, () => q(`select create_order('[{"product_id":"plan-plus","qty":1}]','NGN',null,$1) o`, [T]));
+await as(A, () => q(`select cancel_order($1)`, [O4]));
+ok((await q(`select status from orders where id=$1`, [O4]))[0].status === 'cancelled', 'buyer cancels an unpaid order');
+await as(ADM, () => db.query(`update orders set status='fulfilled', fulfilment_note='Delivered by GIG' where id=$1`, [O2]));
+ok((await q(`select status from orders where id=$1`, [O2]))[0].status === 'fulfilled', 'admin marks an order fulfilled');
+done();
