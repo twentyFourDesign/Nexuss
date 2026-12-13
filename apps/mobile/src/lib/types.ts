@@ -124,6 +124,17 @@ export interface HistoryEntry {
   published_at: string | null;
   created_at: string;
   org_id?: string | null;
+  /** Ids of the named timelines this entry belongs to (see HistoryTimeline). */
+  timelines?: string[];
+}
+
+/** A named run of history entries: a ruler's years, a life, or a theme. */
+export interface HistoryTimeline {
+  id: string;
+  title: string;
+  period: string;
+  summary: string;
+  sort: number;
 }
 
 export interface PublicPost {

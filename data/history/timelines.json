@@ -1,0 +1,292 @@
+[
+  {
+    "id": "babangida-years",
+    "title": "The Babangida years",
+    "period": "1985–1993",
+    "summary": "Ibrahim Babangida's eight years as military president: the coup that brought him in, the executions of 1986, the two-party transition and the annulled June 12 election.",
+    "entries": [
+      "ng-born-babangida",
+      "ng-1985-babangida",
+      "ng-1986-vatsa",
+      "ng-1986-giwa",
+      "ng-1986-nobel",
+      "ng-1987-21-states",
+      "ng-1989-constitution",
+      "ng-1989-two-parties",
+      "ng-1990-orkar",
+      "ng-1991-30-states",
+      "ng-1991-abuja",
+      "ng-1992-c130",
+      "ng-1993-election",
+      "ng-1993-annulment",
+      "ng-1993-shonekan",
+      "ng-2025-ibb-memoir"
+    ]
+  },
+  {
+    "id": "abacha-years",
+    "title": "The Abacha years",
+    "period": "1993–1998",
+    "summary": "General Sani Abacha's rule: the jailing of Abiola, the secret coup trials, the still-unsolved killing of Kudirat Abiola, the Ogoni executions and the bid to stand as sole candidate.",
+    "entries": [
+      "ng-born-abacha",
+      "ng-1993-abacha",
+      "ng-1994-nadeco",
+      "ng-1994-epetedo",
+      "ng-1994-abiola-arrested",
+      "ng-1995-obasanjo-arrested",
+      "ng-1995-coup-trial",
+      "ng-1995-saro-wiwa",
+      "ng-1995-commonwealth",
+      "ng-1996-kudirat",
+      "ng-1996-36-states",
+      "ng-1997-shehu-yaradua-dies",
+      "ng-1997-diya-arrested",
+      "ng-1998-sole-candidate",
+      "ng-1998-diya-sentenced",
+      "ng-1998-abacha-dies",
+      "ng-1998-abiola-dies",
+      "ng-1998-sentences-commuted",
+      "ng-2020-abacha-loot"
+    ]
+  },
+  {
+    "id": "mko-abiola",
+    "title": "Chief MKO Abiola",
+    "period": "1937–1998",
+    "summary": "The businessman and philanthropist widely accepted as the winner of the 12 June 1993 election, from his birth in Abeokuta to his death in detention and his recognition on Democracy Day.",
+    "entries": [
+      "ng-born-abiola",
+      "ng-1992-simbiat-dies",
+      "ng-1993-election",
+      "ng-1993-annulment",
+      "ng-1994-nadeco",
+      "ng-1994-epetedo",
+      "ng-1994-abiola-arrested",
+      "ng-1996-kudirat",
+      "ng-1998-abiola-dies",
+      "ng-2018-june12",
+      "ng-2025-ibb-memoir"
+    ]
+  },
+  {
+    "id": "kudirat-abiola",
+    "title": "Alhaja Kudirat Abiola",
+    "period": "1951–1996",
+    "summary": "The pro-democracy campaigner who led the fight for her husband's mandate, and the long court case over her killing.",
+    "entries": [
+      "ng-born-kudirat",
+      "ng-1993-election",
+      "ng-1994-abiola-arrested",
+      "ng-1996-kudirat",
+      "ng-2012-kudirat-verdict",
+      "ng-2013-mustapha-acquitted",
+      "ng-2026-kudirat-supreme-court"
+    ]
+  },
+  {
+    "id": "simbiat-abiola",
+    "title": "Alhaja Simbiat Abiola",
+    "period": "died 1992",
+    "summary": "MKO Abiola's first wife, mother of five of his children and a partner in building his businesses.",
+    "entries": [
+      "ng-born-abiola",
+      "ng-1992-simbiat-dies",
+      "ng-1993-election"
+    ]
+  },
+  {
+    "id": "bola-ige",
+    "title": "Chief Bola Ige",
+    "period": "1930–2001",
+    "summary": "Lawyer, governor of old Oyo State and Attorney General of the Federation, killed at home in 2001 in a murder that remains unsolved.",
+    "entries": [
+      "ng-born-ige",
+      "ng-1951-action-group",
+      "ng-2000-ige-ag",
+      "ng-2001-ige-killed",
+      "ng-2002-ige-arraigned"
+    ]
+  },
+  {
+    "id": "akintola",
+    "title": "Chief Samuel Ladoke Akintola",
+    "period": "1910–1966",
+    "summary": "Premier of the Western Region, whose split with Awolowo led to the 1962 emergency, and who was killed in the coup of January 1966.",
+    "entries": [
+      "ng-born-akintola",
+      "ng-1951-action-group",
+      "ng-1962-western-emergency",
+      "ng-1963-akintola-returns",
+      "ng-1966-coup",
+      "ng-1966-akintola-killed"
+    ]
+  },
+  {
+    "id": "awolowo",
+    "title": "Chief Obafemi Awolowo",
+    "period": "1909–1987",
+    "summary": "Founder of the Action Group and first Premier of the Western Region, from the party's founding to his treason conviction, release and death.",
+    "entries": [
+      "ng-born-awolowo",
+      "ng-1951-action-group",
+      "ng-1959-wntv",
+      "ng-1962-western-emergency",
+      "ng-1963-enahoro-sentenced",
+      "ng-1963-awolowo-sentenced",
+      "ng-1966-awolowo-freed",
+      "ng-1987-awolowo-dies",
+      "ng-1987-oau"
+    ]
+  },
+  {
+    "id": "buhari",
+    "title": "General Muhammadu Buhari",
+    "period": "1942–2025",
+    "summary": "Military head of state from 1983 to 1985 and elected president from 2015 to 2023, from the War Against Indiscipline to his death in 2025.",
+    "entries": [
+      "ng-born-buhari",
+      "ng-1983-coup",
+      "ng-1984-wai",
+      "ng-1984-dikko",
+      "ng-1985-babangida",
+      "ng-2013-apc",
+      "ng-2015-election",
+      "ng-2015-concession",
+      "ng-2015-buhari",
+      "ng-2015-dasuki",
+      "ng-2017-buhari-returns",
+      "ng-2018-june12",
+      "ng-2019-election",
+      "ng-2020-abacha-loot",
+      "ng-2020-lekki",
+      "ng-2025-buhari-dies"
+    ]
+  },
+  {
+    "id": "idiagbon",
+    "title": "Major-General Tunde Idiagbon",
+    "period": "1943–1999",
+    "summary": "Buhari's second-in-command from 1983 to 1985 and the face of the War Against Indiscipline.",
+    "entries": [
+      "ng-born-idiagbon",
+      "ng-1983-coup",
+      "ng-1984-wai",
+      "ng-1984-dikko",
+      "ng-1985-babangida",
+      "ng-1999-idiagbon-dies"
+    ]
+  },
+  {
+    "id": "fourth-republic",
+    "title": "Politics since 1999",
+    "period": "1999–today",
+    "summary": "The Fourth Republic from the return to civilian rule: elections, court cases, states of emergency, scandals and the moments power changed hands.",
+    "entries": [
+      "ng-1999-election",
+      "ng-1999-constitution",
+      "ng-1999-fourth-republic",
+      "ng-2000-zamfara",
+      "ng-2001-ige-killed",
+      "ng-2003-marshall-harry",
+      "ng-2003-election",
+      "ng-2004-plateau-emergency",
+      "ng-2005-alams-bail",
+      "ng-2005-alams-impeached",
+      "ng-2006-third-term",
+      "ng-2006-funsho-williams",
+      "ng-2007-election",
+      "ng-2007-yaradua",
+      "ng-2007-etteh",
+      "ng-2009-amnesty",
+      "ng-2010-doctrine-necessity",
+      "ng-2010-yaradua-dies",
+      "ng-2010-jonathan",
+      "ng-2011-election",
+      "ng-2012-occupy",
+      "ng-2012-ibori",
+      "ng-2013-apc",
+      "ng-2013-emergency",
+      "ng-2014-sanusi",
+      "ng-2014-chibok",
+      "ng-2015-election",
+      "ng-2015-concession",
+      "ng-2015-buhari",
+      "ng-2015-dasuki",
+      "ng-2017-buhari-returns",
+      "ng-2018-june12",
+      "ng-2019-election",
+      "ng-2020-abacha-loot",
+      "ng-2020-lekki",
+      "ng-2023-election",
+      "ng-2023-declared",
+      "ng-2023-tinubu",
+      "ng-2023-emefiele",
+      "ng-2023-pid",
+      "ng-2023-supreme-court",
+      "ng-2024-betta-edu",
+      "ng-2024-endbadgovernance",
+      "ng-2025-rivers-emergency",
+      "ng-2025-rivers-ends"
+    ]
+  },
+  {
+    "id": "scandals",
+    "title": "Scandals and corruption cases",
+    "period": "1984–today",
+    "summary": "Corruption cases and scandals across governments, military and civilian. Each entry says whether a court convicted anyone or whether the matter is an allegation.",
+    "entries": [
+      "ng-1984-dikko",
+      "ng-2005-alams-bail",
+      "ng-2005-alams-impeached",
+      "ng-2007-etteh",
+      "ng-2012-ibori",
+      "ng-2014-sanusi",
+      "ng-2015-dasuki",
+      "ng-2020-abacha-loot",
+      "ng-2023-emefiele",
+      "ng-2023-pid",
+      "ng-2024-betta-edu"
+    ]
+  },
+  {
+    "id": "third-term",
+    "title": "Tenure bids and transfers of power",
+    "period": "1989–2025",
+    "summary": "Attempts to extend a ruler's time in office, and the moments power passed from one leader to another, from Abacha's sole candidacy to Obasanjo's third-term amendment.",
+    "entries": [
+      "ng-1989-two-parties",
+      "ng-1993-annulment",
+      "ng-1993-shonekan",
+      "ng-1993-abacha",
+      "ng-1998-sole-candidate",
+      "ng-1998-abacha-dies",
+      "ng-1999-fourth-republic",
+      "ng-2006-third-term",
+      "ng-2007-yaradua",
+      "ng-2010-doctrine-necessity",
+      "ng-2010-jonathan",
+      "ng-2015-concession",
+      "ng-2017-buhari-returns",
+      "ng-2023-tinubu"
+    ]
+  },
+  {
+    "id": "political-killings",
+    "title": "Political killings",
+    "period": "1966–today",
+    "summary": "Assassinations of politicians, activists and journalists. Most remain unsolved; where a court ruled, the entry says what it decided.",
+    "entries": [
+      "ng-1966-akintola-killed",
+      "ng-1986-giwa",
+      "ng-1996-kudirat",
+      "ng-2001-ige-killed",
+      "ng-2003-marshall-harry",
+      "ng-2006-funsho-williams",
+      "ng-2006-daramola",
+      "ng-2012-kudirat-verdict",
+      "ng-2013-mustapha-acquitted",
+      "ng-2026-kudirat-supreme-court"
+    ]
+  }
+]

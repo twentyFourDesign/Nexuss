@@ -1,0 +1,3821 @@
+[
+ {
+  "key": "ng-1900-protectorate",
+  "date": "1900-01-01",
+  "title": "Protectorate of Northern Nigeria is proclaimed",
+  "category": "government",
+  "subjects": [
+   "politics"
+  ],
+  "place": null,
+  "body": "Britain proclaimed the Protectorate of Northern Nigeria, one of the territories later joined to form Nigeria.",
+  "sources": [
+   "wtl"
+  ]
+ },
+ {
+  "key": "ng-1906-lagos-merge",
+  "date": "1906-05-01",
+  "title": "Lagos Colony joins the Southern Nigeria Protectorate",
+  "category": "government",
+  "subjects": [
+   "politics"
+  ],
+  "place": "Lagos",
+  "body": "The Colony of Lagos was merged with the Protectorate of Southern Nigeria, bringing the south under one administration.",
+  "sources": [
+   "wtl"
+  ]
+ },
+ {
+  "key": "ng-1914-amalgamation",
+  "date": "1914-01-01",
+  "title": "Northern and Southern Nigeria are amalgamated",
+  "category": "milestone",
+  "subjects": [
+   "politics",
+   "big-news"
+  ],
+  "place": "Lagos",
+  "body": "The northern and southern protectorates were joined into a single Colony and Protectorate of Nigeria, the country whose borders Nigeria still has today.",
+  "sources": [
+   "wtl",
+   "nggov"
+  ],
+  "featured": true
+ },
+ {
+  "key": "ng-1946-macaulay-dies",
+  "date": "1946-05-07",
+  "title": "Herbert Macaulay dies",
+  "category": "people",
+  "subjects": [
+   "heroes",
+   "politics"
+  ],
+  "place": "Lagos",
+  "body": "Herbert Macaulay, engineer, journalist and politician, is regarded by many as the founder of Nigerian nationalism.",
+  "sources": [
+   "macaulay",
+   "legitnat"
+  ]
+ },
+ {
+  "key": "ng-1948-ui",
+  "date": "1948-11-17",
+  "title": "University College Ibadan is founded",
+  "category": "milestone",
+  "subjects": [
+   "education"
+  ],
+  "place": "Ibadan",
+  "body": "Nigeria's first university institution opened as a college of the University of London. It became the independent University of Ibadan in 1962.",
+  "sources": [
+   "ui",
+   "uibp"
+  ]
+ },
+ {
+  "key": "ng-1959-cbn-notes",
+  "date": "1959-07-01",
+  "title": "The Central Bank issues Nigeria's own currency",
+  "category": "milestone",
+  "subjects": [
+   "economy"
+  ],
+  "place": "Lagos",
+  "body": "The Central Bank of Nigeria issued Nigerian banknotes and coins, and the West African Currency Board money was withdrawn.",
+  "sources": [
+   "cbnhist",
+   "cbnhist2"
+  ]
+ },
+ {
+  "key": "ng-1960-independence",
+  "date": "1960-10-01",
+  "title": "Nigeria becomes independent",
+  "category": "date",
+  "subjects": [
+   "politics",
+   "big-news"
+  ],
+  "place": "Lagos",
+  "body": "Nigeria became independent from the United Kingdom, with Abubakar Tafawa Balewa as Prime Minister. 1 October is celebrated every year as Independence Day.",
+  "sources": [
+   "uca",
+   "hos"
+  ],
+  "featured": true,
+  "recurring": true
+ },
+ {
+  "key": "ng-1960-unn",
+  "date": "1960-10-07",
+  "title": "University of Nigeria, Nsukka is formally opened",
+  "category": "milestone",
+  "subjects": [
+   "education"
+  ],
+  "place": "Nsukka",
+  "body": "Founded by Nnamdi Azikiwe, the university opened days after independence as the country's first autonomous, degree-awarding university.",
+  "sources": [
+   "unn",
+   "unnsun"
+  ]
+ },
+ {
+  "key": "ng-1960-un",
+  "date": "1960-10-07",
+  "title": "Nigeria joins the United Nations",
+  "category": "milestone",
+  "subjects": [
+   "politics"
+  ],
+  "place": "New York",
+  "body": "The Security Council recommended Nigeria's admission and the General Assembly admitted it as a member on the same day, a week after independence.",
+  "sources": [
+   "unsc160",
+   "unlib"
+  ]
+ },
+ {
+  "key": "ng-1960-azikiwe-gg",
+  "date": "1960-11-16",
+  "title": "Nnamdi Azikiwe becomes the first Nigerian Governor-General",
+  "category": "government",
+  "subjects": [
+   "politics"
+  ],
+  "place": "Lagos",
+  "body": "Azikiwe succeeded Sir James Robertson, becoming the first Nigerian to represent the Crown as head of state.",
+  "sources": [
+   "uca",
+   "hos"
+  ]
+ },
+ {
+  "key": "ng-1963-republic",
+  "date": "1963-10-01",
+  "title": "Nigeria becomes a republic",
+  "category": "government",
+  "subjects": [
+   "politics"
+  ],
+  "place": "Lagos",
+  "body": "Nigeria ended its ties to the British monarch as head of state. Nnamdi Azikiwe became the first President.",
+  "sources": [
+   "uca",
+   "hos"
+  ]
+ },
+ {
+  "key": "ng-1966-coup",
+  "date": "1966-01-15",
+  "title": "First military coup ends the First Republic",
+  "category": "politics",
+  "subjects": [
+   "politics",
+   "military"
+  ],
+  "place": "Lagos",
+  "body": "Army officers overthrew the civilian government. Prime Minister Tafawa Balewa and the Premier of the North, Ahmadu Bello, were among those killed.",
+  "sources": [
+   "uca",
+   "legitnat"
+  ]
+ },
+ {
+  "key": "ng-1966-ironsi",
+  "date": "1966-01-16",
+  "title": "Aguiyi-Ironsi becomes head of state",
+  "category": "government",
+  "subjects": [
+   "politics",
+   "military"
+  ],
+  "place": "Lagos",
+  "body": "Major General Johnson Aguiyi-Ironsi took over the government, beginning Nigeria's first period of military rule.",
+  "sources": [
+   "uca",
+   "hosage"
+  ]
+ },
+ {
+  "key": "ng-1966-unification",
+  "date": "1966-05-24",
+  "title": "Regions are abolished by the Unification Decree",
+  "category": "government",
+  "subjects": [
+   "politics"
+  ],
+  "place": null,
+  "body": "The military government abolished the federal regions and made Nigeria a unitary state. The decree was reversed after the July counter-coup.",
+  "sources": [
+   "uca"
+  ]
+ },
+ {
+  "key": "ng-1966-countercoup",
+  "date": "1966-07-29",
+  "title": "Counter-coup: Aguiyi-Ironsi is killed",
+  "category": "politics",
+  "subjects": [
+   "politics",
+   "military"
+  ],
+  "place": null,
+  "body": "A second coup overthrew the Aguiyi-Ironsi government. The head of state was killed.",
+  "sources": [
+   "uca",
+   "hosage"
+  ]
+ },
+ {
+  "key": "ng-1966-gowon",
+  "date": "1966-08-01",
+  "title": "Yakubu Gowon becomes head of state",
+  "category": "government",
+  "subjects": [
+   "politics",
+   "military"
+  ],
+  "place": "Lagos",
+  "body": "Yakubu Gowon took office as head of the Federal Military Government, aged 31.",
+  "sources": [
+   "hosage",
+   "hos"
+  ]
+ },
+ {
+  "key": "ng-1967-12-states",
+  "date": "1967-05-27",
+  "title": "Twelve states replace the four regions",
+  "category": "government",
+  "subjects": [
+   "politics"
+  ],
+  "place": null,
+  "body": "The federal government divided the country into twelve states, including Kano, Kaduna (North-Central), Kwara (West-Central) and Cross River (South-Eastern).",
+  "sources": [
+   "uca",
+   "states"
+  ]
+ },
+ {
+  "key": "ng-1967-biafra",
+  "date": "1967-05-30",
+  "title": "The Eastern Region declares secession as Biafra",
+  "category": "politics",
+  "subjects": [
+   "politics",
+   "war"
+  ],
+  "place": "Enugu",
+  "body": "Odumegwu Ojukwu, the region's military governor, declared the Eastern Region the independent Republic of Biafra.",
+  "sources": [
+   "uca",
+   "ojukwu"
+  ]
+ },
+ {
+  "key": "ng-1967-war",
+  "date": "1967-07-06",
+  "title": "The Civil War begins",
+  "category": "event",
+  "subjects": [
+   "war",
+   "military"
+  ],
+  "place": null,
+  "body": "Fighting began between federal and Biafran forces. The war lasted thirty months and cost a great many lives, most of them civilians.",
+  "sources": [
+   "uca"
+  ]
+ },
+ {
+  "key": "ng-1967-enugu",
+  "date": "1967-10-04",
+  "title": "Federal troops capture Enugu",
+  "category": "event",
+  "subjects": [
+   "war",
+   "military"
+  ],
+  "place": "Enugu",
+  "body": "Federal forces took Enugu, the Biafran capital, during the Civil War.",
+  "sources": [
+   "uca"
+  ]
+ },
+ {
+  "key": "ng-1970-war-ends",
+  "date": "1970-01-15",
+  "title": "The Civil War ends",
+  "category": "event",
+  "subjects": [
+   "war",
+   "military",
+   "big-news"
+  ],
+  "place": "Lagos",
+  "body": "Biafran leaders formally surrendered to the Federal Government, ending the thirty-month war.",
+  "sources": [
+   "uca",
+   "afrd"
+  ],
+  "featured": true
+ },
+ {
+  "key": "ng-afrd",
+  "date": "1970-01-15",
+  "title": "Armed Forces Remembrance Day",
+  "category": "date",
+  "subjects": [
+   "military",
+   "heroes"
+  ],
+  "place": null,
+  "body": "Held every year on 15 January to honour members of the armed forces who died in service. It was once held on 11 November and was moved to mark the end of the Civil War.",
+  "sources": [
+   "afrd",
+   "afrdtd"
+  ],
+  "recurring": true
+ },
+ {
+  "key": "ng-1971-decimal",
+  "date": "1971-03-31",
+  "title": "Gowon announces a decimal currency",
+  "category": "news",
+  "subjects": [
+   "economy"
+  ],
+  "place": "Lagos",
+  "body": "The head of state announced that Nigeria would change to a decimal currency, the naira and kobo, from 1 January 1973.",
+  "sources": [
+   "cbnhist2"
+  ]
+ },
+ {
+  "key": "ng-1973-naira",
+  "date": "1973-01-01",
+  "title": "The naira replaces the Nigerian pound",
+  "category": "milestone",
+  "subjects": [
+   "economy"
+  ],
+  "place": null,
+  "body": "The naira and kobo came into use at two naira to the pound. Its coins were the first struck for an independent Nigeria.",
+  "sources": [
+   "naira",
+   "cbnhist2"
+  ]
+ },
+ {
+  "key": "ng-1975-murtala",
+  "date": "1975-07-29",
+  "title": "Murtala Mohammed takes power",
+  "category": "politics",
+  "subjects": [
+   "politics",
+   "military"
+  ],
+  "place": "Lagos",
+  "body": "A coup removed Yakubu Gowon and Murtala Mohammed became head of state.",
+  "sources": [
+   "uca",
+   "hosage"
+  ]
+ },
+ {
+  "key": "ng-1976-19-states",
+  "date": "1976-02-03",
+  "title": "Seven new states bring the total to nineteen",
+  "category": "government",
+  "subjects": [
+   "politics"
+  ],
+  "place": null,
+  "body": "The Murtala Mohammed government created seven more states, bringing the total to nineteen.",
+  "sources": [
+   "states",
+   "bdstates"
+  ]
+ },
+ {
+  "key": "ng-1976-murtala-killed",
+  "date": "1976-02-13",
+  "title": "Murtala Mohammed is killed; Obasanjo takes over",
+  "category": "politics",
+  "subjects": [
+   "politics",
+   "military"
+  ],
+  "place": "Lagos",
+  "body": "The head of state was killed in a failed coup attempt. His deputy, Olusegun Obasanjo, became head of state the same day.",
+  "sources": [
+   "uca",
+   "hosage"
+  ]
+ },
+ {
+  "key": "ng-1977-festac-opens",
+  "date": "1977-01-15",
+  "title": "FESTAC '77 opens in Lagos",
+  "category": "event",
+  "subjects": [
+   "culture",
+   "tourism"
+  ],
+  "place": "Lagos",
+  "body": "The Second World Black and African Festival of Arts and Culture opened at the National Stadium, Surulere, bringing together artists from across Africa and its diaspora.",
+  "sources": [
+   "festac",
+   "apter"
+  ]
+ },
+ {
+  "key": "ng-1977-n20",
+  "date": "1977-02-11",
+  "title": "The twenty-naira note is introduced",
+  "category": "news",
+  "subjects": [
+   "economy"
+  ],
+  "place": null,
+  "body": "The Central Bank issued a new twenty-naira banknote.",
+  "sources": [
+   "cbnhist"
+  ]
+ },
+ {
+  "key": "ng-1977-festac-closes",
+  "date": "1977-02-12",
+  "title": "FESTAC '77 closes",
+  "category": "event",
+  "subjects": [
+   "culture"
+  ],
+  "place": "Lagos",
+  "body": "The month-long festival of African music, art, literature, drama and dance ended in Lagos.",
+  "sources": [
+   "festac",
+   "apter"
+  ]
+ },
+ {
+  "key": "ng-1977-kalakuta",
+  "date": "1977-02-18",
+  "title": "Soldiers destroy Fela's Kalakuta Republic",
+  "category": "event",
+  "subjects": [
+   "culture",
+   "security"
+  ],
+  "place": "Lagos",
+  "body": "Armed soldiers attacked and burned Kalakuta Republic, the communal compound of the musician and activist Fela Kuti.",
+  "sources": [
+   "y1977",
+   "fela"
+  ]
+ },
+ {
+  "key": "ng-1978-frk-dies",
+  "date": "1978-04-13",
+  "title": "Funmilayo Ransome-Kuti dies",
+  "category": "people",
+  "subjects": [
+   "heroes",
+   "politics"
+  ],
+  "place": "Lagos",
+  "body": "The campaigner for women's rights and independence died of injuries she suffered when she was thrown from a window during a military raid on her son Fela's home.",
+  "sources": [
+   "cableind",
+   "withinng"
+  ]
+ },
+ {
+  "key": "ng-1979-second-republic",
+  "date": "1979-10-01",
+  "title": "Shehu Shagari is sworn in; the Second Republic begins",
+  "category": "politics",
+  "subjects": [
+   "politics"
+  ],
+  "place": "Lagos",
+  "body": "Military rule ended and Shehu Shagari became Nigeria's first executive President.",
+  "sources": [
+   "uca",
+   "hos"
+  ]
+ },
+ {
+  "key": "ng-1980-afcon",
+  "date": "1980-03-22",
+  "title": "Nigeria wins its first Africa Cup of Nations",
+  "category": "event",
+  "subjects": [
+   "sports",
+   "big-news"
+  ],
+  "place": "Lagos",
+  "body": "Nigeria beat Algeria 3-0 in the final at the National Stadium in Lagos.",
+  "sources": [
+   "afcon80",
+   "v11"
+  ]
+ },
+ {
+  "key": "ng-1983-coup",
+  "date": "1983-12-31",
+  "title": "Military coup ends the Second Republic",
+  "category": "politics",
+  "subjects": [
+   "politics",
+   "military"
+  ],
+  "place": "Lagos",
+  "body": "The army overthrew the Shagari government. Major General Muhammadu Buhari became head of state.",
+  "sources": [
+   "uca",
+   "hos"
+  ]
+ },
+ {
+  "key": "ng-1985-babangida",
+  "date": "1985-08-27",
+  "title": "Ibrahim Babangida takes power",
+  "category": "politics",
+  "subjects": [
+   "politics",
+   "military"
+  ],
+  "place": "Lagos",
+  "body": "A coup removed the Buhari government and Major General Ibrahim Babangida became head of state.",
+  "sources": [
+   "uca",
+   "hos"
+  ]
+ },
+ {
+  "key": "ng-1986-nobel",
+  "date": "1986-10-16",
+  "title": "Wole Soyinka wins the Nobel Prize in Literature",
+  "category": "people",
+  "subjects": [
+   "literature",
+   "heroes",
+   "big-news"
+  ],
+  "place": "Stockholm",
+  "body": "The Swedish Academy announced that Soyinka would receive the prize, making him the first African laureate in literature.",
+  "sources": [
+   "nobel86",
+   "nobelorg"
+  ],
+  "featured": true
+ },
+ {
+  "key": "ng-1986-nobel-ceremony",
+  "date": "1986-12-10",
+  "title": "Soyinka receives the Nobel Prize in Stockholm",
+  "category": "people",
+  "subjects": [
+   "literature",
+   "heroes"
+  ],
+  "place": "Stockholm",
+  "body": "Soyinka accepted the Nobel Prize in Literature at the award ceremony and spoke at the Nobel banquet.",
+  "sources": [
+   "nobel86",
+   "nobelbanquet"
+  ]
+ },
+ {
+  "key": "ng-1987-awolowo-dies",
+  "date": "1987-05-09",
+  "title": "Obafemi Awolowo dies",
+  "category": "people",
+  "subjects": [
+   "heroes",
+   "politics"
+  ],
+  "place": "Ikenne",
+  "body": "The first Premier of the Western Region, a leader of the independence movement and champion of free education, died at his home aged 78.",
+  "sources": [
+   "awo",
+   "cbnawo"
+  ]
+ },
+ {
+  "key": "ng-1987-oau",
+  "date": "1987-05-12",
+  "title": "University of Ife is renamed Obafemi Awolowo University",
+  "category": "milestone",
+  "subjects": [
+   "education",
+   "heroes"
+  ],
+  "place": "Ile-Ife",
+  "body": "The federal government renamed the university in Awolowo's honour three days after his death.",
+  "sources": [
+   "bpawo"
+  ]
+ },
+ {
+  "key": "ng-1987-21-states",
+  "date": "1987-09-23",
+  "title": "Akwa Ibom and Katsina states are created",
+  "category": "government",
+  "subjects": [
+   "politics"
+  ],
+  "place": null,
+  "body": "Two new states were carved out of Cross River and Kaduna, bringing the total to twenty-one.",
+  "sources": [
+   "states",
+   "bdstates"
+  ]
+ },
+ {
+  "key": "ng-1990-orkar",
+  "date": "1990-04-22",
+  "title": "Coup attempt against Babangida fails",
+  "category": "politics",
+  "subjects": [
+   "politics",
+   "military",
+   "security"
+  ],
+  "place": null,
+  "body": "Major Gideon Orkar led an attempt to overthrow the Babangida government. It failed.",
+  "sources": [
+   "uca"
+  ]
+ },
+ {
+  "key": "ng-1991-30-states",
+  "date": "1991-08-27",
+  "title": "Nine new states bring the total to thirty",
+  "category": "government",
+  "subjects": [
+   "politics"
+  ],
+  "place": null,
+  "body": "The Babangida government created nine states, including Abia, Delta, Edo, Enugu, Kogi and Osun.",
+  "sources": [
+   "states",
+   "legitstates"
+  ]
+ },
+ {
+  "key": "ng-1991-okri",
+  "date": "1991-10-22",
+  "title": "Ben Okri wins the Booker Prize",
+  "category": "people",
+  "subjects": [
+   "literature"
+  ],
+  "place": null,
+  "body": "Okri's novel The Famished Road was announced as the winner of the Booker Prize.",
+  "sources": [
+   "okri"
+  ]
+ },
+ {
+  "key": "ng-1991-abuja",
+  "date": "1991-12-12",
+  "title": "Abuja becomes the capital",
+  "category": "government",
+  "subjects": [
+   "politics",
+   "big-news"
+  ],
+  "place": "Abuja",
+  "body": "The seat of government moved from Lagos to Abuja, a planned city at the centre of the country.",
+  "sources": [
+   "abuja",
+   "abujalegit"
+  ],
+  "featured": true
+ },
+ {
+  "key": "ng-1993-election",
+  "date": "1993-06-12",
+  "title": "Presidential election, later annulled",
+  "category": "politics",
+  "subjects": [
+   "politics",
+   "big-news"
+  ],
+  "place": null,
+  "body": "Nigerians voted in an election widely seen as the freest in the country's history. MKO Abiola was the acclaimed winner, but no result was ever declared.",
+  "sources": [
+   "e1993",
+   "pulse93"
+  ]
+ },
+ {
+  "key": "ng-1993-annulment",
+  "date": "1993-06-23",
+  "title": "The June 12 election is annulled",
+  "category": "politics",
+  "subjects": [
+   "politics",
+   "big-news"
+  ],
+  "place": "Abuja",
+  "body": "The military government announced that the presidential election had been annulled, setting off protests and a political crisis.",
+  "sources": [
+   "pulse93",
+   "gs93"
+  ]
+ },
+ {
+  "key": "ng-1993-shonekan",
+  "date": "1993-08-26",
+  "title": "Ernest Shonekan heads an Interim National Government",
+  "category": "government",
+  "subjects": [
+   "politics"
+  ],
+  "place": "Abuja",
+  "body": "Babangida stepped aside and handed power to an interim government led by Ernest Shonekan.",
+  "sources": [
+   "uca",
+   "hos"
+  ]
+ },
+ {
+  "key": "ng-1993-abacha",
+  "date": "1993-11-17",
+  "title": "Sani Abacha takes power",
+  "category": "politics",
+  "subjects": [
+   "politics",
+   "military"
+  ],
+  "place": "Abuja",
+  "body": "General Sani Abacha removed the interim government, returning Nigeria to full military rule.",
+  "sources": [
+   "hos",
+   "pulse93"
+  ]
+ },
+ {
+  "key": "ng-1994-afcon",
+  "date": "1994-04-10",
+  "title": "Nigeria wins its second Africa Cup of Nations",
+  "category": "event",
+  "subjects": [
+   "sports"
+  ],
+  "place": "Tunis",
+  "body": "The Super Eagles came from behind to beat Zambia 2-1 in the final in Tunis.",
+  "sources": [
+   "afcon94",
+   "aj13"
+  ]
+ },
+ {
+  "key": "ng-1995-saro-wiwa",
+  "date": "1995-11-10",
+  "title": "Ken Saro-Wiwa and eight Ogoni activists are executed",
+  "category": "news",
+  "subjects": [
+   "heroes",
+   "literature",
+   "big-news"
+  ],
+  "place": "Port Harcourt",
+  "body": "The writer and environmental campaigner was hanged with eight others after a military tribunal, despite protests from around the world.",
+  "sources": [
+   "uca",
+   "sarowiwa"
+  ]
+ },
+ {
+  "key": "ng-1995-commonwealth",
+  "date": "1995-11-11",
+  "title": "Commonwealth suspends Nigeria",
+  "category": "news",
+  "subjects": [
+   "politics"
+  ],
+  "place": null,
+  "body": "Commonwealth leaders suspended Nigeria's membership a day after the Ogoni executions.",
+  "sources": [
+   "uca"
+  ]
+ },
+ {
+  "key": "ng-1996-azikiwe-dies",
+  "date": "1996-05-11",
+  "title": "Nnamdi Azikiwe dies",
+  "category": "people",
+  "subjects": [
+   "heroes",
+   "politics"
+  ],
+  "place": null,
+  "body": "Nigeria's first President and a leading figure of the independence movement died aged 91.",
+  "sources": [
+   "hosage",
+   "legitnat"
+  ]
+ },
+ {
+  "key": "ng-1996-kudirat",
+  "date": "1996-06-04",
+  "title": "Kudirat Abiola is assassinated",
+  "category": "news",
+  "subjects": [
+   "heroes",
+   "politics",
+   "security"
+  ],
+  "place": "Lagos",
+  "body": "The pro-democracy campaigner and wife of the detained MKO Abiola was shot dead in her car in Lagos.",
+  "sources": [
+   "kudirat",
+   "amnesty96"
+  ]
+ },
+ {
+  "key": "ng-1996-ajunwa",
+  "date": "1996-08-02",
+  "title": "Chioma Ajunwa wins Olympic gold in the long jump",
+  "category": "event",
+  "subjects": [
+   "sports",
+   "heroes"
+  ],
+  "place": "Atlanta",
+  "body": "Ajunwa won with a jump of 7.12 metres on her first attempt in the final, the first individual Olympic gold for Nigeria.",
+  "sources": [
+   "oly96",
+   "olyaj"
+  ]
+ },
+ {
+  "key": "ng-1996-olympic-football",
+  "date": "1996-08-03",
+  "title": "Super Eagles win Olympic football gold",
+  "category": "event",
+  "subjects": [
+   "sports",
+   "big-news"
+  ],
+  "place": "Atlanta",
+  "body": "Nigeria beat Argentina 3-2 in the final, the first African team to win the Olympic football tournament.",
+  "sources": [
+   "oly96",
+   "olyfb",
+   "guard96"
+  ],
+  "featured": true
+ },
+ {
+  "key": "ng-1996-36-states",
+  "date": "1996-10-01",
+  "title": "Six new states bring the total to thirty-six",
+  "category": "government",
+  "subjects": [
+   "politics"
+  ],
+  "place": null,
+  "body": "The Abacha government created Bayelsa, Ebonyi, Ekiti, Gombe, Nasarawa and Zamfara states.",
+  "sources": [
+   "states",
+   "legitstates"
+  ]
+ },
+ {
+  "key": "ng-1997-fela-dies",
+  "date": "1997-08-02",
+  "title": "Fela Kuti dies",
+  "category": "people",
+  "subjects": [
+   "culture",
+   "heroes"
+  ],
+  "place": "Lagos",
+  "body": "The pioneer of Afrobeat, bandleader and political activist died in Lagos aged 58.",
+  "sources": [
+   "fela",
+   "felabp"
+  ]
+ },
+ {
+  "key": "ng-1998-abacha-dies",
+  "date": "1998-06-08",
+  "title": "Sani Abacha dies; Abdulsalami Abubakar takes over",
+  "category": "politics",
+  "subjects": [
+   "politics",
+   "military"
+  ],
+  "place": null,
+  "body": "The head of state died in office. General Abdulsalami Abubakar succeeded him and began a transition to civilian rule.",
+  "sources": [
+   "hosage",
+   "uca"
+  ]
+ },
+ {
+  "key": "ng-1998-abiola-dies",
+  "date": "1998-07-07",
+  "title": "MKO Abiola dies in detention",
+  "category": "people",
+  "subjects": [
+   "heroes",
+   "politics"
+  ],
+  "place": "Abuja",
+  "body": "The acclaimed winner of the 1993 election died while still held by the government.",
+  "sources": [
+   "mko",
+   "uca"
+  ]
+ },
+ {
+  "key": "ng-1999-election",
+  "date": "1999-02-27",
+  "title": "Olusegun Obasanjo is elected President",
+  "category": "politics",
+  "subjects": [
+   "politics"
+  ],
+  "place": null,
+  "body": "Nigerians voted in the presidential election that ended sixteen years of military rule.",
+  "sources": [
+   "uca"
+  ]
+ },
+ {
+  "key": "ng-1999-fourth-republic",
+  "date": "1999-05-29",
+  "title": "Return to civilian rule",
+  "category": "politics",
+  "subjects": [
+   "politics",
+   "big-news"
+  ],
+  "place": "Abuja",
+  "body": "Olusegun Obasanjo was sworn in as President, beginning the Fourth Republic. 29 May was Democracy Day until 2018.",
+  "sources": [
+   "uca",
+   "hosage"
+  ]
+ },
+ {
+  "key": "ng-1999-sukur",
+  "date": "1999",
+  "title": "Sukur Cultural Landscape becomes Nigeria's first World Heritage Site",
+  "category": "milestone",
+  "subjects": [
+   "tourism",
+   "culture"
+  ],
+  "place": "Adamawa",
+  "body": "UNESCO listed the hilltop palace, terraced fields and villages of Sukur, the first cultural landscape in Africa on the World Heritage List.",
+  "sources": [
+   "sukurunesco",
+   "whlist"
+  ]
+ },
+ {
+  "key": "ng-2000-zamfara",
+  "date": "2000-01-27",
+  "title": "Zamfara adopts Sharia criminal law",
+  "category": "government",
+  "subjects": [
+   "politics"
+  ],
+  "place": null,
+  "body": "Zamfara became the first state to extend Sharia law to criminal cases. Several northern states followed.",
+  "sources": [
+   "uca"
+  ]
+ },
+ {
+  "key": "ng-2000-nddc",
+  "date": "2000-06-05",
+  "title": "Niger Delta Development Commission is created",
+  "category": "government",
+  "subjects": [
+   "economy"
+  ],
+  "place": null,
+  "body": "The federal government set up a commission to develop the oil-producing states of the Niger Delta.",
+  "sources": [
+   "wtl"
+  ]
+ },
+ {
+  "key": "ng-2002-armoury",
+  "date": "2002-01-27",
+  "title": "Explosions at the Ikeja military cantonment",
+  "category": "news",
+  "subjects": [
+   "security",
+   "big-news"
+  ],
+  "place": "Lagos",
+  "body": "A fire set off a large store of high explosives at the Ikeja army base in Lagos, killing many people in the surrounding neighbourhoods.",
+  "sources": [
+   "armoury"
+  ]
+ },
+ {
+  "key": "ng-2002-bakassi",
+  "date": "2002-10-10",
+  "title": "World Court rules on Bakassi",
+  "category": "news",
+  "subjects": [
+   "politics"
+  ],
+  "place": "The Hague",
+  "body": "The International Court of Justice ruled that the Bakassi peninsula belonged to Cameroon.",
+  "sources": [
+   "wtl"
+  ]
+ },
+ {
+  "key": "ng-2005-osun",
+  "date": "2005-07-15",
+  "title": "Osun-Osogbo Sacred Grove named a World Heritage Site",
+  "category": "milestone",
+  "subjects": [
+   "tourism",
+   "culture"
+  ],
+  "place": "Osogbo",
+  "body": "UNESCO added the sacred forest, its shrines and sculptures to the World Heritage List.",
+  "sources": [
+   "osununesco",
+   "osuncmp"
+  ]
+ },
+ {
+  "key": "ng-2006-ekpo-dies",
+  "date": "2006-09-21",
+  "title": "Margaret Ekpo dies",
+  "category": "people",
+  "subjects": [
+   "heroes",
+   "politics"
+  ],
+  "place": "Calabar",
+  "body": "The women's rights campaigner and pioneering First Republic politician died aged 92. Calabar's airport bears her name.",
+  "sources": [
+   "ekpo",
+   "withinng"
+  ]
+ },
+ {
+  "key": "ng-2007-yaradua",
+  "date": "2007-05-29",
+  "title": "Umaru Musa Yar'Adua is sworn in",
+  "category": "politics",
+  "subjects": [
+   "politics"
+  ],
+  "place": "Abuja",
+  "body": "For the first time, power passed from one elected civilian president to another.",
+  "sources": [
+   "uca",
+   "hosage"
+  ]
+ },
+ {
+  "key": "ng-2009-amnesty",
+  "date": "2009-06-26",
+  "title": "Amnesty offered to Niger Delta militants",
+  "category": "government",
+  "subjects": [
+   "security",
+   "politics"
+  ],
+  "place": "Abuja",
+  "body": "The federal government offered an amnesty to militants in the Niger Delta who gave up their weapons.",
+  "sources": [
+   "uca"
+  ]
+ },
+ {
+  "key": "ng-2009-gani-dies",
+  "date": "2009-09-05",
+  "title": "Gani Fawehinmi dies",
+  "category": "people",
+  "subjects": [
+   "heroes"
+  ],
+  "place": null,
+  "body": "The lawyer and human rights campaigner, often detained under military rule, died after a long illness.",
+  "sources": [
+   "ganisr",
+   "ganigd"
+  ]
+ },
+ {
+  "key": "ng-2010-yaradua-dies",
+  "date": "2010-05-05",
+  "title": "President Yar'Adua dies in office",
+  "category": "politics",
+  "subjects": [
+   "politics"
+  ],
+  "place": null,
+  "body": "Umaru Musa Yar'Adua died after a long illness.",
+  "sources": [
+   "hosage",
+   "uca"
+  ]
+ },
+ {
+  "key": "ng-2010-jonathan",
+  "date": "2010-05-06",
+  "title": "Goodluck Jonathan is sworn in as President",
+  "category": "government",
+  "subjects": [
+   "politics"
+  ],
+  "place": "Abuja",
+  "body": "The Vice-President took the oath of office the day after Yar'Adua's death.",
+  "sources": [
+   "hosage",
+   "uca"
+  ]
+ },
+ {
+  "key": "ng-2010-enahoro-dies",
+  "date": "2010-12-15",
+  "title": "Anthony Enahoro dies",
+  "category": "people",
+  "subjects": [
+   "heroes",
+   "politics"
+  ],
+  "place": "Benin City",
+  "body": "The journalist and politician who moved an early motion for self-government died aged 87.",
+  "sources": [
+   "enahoro",
+   "enahorovg"
+  ]
+ },
+ {
+  "key": "ng-2011-ojukwu-dies",
+  "date": "2011-11-26",
+  "title": "Odumegwu Ojukwu dies",
+  "category": "people",
+  "subjects": [
+   "politics",
+   "war"
+  ],
+  "place": "London",
+  "body": "The former military governor of the Eastern Region and leader of Biafra during the Civil War died aged 78. He was given a state funeral.",
+  "sources": [
+   "ojukwu",
+   "ojukwubm"
+  ]
+ },
+ {
+  "key": "ng-2012-dana",
+  "date": "2012-06-03",
+  "title": "Dana Air crash in Lagos",
+  "category": "news",
+  "subjects": [
+   "big-news"
+  ],
+  "place": "Lagos",
+  "body": "A Dana Air flight from Abuja crashed into a residential area of Lagos, killing all 153 people on board and others on the ground.",
+  "sources": [
+   "danasr",
+   "foxdana"
+  ]
+ },
+ {
+  "key": "ng-2013-apc",
+  "date": "2013-02-06",
+  "title": "Opposition parties merge to form the APC",
+  "category": "politics",
+  "subjects": [
+   "politics"
+  ],
+  "place": "Abuja",
+  "body": "Several opposition parties agreed to merge into the All Progressives Congress.",
+  "sources": [
+   "uca"
+  ]
+ },
+ {
+  "key": "ng-2013-afcon",
+  "date": "2013-02-10",
+  "title": "Nigeria wins its third Africa Cup of Nations",
+  "category": "event",
+  "subjects": [
+   "sports"
+  ],
+  "place": "Johannesburg",
+  "body": "Sunday Mba's goal beat Burkina Faso 1-0, ending a nineteen-year wait for the title.",
+  "sources": [
+   "afcon13",
+   "aj13"
+  ]
+ },
+ {
+  "key": "ng-2013-achebe-dies",
+  "date": "2013-03-21",
+  "title": "Chinua Achebe dies",
+  "category": "people",
+  "subjects": [
+   "literature",
+   "heroes"
+  ],
+  "place": "Boston",
+  "body": "The author of Things Fall Apart died after a short illness aged 82.",
+  "sources": [
+   "achebeasc",
+   "achebecc"
+  ]
+ },
+ {
+  "key": "ng-2014-chibok",
+  "date": "2014-04-14",
+  "title": "Schoolgirls abducted from Chibok",
+  "category": "news",
+  "subjects": [
+   "security",
+   "education",
+   "big-news"
+  ],
+  "place": "Chibok",
+  "body": "Boko Haram abducted 276 students from the Government Girls Secondary School in Chibok, Borno State. Some escaped; many were held for years.",
+  "sources": [
+   "chibok",
+   "refworld"
+  ]
+ },
+ {
+  "key": "ng-2014-ebola-arrives",
+  "date": "2014-07-20",
+  "title": "Ebola reaches Lagos",
+  "category": "news",
+  "subjects": [
+   "health"
+  ],
+  "place": "Lagos",
+  "body": "An infected traveller from Liberia collapsed on arrival in Lagos. Staff at First Consultants hospital isolated him, limiting the spread.",
+  "sources": [
+   "ebola",
+   "cablesawyer"
+  ]
+ },
+ {
+  "key": "ng-2014-adadevoh",
+  "date": "2014-08-19",
+  "title": "Dr Stella Adadevoh dies of Ebola",
+  "category": "people",
+  "subjects": [
+   "health",
+   "heroes"
+  ],
+  "place": "Lagos",
+  "body": "The doctor who kept the first Ebola patient in isolation died after catching the disease. She is remembered for protecting Lagos from a wider outbreak.",
+  "sources": [
+   "cablesawyer"
+  ]
+ },
+ {
+  "key": "ng-2014-ebola-free",
+  "date": "2014-10-20",
+  "title": "Nigeria declared free of Ebola",
+  "category": "news",
+  "subjects": [
+   "health",
+   "big-news"
+  ],
+  "place": "Abuja",
+  "body": "The World Health Organization declared the outbreak in Nigeria over after 42 days without a new case. There had been 20 cases and 8 deaths.",
+  "sources": [
+   "fmino20oct",
+   "timeebola"
+  ]
+ },
+ {
+  "key": "ng-2015-election",
+  "date": "2015-03-28",
+  "title": "Muhammadu Buhari wins the presidential election",
+  "category": "politics",
+  "subjects": [
+   "politics",
+   "big-news"
+  ],
+  "place": null,
+  "body": "For the first time, an opposition candidate defeated a sitting president at the polls.",
+  "sources": [
+   "uca",
+   "buharipbs"
+  ]
+ },
+ {
+  "key": "ng-2015-buhari",
+  "date": "2015-05-29",
+  "title": "Muhammadu Buhari is sworn in as President",
+  "category": "government",
+  "subjects": [
+   "politics"
+  ],
+  "place": "Abuja",
+  "body": "Goodluck Jonathan handed over power to Buhari.",
+  "sources": [
+   "uca",
+   "hosage"
+  ]
+ },
+ {
+  "key": "ng-2017-emecheta-dies",
+  "date": "2017-01-25",
+  "title": "Buchi Emecheta dies",
+  "category": "people",
+  "subjects": [
+   "literature"
+  ],
+  "place": "London",
+  "body": "The novelist of Second-Class Citizen and The Joys of Motherhood died in London aged 72.",
+  "sources": [
+   "emecheta",
+   "caine"
+  ]
+ },
+ {
+  "key": "ng-2018-june12",
+  "date": "2018-06-06",
+  "title": "June 12 is declared Democracy Day",
+  "category": "government",
+  "subjects": [
+   "politics"
+  ],
+  "place": "Abuja",
+  "body": "The federal government moved Democracy Day from 29 May to 12 June, in honour of the 1993 election, and gave MKO Abiola the GCFR after his death.",
+  "sources": [
+   "statehouse18",
+   "democ"
+  ]
+ },
+ {
+  "key": "ng-democracy-day",
+  "date": "2019-06-12",
+  "title": "Democracy Day",
+  "category": "date",
+  "subjects": [
+   "politics"
+  ],
+  "place": null,
+  "body": "A public holiday every 12 June, first kept on this date in 2019. It marks the return to democracy and the 12 June 1993 election.",
+  "sources": [
+   "democ",
+   "statehouse18"
+  ],
+  "recurring": true,
+  "featured": true
+ },
+ {
+  "key": "ng-2018-shagari-dies",
+  "date": "2018-12-28",
+  "title": "Shehu Shagari dies",
+  "category": "people",
+  "subjects": [
+   "politics"
+  ],
+  "place": null,
+  "body": "The President of the Second Republic died aged 93, the longest-lived of Nigeria's heads of state.",
+  "sources": [
+   "hosage"
+  ]
+ },
+ {
+  "key": "ng-2020-covid",
+  "date": "2020-02-27",
+  "title": "Nigeria reports its first COVID-19 case",
+  "category": "news",
+  "subjects": [
+   "health",
+   "big-news"
+  ],
+  "place": "Lagos",
+  "body": "The first case of COVID-19 in Nigeria was confirmed in Lagos State.",
+  "sources": [
+   "whong20",
+   "pmccovid"
+  ]
+ },
+ {
+  "key": "ng-2020-polio",
+  "date": "2020-08-25",
+  "title": "Africa certified free of wild polio",
+  "category": "news",
+  "subjects": [
+   "health",
+   "big-news"
+  ],
+  "place": null,
+  "body": "After Nigeria, the last country in Africa with wild poliovirus, ended transmission, the WHO African Region was certified free of it.",
+  "sources": [
+   "whong20"
+  ]
+ },
+ {
+  "key": "ng-2020-lekki",
+  "date": "2020-10-20",
+  "title": "Soldiers open fire on #EndSARS protesters at Lekki",
+  "category": "news",
+  "subjects": [
+   "security",
+   "big-news"
+  ],
+  "place": "Lagos",
+  "body": "Soldiers fired on unarmed protesters against police brutality at the Lekki toll gate. Amnesty International said at least 12 people were killed.",
+  "sources": [
+   "lekki",
+   "techcabal"
+  ]
+ },
+ {
+  "key": "ng-2022-shonekan-dies",
+  "date": "2022-01-11",
+  "title": "Ernest Shonekan dies",
+  "category": "people",
+  "subjects": [
+   "politics"
+  ],
+  "place": null,
+  "body": "The businessman who led the 1993 Interim National Government died aged 85.",
+  "sources": [
+   "hosage"
+  ]
+ },
+ {
+  "key": "ng-2023-election",
+  "date": "2023-02-25",
+  "title": "General election",
+  "category": "politics",
+  "subjects": [
+   "politics"
+  ],
+  "place": null,
+  "body": "Nigerians voted for a new president and National Assembly.",
+  "sources": [
+   "e2023",
+   "monitor"
+  ]
+ },
+ {
+  "key": "ng-2023-declared",
+  "date": "2023-03-01",
+  "title": "Bola Tinubu declared winner of the presidential election",
+  "category": "politics",
+  "subjects": [
+   "politics"
+  ],
+  "place": "Abuja",
+  "body": "The electoral commission declared Bola Tinubu of the APC the winner. Leading opponents challenged the result in court.",
+  "sources": [
+   "e2023",
+   "abc23"
+  ]
+ },
+ {
+  "key": "ng-2023-tinubu",
+  "date": "2023-05-29",
+  "title": "Bola Tinubu is sworn in as President",
+  "category": "government",
+  "subjects": [
+   "politics"
+  ],
+  "place": "Abuja",
+  "body": "Muhammadu Buhari handed over to Bola Tinubu.",
+  "sources": [
+   "presidents",
+   "hosage"
+  ]
+ },
+ {
+  "key": "ng-2023-naira-float",
+  "date": "2023-06-14",
+  "title": "The naira is allowed to float",
+  "category": "news",
+  "subjects": [
+   "economy"
+  ],
+  "place": null,
+  "body": "The Central Bank stopped holding the naira at a fixed rate. It fell by about 23 per cent against the dollar in a day.",
+  "sources": [
+   "naira"
+  ]
+ },
+ {
+  "key": "ng-2025-buhari-dies",
+  "date": "2025-07-13",
+  "title": "Muhammadu Buhari dies",
+  "category": "people",
+  "subjects": [
+   "politics"
+  ],
+  "place": "London",
+  "body": "The former military head of state and two-term President died in London aged 82.",
+  "sources": [
+   "buharish",
+   "buharipbs"
+  ]
+ },
+ {
+  "key": "ng-born-frk",
+  "date": "1900-10-25",
+  "title": "Funmilayo Ransome-Kuti is born",
+  "category": "people",
+  "subjects": [
+   "heroes",
+   "politics"
+  ],
+  "place": "Abeokuta",
+  "body": "Educator and campaigner for the rights of women and for independence.",
+  "sources": [
+   "legitnat",
+   "withinng"
+  ]
+ },
+ {
+  "key": "ng-born-azikiwe",
+  "date": "1904-11-16",
+  "title": "Nnamdi Azikiwe is born",
+  "category": "people",
+  "subjects": [
+   "heroes",
+   "politics"
+  ],
+  "place": "Zungeru",
+  "body": "Journalist, nationalist and Nigeria's first President.",
+  "sources": [
+   "hosage",
+   "legitnat"
+  ]
+ },
+ {
+  "key": "ng-born-awolowo",
+  "date": "1909-03-06",
+  "title": "Obafemi Awolowo is born",
+  "category": "people",
+  "subjects": [
+   "heroes",
+   "politics"
+  ],
+  "place": "Ikenne",
+  "body": "Lawyer, nationalist and first Premier of the Western Region.",
+  "sources": [
+   "awo",
+   "cbnawo"
+  ]
+ },
+ {
+  "key": "ng-born-bello",
+  "date": "1910-06-12",
+  "title": "Ahmadu Bello is born",
+  "category": "people",
+  "subjects": [
+   "heroes",
+   "politics"
+  ],
+  "place": "Rabah",
+  "body": "The Sardauna of Sokoto and first Premier of the Northern Region.",
+  "sources": [
+   "legitnat",
+   "withinng"
+  ]
+ },
+ {
+  "key": "ng-born-enahoro",
+  "date": "1923-07-22",
+  "title": "Anthony Enahoro is born",
+  "category": "people",
+  "subjects": [
+   "heroes",
+   "politics"
+  ],
+  "place": "Uromi",
+  "body": "Journalist and campaigner for independence and, later, for democracy.",
+  "sources": [
+   "enahoro",
+   "enahorovg"
+  ]
+ },
+ {
+  "key": "ng-born-ironsi",
+  "date": "1924-03-03",
+  "title": "Johnson Aguiyi-Ironsi is born",
+  "category": "people",
+  "subjects": [
+   "military",
+   "politics"
+  ],
+  "place": null,
+  "body": "Nigeria's first military head of state.",
+  "sources": [
+   "hosage"
+  ]
+ },
+ {
+  "key": "ng-born-shagari",
+  "date": "1925-02-25",
+  "title": "Shehu Shagari is born",
+  "category": "people",
+  "subjects": [
+   "politics"
+  ],
+  "place": null,
+  "body": "The only President of the Second Republic.",
+  "sources": [
+   "hosage"
+  ]
+ },
+ {
+  "key": "ng-born-achebe",
+  "date": "1930-11-16",
+  "title": "Chinua Achebe is born",
+  "category": "people",
+  "subjects": [
+   "literature",
+   "heroes"
+  ],
+  "place": "Ogidi",
+  "body": "Novelist, poet and critic, author of Things Fall Apart.",
+  "sources": [
+   "achebeasc",
+   "achebecc"
+  ]
+ },
+ {
+  "key": "ng-born-nwapa",
+  "date": "1931-01-13",
+  "title": "Flora Nwapa is born",
+  "category": "people",
+  "subjects": [
+   "literature"
+  ],
+  "place": "Oguta",
+  "body": "Author of Efuru and one of the first African women novelists published in Britain. She later founded her own publishing house.",
+  "sources": [
+   "nwapaasc",
+   "upennwomen"
+  ]
+ },
+ {
+  "key": "ng-born-ojukwu",
+  "date": "1933-11-04",
+  "title": "Odumegwu Ojukwu is born",
+  "category": "people",
+  "subjects": [
+   "politics",
+   "war"
+  ],
+  "place": "Zungeru",
+  "body": "Military governor of the Eastern Region and leader of Biafra during the Civil War.",
+  "sources": [
+   "ojukwu",
+   "ojukwubm"
+  ]
+ },
+ {
+  "key": "ng-born-soyinka",
+  "date": "1934-07-13",
+  "title": "Wole Soyinka is born",
+  "category": "people",
+  "subjects": [
+   "literature",
+   "heroes"
+  ],
+  "place": "Abeokuta",
+  "body": "Playwright, poet and Nobel laureate.",
+  "sources": [
+   "soyinka",
+   "nobelsoy"
+  ]
+ },
+ {
+  "key": "ng-born-shonekan",
+  "date": "1936-05-09",
+  "title": "Ernest Shonekan is born",
+  "category": "people",
+  "subjects": [
+   "politics"
+  ],
+  "place": null,
+  "body": "Lawyer and businessman who led the 1993 Interim National Government.",
+  "sources": [
+   "hosage"
+  ]
+ },
+ {
+  "key": "ng-born-abiola",
+  "date": "1937-08-24",
+  "title": "MKO Abiola is born",
+  "category": "people",
+  "subjects": [
+   "heroes",
+   "politics"
+  ],
+  "place": "Abeokuta",
+  "body": "Businessman, publisher and acclaimed winner of the 12 June 1993 election.",
+  "sources": [
+   "mko",
+   "osgf"
+  ]
+ },
+ {
+  "key": "ng-born-fela",
+  "date": "1938-10-15",
+  "title": "Fela Kuti is born",
+  "category": "people",
+  "subjects": [
+   "culture",
+   "heroes"
+  ],
+  "place": "Abeokuta",
+  "body": "Musician, bandleader and activist who created Afrobeat.",
+  "sources": [
+   "fela",
+   "felacom"
+  ]
+ },
+ {
+  "key": "ng-born-murtala",
+  "date": "1938-11-08",
+  "title": "Murtala Mohammed is born",
+  "category": "people",
+  "subjects": [
+   "military",
+   "politics"
+  ],
+  "place": null,
+  "body": "Head of state from 1975 until his death in 1976.",
+  "sources": [
+   "hosage"
+  ]
+ },
+ {
+  "key": "ng-born-sarowiwa",
+  "date": "1941-10-10",
+  "title": "Ken Saro-Wiwa is born",
+  "category": "people",
+  "subjects": [
+   "literature",
+   "heroes"
+  ],
+  "place": "Bori",
+  "body": "Writer, television producer and campaigner for the Ogoni people and their environment.",
+  "sources": [
+   "sarowiwa",
+   "sarowiwasa"
+  ]
+ },
+ {
+  "key": "ng-born-buhari",
+  "date": "1942-12-17",
+  "title": "Muhammadu Buhari is born",
+  "category": "people",
+  "subjects": [
+   "politics"
+  ],
+  "place": null,
+  "body": "Military head of state from 1983 to 1985 and President from 2015 to 2023.",
+  "sources": [
+   "hosage",
+   "buharipbs"
+  ]
+ },
+ {
+  "key": "ng-born-abacha",
+  "date": "1943-09-20",
+  "title": "Sani Abacha is born",
+  "category": "people",
+  "subjects": [
+   "military",
+   "politics"
+  ],
+  "place": null,
+  "body": "Military head of state from 1993 until his death in 1998.",
+  "sources": [
+   "hosage"
+  ]
+ },
+ {
+  "key": "ng-born-emecheta",
+  "date": "1944-07-21",
+  "title": "Buchi Emecheta is born",
+  "category": "people",
+  "subjects": [
+   "literature"
+  ],
+  "place": "Lagos",
+  "body": "Novelist whose books gave voice to African women's lives.",
+  "sources": [
+   "emecheta",
+   "orlando"
+  ]
+ },
+ {
+  "key": "ng-born-yaradua",
+  "date": "1951-08-16",
+  "title": "Umaru Musa Yar'Adua is born",
+  "category": "people",
+  "subjects": [
+   "politics"
+  ],
+  "place": null,
+  "body": "President from 2007 until his death in 2010.",
+  "sources": [
+   "hosage"
+  ]
+ },
+ {
+  "key": "ng-1993-nwapa-dies",
+  "date": "1993-10-16",
+  "title": "Flora Nwapa dies",
+  "category": "people",
+  "subjects": [
+   "literature"
+  ],
+  "place": null,
+  "body": "The novelist and publisher died aged 62.",
+  "sources": [
+   "nwapaasc",
+   "upennwomen"
+  ]
+ },
+ {
+  "key": "ng-1915-slessor-dies",
+  "date": "1915-01-13",
+  "title": "Mary Slessor dies",
+  "category": "people",
+  "subjects": [
+   "heroes",
+   "health"
+  ],
+  "place": "Calabar",
+  "body": "The Scottish missionary, who spent nearly four decades in the Calabar area and campaigned to save twins from infanticide, died at Use Ikot Oku.",
+  "sources": [
+   "slessor",
+   "slessoreb"
+  ]
+ },
+ {
+  "key": "ng-1923-nndp",
+  "date": "1923-06-24",
+  "title": "Herbert Macaulay founds the NNDP, Nigeria's first political party",
+  "category": "politics",
+  "subjects": [
+   "politics",
+   "heroes"
+  ],
+  "place": "Lagos",
+  "body": "The Nigerian National Democratic Party won every Lagos seat in the elections of 1923, 1928 and 1933.",
+  "sources": [
+   "nationalism",
+   "ncncrun"
+  ]
+ },
+ {
+  "key": "ng-1944-ncnc",
+  "date": "1944-08-26",
+  "title": "The NCNC holds its inaugural meeting",
+  "category": "politics",
+  "subjects": [
+   "politics",
+   "heroes"
+  ],
+  "place": "Lagos",
+  "body": "More than forty organisations met to form the National Council of Nigeria and the Cameroons. Herbert Macaulay was elected president and Nnamdi Azikiwe general secretary.",
+  "sources": [
+   "ncncwbhr",
+   "ncncrun"
+  ]
+ },
+ {
+  "key": "ng-1949-iva-valley",
+  "date": "1949-11-18",
+  "title": "Colonial police kill striking coal miners at Iva Valley",
+  "category": "news",
+  "subjects": [
+   "heroes",
+   "economy",
+   "security"
+  ],
+  "place": "Enugu",
+  "body": "Police opened fire on striking miners at the Iva Valley mine, killing 21 and wounding 51. The killings stirred nationalist feeling across the country.",
+  "sources": [
+   "ivawiki",
+   "ivajurist"
+  ]
+ },
+ {
+  "key": "ng-1951-action-group",
+  "date": "1951-03-21",
+  "title": "The Action Group is founded",
+  "category": "politics",
+  "subjects": [
+   "politics"
+  ],
+  "place": "Ibadan",
+  "body": "Obafemi Awolowo founded the Action Group, which became the governing party of the Western Region.",
+  "sources": [
+   "agwiki"
+  ]
+ },
+ {
+  "key": "ng-1957-self-govt",
+  "date": "1957-08",
+  "title": "Eastern and Western Regions become self-governing",
+  "category": "government",
+  "subjects": [
+   "politics"
+  ],
+  "place": null,
+  "body": "The two southern regions took charge of their internal affairs, ahead of the Northern Region and independence.",
+  "sources": [
+   "ct57"
+  ]
+ },
+ {
+  "key": "ng-1958-first-export",
+  "date": "1958-02",
+  "title": "Nigeria exports its first crude oil",
+  "category": "milestone",
+  "subjects": [
+   "economy"
+  ],
+  "place": null,
+  "body": "The first cargo of crude oil left from the Oloibiri field, two years after oil was found there in commercial quantities.",
+  "sources": [
+   "oloibiri",
+   "petres"
+  ]
+ },
+ {
+  "key": "ng-1959-north-self-govt",
+  "date": "1959-03-15",
+  "title": "Northern Region becomes self-governing",
+  "category": "government",
+  "subjects": [
+   "politics"
+  ],
+  "place": "Kaduna",
+  "body": "The Northern Region took charge of its internal affairs, completing regional self-government before independence.",
+  "sources": [
+   "hansard58",
+   "hansard58b"
+  ]
+ },
+ {
+  "key": "ng-1959-wntv",
+  "date": "1959-10-31",
+  "title": "Western Nigeria Television goes on air",
+  "category": "milestone",
+  "subjects": [
+   "science",
+   "culture"
+  ],
+  "place": "Ibadan",
+  "body": "WNTV, set up by the Western Region government under Obafemi Awolowo, began broadcasting with the slogan 'First in Africa'.",
+  "sources": [
+   "wntv",
+   "wntvdt"
+  ]
+ },
+ {
+  "key": "ng-1960-ngx",
+  "date": "1960-09-15",
+  "title": "The Lagos Stock Exchange is founded",
+  "category": "milestone",
+  "subjects": [
+   "economy"
+  ],
+  "place": "Lagos",
+  "body": "The exchange, now the Nigerian Exchange Group, was founded weeks before independence. Trading began in 1961.",
+  "sources": [
+   "ngxdates",
+   "ngxhist"
+  ]
+ },
+ {
+  "key": "ng-1962-abu",
+  "date": "1962-10-04",
+  "title": "Ahmadu Bello University opens",
+  "category": "milestone",
+  "subjects": [
+   "education"
+  ],
+  "place": "Zaria",
+  "body": "The University of Northern Nigeria, named after the Sardauna, opened with four faculties and 426 students.",
+  "sources": [
+   "abu",
+   "abuwiki"
+  ]
+ },
+ {
+  "key": "ng-1962-unilag",
+  "date": "1962-10-22",
+  "title": "University of Lagos takes its first students",
+  "category": "milestone",
+  "subjects": [
+   "education"
+  ],
+  "place": "Lagos",
+  "body": "The federal university began its first academic year with 131 students.",
+  "sources": [
+   "unilag"
+  ]
+ },
+ {
+  "key": "ng-1962-dick-tiger",
+  "date": "1962-10-23",
+  "title": "Dick Tiger becomes world middleweight champion",
+  "category": "event",
+  "subjects": [
+   "sports",
+   "heroes"
+  ],
+  "place": "San Francisco",
+  "body": "Dick Tiger beat Gene Fullmer to win the WBA middleweight title.",
+  "sources": [
+   "dicktiger",
+   "bassey"
+  ]
+ },
+ {
+  "key": "ng-1963-midwest",
+  "date": "1963-08",
+  "title": "The Mid-Western Region is created",
+  "category": "government",
+  "subjects": [
+   "politics"
+  ],
+  "place": "Benin City",
+  "body": "Created from the Western Region after a referendum, the new region was later renamed Bendel State and divided into Edo and Delta.",
+  "sources": [
+   "midwest",
+   "midwestnln"
+  ]
+ },
+ {
+  "key": "ng-1957-bassey",
+  "date": "1957-06-24",
+  "title": "Hogan 'Kid' Bassey becomes world featherweight champion",
+  "category": "event",
+  "subjects": [
+   "sports",
+   "heroes"
+  ],
+  "place": "Paris",
+  "body": "He beat Cherif Hamia to become the first Nigerian boxer to hold a world title.",
+  "sources": [
+   "bassey",
+   "basseywiki"
+  ]
+ },
+ {
+  "key": "ng-1971-opec",
+  "date": "1971-07-12",
+  "title": "Nigeria joins OPEC",
+  "category": "milestone",
+  "subjects": [
+   "economy"
+  ],
+  "place": null,
+  "body": "Nigeria became the eleventh member of the Organization of the Petroleum Exporting Countries.",
+  "sources": [
+   "opecpr",
+   "opecnews"
+  ]
+ },
+ {
+  "key": "ng-1971-dick-tiger-dies",
+  "date": "1971-12-14",
+  "title": "Dick Tiger dies",
+  "category": "people",
+  "subjects": [
+   "sports",
+   "heroes"
+  ],
+  "place": "Aba",
+  "body": "The two-weight world boxing champion died aged 42.",
+  "sources": [
+   "dicktiger",
+   "dicktigerbn"
+  ]
+ },
+ {
+  "key": "ng-1973-nysc",
+  "date": "1973-05-22",
+  "title": "National Youth Service Corps is created",
+  "category": "government",
+  "subjects": [
+   "education",
+   "politics"
+  ],
+  "place": null,
+  "body": "The Gowon government set up the NYSC by Decree No. 24, sending graduates to serve in other parts of the country to build national unity after the war.",
+  "sources": [
+   "nyscwiki",
+   "nyscthisday"
+  ]
+ },
+ {
+  "key": "ng-1975-ecowas",
+  "date": "1975-05-28",
+  "title": "ECOWAS is founded in Lagos",
+  "category": "milestone",
+  "subjects": [
+   "economy",
+   "politics"
+  ],
+  "place": "Lagos",
+  "body": "Fifteen West African heads of state signed the Treaty of Lagos, creating the Economic Community of West African States.",
+  "sources": [
+   "ecowasint",
+   "ecowasun"
+  ]
+ },
+ {
+  "key": "ng-1977-nnpc",
+  "date": "1977-04-01",
+  "title": "NNPC is established",
+  "category": "government",
+  "subjects": [
+   "economy"
+  ],
+  "place": null,
+  "body": "The Nigerian National Oil Corporation and the petroleum ministry were merged to form the Nigerian National Petroleum Corporation.",
+  "sources": [
+   "nnpcenc",
+   "nnpctf"
+  ]
+ },
+ {
+  "key": "ng-1983-ghana-must-go",
+  "date": "1983-01-17",
+  "title": "Nigeria orders undocumented migrants to leave",
+  "category": "news",
+  "subjects": [
+   "politics",
+   "economy"
+  ],
+  "place": null,
+  "body": "The government gave undocumented West African migrants two weeks to leave. Around two million people left, many carrying the bags still called 'Ghana Must Go'.",
+  "sources": [
+   "ghanago",
+   "ghanagocsm"
+  ]
+ },
+ {
+  "key": "ng-1985-golden-eaglets",
+  "date": "1985-08-11",
+  "title": "Golden Eaglets win the first U-16 World Championship",
+  "category": "event",
+  "subjects": [
+   "sports"
+  ],
+  "place": "Beijing",
+  "body": "Nigeria beat West Germany 2-0 in the final of the first FIFA U-16 World Championship.",
+  "sources": [
+   "u16wiki",
+   "u16rsssf"
+  ]
+ },
+ {
+  "key": "ng-1989-okwaraji",
+  "date": "1989-08-12",
+  "title": "Sam Okwaraji collapses and dies during a World Cup qualifier",
+  "category": "people",
+  "subjects": [
+   "sports",
+   "heroes"
+  ],
+  "place": "Lagos",
+  "body": "The midfielder collapsed during Nigeria's 1-0 win over Angola in Lagos.",
+  "sources": [
+   "okwaraji11",
+   "okwarajijoy"
+  ]
+ },
+ {
+  "key": "ng-1993-ogoni-day",
+  "date": "1993-01-04",
+  "title": "Ogoni Day: 300,000 march against oil pollution",
+  "category": "event",
+  "subjects": [
+   "heroes",
+   "culture"
+  ],
+  "place": "Ogoniland",
+  "body": "Hundreds of thousands of Ogoni people, led by MOSOP, marched peacefully against environmental damage from oil production. The day is marked every year.",
+  "sources": [
+   "ogoniunpo",
+   "ogoniswat"
+  ]
+ },
+ {
+  "key": "ng-1994-world-cup",
+  "date": "1994-06-21",
+  "title": "Super Eagles win their first World Cup match",
+  "category": "event",
+  "subjects": [
+   "sports"
+  ],
+  "place": "Dallas",
+  "body": "On their World Cup debut, Nigeria beat Bulgaria 3-0. Rashidi Yekini scored the country's first World Cup goal.",
+  "sources": [
+   "rsssfwc",
+   "wc94v11"
+  ]
+ },
+ {
+  "key": "ng-1994-solarin-dies",
+  "date": "1994-07-27",
+  "title": "Tai Solarin dies",
+  "category": "people",
+  "subjects": [
+   "education",
+   "heroes"
+  ],
+  "place": "Ikenne",
+  "body": "The educator, founder of Mayflower School and outspoken social critic, died aged 77.",
+  "sources": [
+   "solarin",
+   "solarincable"
+  ]
+ },
+ {
+  "key": "ng-1997-tutuola-dies",
+  "date": "1997-06-08",
+  "title": "Amos Tutuola dies",
+  "category": "people",
+  "subjects": [
+   "literature"
+  ],
+  "place": "Ibadan",
+  "body": "The author of The Palm-Wine Drinkard died aged 76.",
+  "sources": [
+   "tutuola",
+   "tutuolaeb"
+  ]
+ },
+ {
+  "key": "ng-2001-gsm",
+  "date": "2001-08-08",
+  "title": "Mobile (GSM) phone services launch",
+  "category": "milestone",
+  "subjects": [
+   "science",
+   "economy"
+  ],
+  "place": null,
+  "body": "Commercial GSM services began on the Econet network, opening the mobile phone era. MTN rolled out days later.",
+  "sources": [
+   "gsmthisday",
+   "gsmthisday2"
+  ]
+ },
+ {
+  "key": "ng-2001-miss-world",
+  "date": "2001-11-16",
+  "title": "Agbani Darego is crowned Miss World",
+  "category": "event",
+  "subjects": [
+   "culture"
+  ],
+  "place": "Sun City",
+  "body": "Agbani Darego became the first Black African woman to win the Miss World title.",
+  "sources": [
+   "missworld",
+   "deseret"
+  ]
+ },
+ {
+  "key": "ng-2003-nigeriasat",
+  "date": "2003-09-27",
+  "title": "NigeriaSat-1, the country's first satellite, is launched",
+  "category": "milestone",
+  "subjects": [
+   "science"
+  ],
+  "place": "Plesetsk",
+  "body": "The earth-observation satellite was launched from Russia to help monitor disasters and land use.",
+  "sources": [
+   "unoosa",
+   "nasrda"
+  ]
+ },
+ {
+  "key": "ng-2007-nigcomsat",
+  "date": "2007-05-13",
+  "title": "NigComSat-1 is launched",
+  "category": "milestone",
+  "subjects": [
+   "science"
+  ],
+  "place": "Xichang",
+  "body": "Nigeria's first communications satellite was launched from China. It failed in orbit in 2008 and was replaced in 2011.",
+  "sources": [
+   "nigcomsat",
+   "nasrda"
+  ]
+ },
+ {
+  "key": "ng-2007-adichie",
+  "date": "2007-06-06",
+  "title": "Chimamanda Ngozi Adichie wins the Orange Prize",
+  "category": "people",
+  "subjects": [
+   "literature"
+  ],
+  "place": "London",
+  "body": "Half of a Yellow Sun, set during the Civil War, won Britain's prize for fiction by women. She was the first African winner.",
+  "sources": [
+   "adichiefmino",
+   "adichiebiz"
+  ]
+ },
+ {
+  "key": "ng-2007-achebe-booker",
+  "date": "2007-06-13",
+  "title": "Chinua Achebe wins the Man Booker International Prize",
+  "category": "people",
+  "subjects": [
+   "literature",
+   "heroes"
+  ],
+  "place": null,
+  "body": "Achebe was honoured for his body of work, which the judges said had inaugurated the modern African novel.",
+  "sources": [
+   "achebemg",
+   "achebebooker"
+  ]
+ },
+ {
+  "key": "ng-2007-ekwensi-dies",
+  "date": "2007-11-04",
+  "title": "Cyprian Ekwensi dies",
+  "category": "people",
+  "subjects": [
+   "literature"
+  ],
+  "place": "Enugu",
+  "body": "The novelist, short-story writer and children's author died aged 86.",
+  "sources": [
+   "ekwensi",
+   "ekwensiasc"
+  ]
+ },
+ {
+  "key": "ng-2012-yekini-dies",
+  "date": "2012-05-04",
+  "title": "Rashidi Yekini dies",
+  "category": "people",
+  "subjects": [
+   "sports"
+  ],
+  "place": "Ibadan",
+  "body": "Nigeria's record goalscorer, with 37 international goals, died aged 48.",
+  "sources": [
+   "cablefallen",
+   "monitor94"
+  ]
+ },
+ {
+  "key": "ng-2014-akunyili-dies",
+  "date": "2014-06-07",
+  "title": "Dora Akunyili dies",
+  "category": "people",
+  "subjects": [
+   "health",
+   "heroes"
+  ],
+  "place": null,
+  "body": "The former NAFDAC chief, who led the fight against fake drugs, died aged 59.",
+  "sources": [
+   "akunyili",
+   "akunyilivg"
+  ]
+ },
+ {
+  "key": "ng-2016-keshi-dies",
+  "date": "2016-06-07",
+  "title": "Stephen Keshi dies",
+  "category": "people",
+  "subjects": [
+   "sports",
+   "heroes"
+  ],
+  "place": "Benin City",
+  "body": "The 1994 AFCON-winning captain, who also coached Nigeria to the 2013 title, died aged 54.",
+  "sources": [
+   "cablefallen",
+   "keshi"
+  ]
+ },
+ {
+  "key": "ng-2019-okara-dies",
+  "date": "2019-03-25",
+  "title": "Gabriel Okara dies",
+  "category": "people",
+  "subjects": [
+   "literature"
+  ],
+  "place": "Yenagoa",
+  "body": "The poet and novelist, author of The Voice, died aged 97.",
+  "sources": [
+   "okaraasc",
+   "okarabd"
+  ]
+ },
+ {
+  "key": "ng-2020-jpclark-dies",
+  "date": "2020-10-13",
+  "title": "J.P. Clark dies",
+  "category": "people",
+  "subjects": [
+   "literature"
+  ],
+  "place": "Lagos",
+  "body": "The poet and playwright, one of the pioneers of modern Nigerian literature, died aged 85.",
+  "sources": [
+   "jpclarkasc",
+   "jpclarkdt"
+  ]
+ },
+ {
+  "key": "ng-2021-ngozi-wto",
+  "date": "2021-03-01",
+  "title": "Ngozi Okonjo-Iweala takes office at the WTO",
+  "category": "people",
+  "subjects": [
+   "economy",
+   "heroes"
+  ],
+  "place": "Geneva",
+  "body": "The former finance minister became Director-General of the World Trade Organization, the first woman and first African in the role.",
+  "sources": [
+   "ngoziiisd",
+   "ngoziun"
+  ]
+ },
+ {
+  "key": "ng-2021-grammy",
+  "date": "2021-03-14",
+  "title": "Burna Boy and Wizkid win Grammys",
+  "category": "event",
+  "subjects": [
+   "culture"
+  ],
+  "place": "Los Angeles",
+  "body": "Burna Boy won Best Global Music Album for Twice As Tall, and Wizkid shared Best Music Video for Brown Skin Girl.",
+  "sources": [
+   "grammy",
+   "burnathisday"
+  ]
+ },
+ {
+  "key": "ng-2021-lagos-ibadan-rail",
+  "date": "2021-06-10",
+  "title": "Lagos-Ibadan standard gauge railway opens",
+  "category": "milestone",
+  "subjects": [
+   "economy"
+  ],
+  "place": "Lagos",
+  "body": "The 157-kilometre double-track line was commissioned for commercial service.",
+  "sources": [
+   "railsh",
+   "railfmino"
+  ]
+ },
+ {
+  "key": "ng-2022-amusan",
+  "date": "2022-07-24",
+  "title": "Tobi Amusan sets a world record and wins world gold",
+  "category": "event",
+  "subjects": [
+   "sports",
+   "heroes"
+  ],
+  "place": "Eugene",
+  "body": "She ran 12.12 seconds in the 100m hurdles semi-final, a world record, then won the final.",
+  "sources": [
+   "amusanwa",
+   "amusanoly"
+  ]
+ },
+ {
+  "key": "ng-2023-lekki-port",
+  "date": "2023-01-23",
+  "title": "Lekki Deep Sea Port is commissioned",
+  "category": "milestone",
+  "subjects": [
+   "economy"
+  ],
+  "place": "Lagos",
+  "body": "Nigeria's first deep sea port opened in the Lekki Free Zone.",
+  "sources": [
+   "lekkiport",
+   "lekkiportntu"
+  ]
+ },
+ {
+  "key": "ng-2023-blue-line",
+  "date": "2023-01-24",
+  "title": "Lagos Blue Line rail is commissioned",
+  "category": "milestone",
+  "subjects": [
+   "economy"
+  ],
+  "place": "Lagos",
+  "body": "The first phase of the electric light rail line, from Marina to Mile 2, was inaugurated.",
+  "sources": [
+   "blueline",
+   "bluelinecd"
+  ]
+ },
+ {
+  "key": "ng-2023-dangote",
+  "date": "2023-05-22",
+  "title": "Dangote Petroleum Refinery is commissioned",
+  "category": "milestone",
+  "subjects": [
+   "economy",
+   "big-news"
+  ],
+  "place": "Lagos",
+  "body": "The 650,000-barrel-a-day refinery was commissioned at Ibeju-Lekki.",
+  "sources": [
+   "dangotesp",
+   "dangoteaj"
+  ]
+ },
+ {
+  "key": "ng-2024-maiyegun-dies",
+  "date": "2024-08-26",
+  "title": "Nojim Maiyegun dies",
+  "category": "people",
+  "subjects": [
+   "sports",
+   "heroes"
+  ],
+  "place": null,
+  "body": "The boxer who won Nigeria's first Olympic medal, a bronze at Tokyo 1964, died aged 83.",
+  "sources": [
+   "maiyegun",
+   "maiyegungiba"
+  ]
+ },
+ {
+  "key": "ng-2025-wafcon",
+  "date": "2025-07-26",
+  "title": "Super Falcons win a tenth Women's Africa Cup of Nations",
+  "category": "event",
+  "subjects": [
+   "sports",
+   "big-news"
+  ],
+  "place": "Rabat",
+  "body": "Nigeria came from two goals down to beat hosts Morocco 3-2 in the final.",
+  "sources": [
+   "wafconaj",
+   "wafconcaf"
+  ]
+ },
+ {
+  "key": "ng-born-tutuola",
+  "date": "1920-06-20",
+  "title": "Amos Tutuola is born",
+  "category": "people",
+  "subjects": [
+   "literature"
+  ],
+  "place": "Abeokuta",
+  "body": "Author of The Palm-Wine Drinkard, built on Yoruba folk tales.",
+  "sources": [
+   "tutuola",
+   "tutuolaeb"
+  ]
+ },
+ {
+  "key": "ng-born-okara",
+  "date": "1921-04-24",
+  "title": "Gabriel Okara is born",
+  "category": "people",
+  "subjects": [
+   "literature"
+  ],
+  "place": null,
+  "body": "Poet and novelist, author of The Voice.",
+  "sources": [
+   "okaraasc",
+   "okarabd"
+  ]
+ },
+ {
+  "key": "ng-born-ekwensi",
+  "date": "1921-09-26",
+  "title": "Cyprian Ekwensi is born",
+  "category": "people",
+  "subjects": [
+   "literature"
+  ],
+  "place": "Minna",
+  "body": "Novelist, broadcaster and pharmacist.",
+  "sources": [
+   "ekwensi",
+   "ekwensigd"
+  ]
+ },
+ {
+  "key": "ng-born-dicktiger",
+  "date": "1929-08-14",
+  "title": "Dick Tiger is born",
+  "category": "people",
+  "subjects": [
+   "sports"
+  ],
+  "place": null,
+  "body": "Born Richard Ihetu, he became a world champion at two weights.",
+  "sources": [
+   "dicktiger"
+  ]
+ },
+ {
+  "key": "ng-born-akunyili",
+  "date": "1954-07-14",
+  "title": "Dora Akunyili is born",
+  "category": "people",
+  "subjects": [
+   "health",
+   "heroes"
+  ],
+  "place": "Makurdi",
+  "body": "Pharmacist and head of NAFDAC who fought counterfeit medicines.",
+  "sources": [
+   "akunyili",
+   "akunyilivg"
+  ]
+ },
+ {
+  "key": "ng-born-solarin",
+  "date": "1916-08-20",
+  "title": "Tai Solarin is born",
+  "category": "people",
+  "subjects": [
+   "education",
+   "heroes"
+  ],
+  "place": "Ikenne",
+  "body": "Educator and social critic who founded Mayflower School.",
+  "sources": [
+   "solarin"
+  ]
+ },
+ {
+  "key": "ng-1968-onitsha",
+  "date": "1968-03-22",
+  "title": "Federal troops capture Onitsha",
+  "category": "event",
+  "subjects": [
+   "war",
+   "military"
+  ],
+  "place": null,
+  "body": "Federal forces took the Niger river town of Onitsha during the Civil War.",
+  "sources": [
+   "uca"
+  ]
+ },
+ {
+  "key": "ng-1968-port-harcourt",
+  "date": "1968-05-18",
+  "title": "Federal troops capture Port Harcourt",
+  "category": "event",
+  "subjects": [
+   "war",
+   "military"
+  ],
+  "place": null,
+  "body": "Federal forces took the port city of Port Harcourt during the Civil War.",
+  "sources": [
+   "uca"
+  ]
+ },
+ {
+  "key": "ng-1968-aba",
+  "date": "1968-09-04",
+  "title": "Federal troops capture Aba",
+  "category": "event",
+  "subjects": [
+   "war",
+   "military"
+  ],
+  "place": null,
+  "body": "Aba fell to federal forces during the Civil War.",
+  "sources": [
+   "uca"
+  ]
+ },
+ {
+  "key": "ng-1977-constituent-assembly",
+  "date": "1977-10-06",
+  "title": "Constituent Assembly opens",
+  "category": "government",
+  "subjects": [
+   "politics"
+  ],
+  "place": null,
+  "body": "The assembly met to debate the draft constitution for a return to civilian rule.",
+  "sources": [
+   "uca"
+  ]
+ },
+ {
+  "key": "ng-1978-parties",
+  "date": "1978-09-21",
+  "title": "Ban on political parties is lifted",
+  "category": "politics",
+  "subjects": [
+   "politics"
+  ],
+  "place": null,
+  "body": "The military government allowed political parties to form ahead of the 1979 elections.",
+  "sources": [
+   "uca"
+  ]
+ },
+ {
+  "key": "ng-1979-election",
+  "date": "1979-08-11",
+  "title": "Shehu Shagari wins the presidential election",
+  "category": "politics",
+  "subjects": [
+   "politics"
+  ],
+  "place": null,
+  "body": "Shagari of the NPN won the first presidential election of the Second Republic.",
+  "sources": [
+   "uca"
+  ]
+ },
+ {
+  "key": "ng-1983-election",
+  "date": "1983-08-06",
+  "title": "Presidential election returns Shagari",
+  "category": "politics",
+  "subjects": [
+   "politics"
+  ],
+  "place": null,
+  "body": "Shehu Shagari was re-elected, months before the Second Republic ended.",
+  "sources": [
+   "uca"
+  ]
+ },
+ {
+  "key": "ng-1989-constitution",
+  "date": "1989-05-03",
+  "title": "New constitution is published",
+  "category": "government",
+  "subjects": [
+   "politics"
+  ],
+  "place": null,
+  "body": "The Babangida government promulgated the constitution for the planned Third Republic.",
+  "sources": [
+   "uca"
+  ]
+ },
+ {
+  "key": "ng-1999-constitution",
+  "date": "1999-05-05",
+  "title": "1999 Constitution is signed into law",
+  "category": "government",
+  "subjects": [
+   "politics"
+  ],
+  "place": null,
+  "body": "General Abdulsalami Abubakar signed the constitution that came into force with civilian rule on 29 May.",
+  "sources": [
+   "uca"
+  ]
+ },
+ {
+  "key": "ng-2003-election",
+  "date": "2003-04-19",
+  "title": "Olusegun Obasanjo is re-elected",
+  "category": "politics",
+  "subjects": [
+   "politics"
+  ],
+  "place": null,
+  "body": "Obasanjo won a second term as President.",
+  "sources": [
+   "uca"
+  ]
+ },
+ {
+  "key": "ng-2007-election",
+  "date": "2007-04-21",
+  "title": "Umaru Musa Yar'Adua is elected President",
+  "category": "politics",
+  "subjects": [
+   "politics"
+  ],
+  "place": null,
+  "body": "The election paved the way for the first civilian-to-civilian handover.",
+  "sources": [
+   "uca"
+  ]
+ },
+ {
+  "key": "ng-2011-election",
+  "date": "2011-04-16",
+  "title": "Goodluck Jonathan wins the presidential election",
+  "category": "politics",
+  "subjects": [
+   "politics"
+  ],
+  "place": null,
+  "body": "Jonathan won a full term after serving out Yar'Adua's.",
+  "sources": [
+   "uca"
+  ]
+ },
+ {
+  "key": "ng-2013-emergency",
+  "date": "2013-05-14",
+  "title": "State of emergency declared in Borno, Yobe and Adamawa",
+  "category": "government",
+  "subjects": [
+   "security"
+  ],
+  "place": null,
+  "body": "The federal government declared emergency rule in three north-eastern states to fight the Boko Haram insurgency.",
+  "sources": [
+   "uca"
+  ]
+ },
+ {
+  "key": "ng-2019-election",
+  "date": "2019-02-23",
+  "title": "Muhammadu Buhari is re-elected",
+  "category": "politics",
+  "subjects": [
+   "politics"
+  ],
+  "place": null,
+  "body": "Buhari won a second term in the general election.",
+  "sources": [
+   "uca"
+  ]
+ },
+ {
+  "key": "ng-born-babangida",
+  "date": "1941-08-17",
+  "title": "Ibrahim Babangida is born",
+  "category": "people",
+  "subjects": [
+   "politics",
+   "military"
+  ],
+  "place": "Minna",
+  "body": "Ibrahim Badamasi Babangida, military head of state from 1985 to 1993, was born in Minna, in present-day Niger State.",
+  "sources": [
+   "ibbwiki",
+   "ibblegit"
+  ]
+ },
+ {
+  "key": "ng-1986-vatsa",
+  "date": "1986-03-05",
+  "title": "Mamman Vatsa and nine officers are executed",
+  "category": "news",
+  "subjects": [
+   "military",
+   "politics"
+  ],
+  "place": "Lagos",
+  "body": "Major-General Mamman Vatsa, a poet and former FCT minister, and nine other officers were executed by firing squad after a special military tribunal convicted them of plotting a coup against the Babangida government.",
+  "sources": [
+   "vatsawiki",
+   "vatsasun"
+  ]
+ },
+ {
+  "key": "ng-1986-giwa",
+  "date": "1986-10-19",
+  "title": "Journalist Dele Giwa is killed by a parcel bomb",
+  "category": "news",
+  "subjects": [
+   "security",
+   "politics"
+  ],
+  "place": "Ikeja, Lagos",
+  "body": "Dele Giwa, founding editor of Newswatch magazine, was killed when a parcel bomb exploded at his home in Ikeja. No one has been convicted of his murder; the case remains unsolved.",
+  "sources": [
+   "giwawiki",
+   "giwacpj",
+   "giwaicir"
+  ]
+ },
+ {
+  "key": "ng-1989-two-parties",
+  "date": "1989-10-07",
+  "title": "Babangida decrees a two-party system",
+  "category": "politics",
+  "subjects": [
+   "politics"
+  ],
+  "place": null,
+  "body": "The military government rejected all the political associations that had applied for registration and created two parties of its own, the Social Democratic Party (SDP) and the National Republican Convention (NRC).",
+  "sources": [
+   "csm93",
+   "dawodu89"
+  ]
+ },
+ {
+  "key": "ng-1992-c130",
+  "date": "1992-09-26",
+  "title": "Air Force C-130 crashes at Ejigbo, Lagos",
+  "category": "news",
+  "subjects": [
+   "military",
+   "big-news"
+  ],
+  "place": "Ejigbo, Lagos",
+  "body": "A Nigerian Air Force C-130 Hercules crashed into a swamp at Ejigbo minutes after take-off from Lagos, killing everyone on board. Most were middle-ranking officers on a staff college course; reported tolls range from 158 to 165.",
+  "sources": [
+   "c130wiki",
+   "c130asn",
+   "c130thisday"
+  ]
+ },
+ {
+  "key": "ng-2025-ibb-memoir",
+  "date": "2025-02-20",
+  "title": "Babangida says Abiola won the June 12 election",
+  "category": "politics",
+  "subjects": [
+   "politics",
+   "big-news"
+  ],
+  "place": "Abuja",
+  "body": "At the launch of his memoir, A Journey in Service, Ibrahim Babangida acknowledged for the first time that MKO Abiola won the 12 June 1993 presidential election, and said he regretted the annulment.",
+  "sources": [
+   "ibbbooksh",
+   "ibbbookthisday"
+  ]
+ },
+ {
+  "key": "ng-1994-nadeco",
+  "date": "1994-05-15",
+  "title": "NADECO is formed",
+  "category": "politics",
+  "subjects": [
+   "politics"
+  ],
+  "place": null,
+  "body": "The National Democratic Coalition, a broad pro-democracy alliance, was formed to call on the Abacha government to hand power to the winner of the 12 June 1993 election.",
+  "sources": [
+   "nadecowiki",
+   "nadecoirb"
+  ]
+ },
+ {
+  "key": "ng-1994-epetedo",
+  "date": "1994-06-11",
+  "title": "Abiola declares himself president at Epetedo",
+  "category": "politics",
+  "subjects": [
+   "politics",
+   "big-news"
+  ],
+  "place": "Epetedo, Lagos",
+  "body": "A year after the annulled election, MKO Abiola declared himself President of Nigeria at a rally in Epetedo, Lagos Island. The speech became known as the Epetedo Declaration.",
+  "sources": [
+   "epetedocable",
+   "hrw95"
+  ]
+ },
+ {
+  "key": "ng-1994-abiola-arrested",
+  "date": "1994-06-23",
+  "title": "MKO Abiola is arrested and charged with treason",
+  "category": "news",
+  "subjects": [
+   "politics",
+   "big-news"
+  ],
+  "place": "Lagos",
+  "body": "Police arrested MKO Abiola at his Lagos home. He was later charged with treason and remained in detention until his death in July 1998.",
+  "sources": [
+   "amnesty94",
+   "hrw95"
+  ]
+ },
+ {
+  "key": "ng-1995-obasanjo-arrested",
+  "date": "1995-03-13",
+  "title": "Olusegun Obasanjo is arrested over an alleged coup plot",
+  "category": "news",
+  "subjects": [
+   "politics",
+   "military"
+  ],
+  "place": "Ota",
+  "body": "Former head of state Olusegun Obasanjo was arrested at his home in Ota, one of dozens of soldiers and civilians detained over an alleged plot against the Abacha government. Shehu Musa Yar'Adua had been arrested days earlier.",
+  "sources": [
+   "obj95ai",
+   "obj95penn"
+  ]
+ },
+ {
+  "key": "ng-1995-coup-trial",
+  "date": "1995-07-14",
+  "title": "Secret tribunal convicts 40 in the alleged coup plot",
+  "category": "news",
+  "subjects": [
+   "politics",
+   "military"
+  ],
+  "place": null,
+  "body": "The government announced that a Special Military Tribunal had convicted 40 defendants. Obasanjo received a life sentence and Shehu Musa Yar'Adua a death sentence, later commuted. Amnesty International called the trials grossly unfair.",
+  "sources": [
+   "trial95ai",
+   "travesty95"
+  ]
+ },
+ {
+  "key": "ng-1997-shehu-yaradua-dies",
+  "date": "1997-12-08",
+  "title": "Shehu Musa Yar'Adua dies in detention",
+  "category": "people",
+  "subjects": [
+   "politics",
+   "military"
+  ],
+  "place": "Abakaliki",
+  "body": "Shehu Musa Yar'Adua, Obasanjo's deputy in the 1970s military government, died in custody in Abakaliki prison, aged 54, while serving his sentence from the 1995 trial.",
+  "sources": [
+   "smywiki",
+   "smyai",
+   "smyips"
+  ]
+ },
+ {
+  "key": "ng-1997-diya-arrested",
+  "date": "1997-12-21",
+  "title": "Abacha's deputy Oladipo Diya is arrested over a coup plot",
+  "category": "news",
+  "subjects": [
+   "politics",
+   "military"
+  ],
+  "place": "Abuja",
+  "body": "The government announced it had foiled a coup plot and arrested Lieutenant-General Oladipo Diya, the second-highest official in the Abacha government, with other senior officers and a civilian adviser.",
+  "sources": [
+   "diyaai97",
+   "diyaguardian"
+  ]
+ },
+ {
+  "key": "ng-1998-sole-candidate",
+  "date": "1998-04",
+  "title": "All five parties adopt Abacha as presidential candidate",
+  "category": "politics",
+  "subjects": [
+   "politics"
+  ],
+  "place": null,
+  "body": "All five government-registered parties nominated General Sani Abacha as their candidate for the presidential election planned for August 1998. Britain and the United States said a single-candidate vote could not be free or fair.",
+  "sources": [
+   "mg98",
+   "hrw99"
+  ]
+ },
+ {
+  "key": "ng-1998-diya-sentenced",
+  "date": "1998-04-28",
+  "title": "Diya and five others are sentenced to death",
+  "category": "news",
+  "subjects": [
+   "politics",
+   "military"
+  ],
+  "place": "Jos",
+  "body": "A Special Military Tribunal sentenced Oladipo Diya and five other defendants to death for treason over the alleged 1997 coup plot.",
+  "sources": [
+   "diyaai98",
+   "diyaguardian"
+  ]
+ },
+ {
+  "key": "ng-1998-sentences-commuted",
+  "date": "1998-07-09",
+  "title": "Death sentences on Diya and others are commuted",
+  "category": "government",
+  "subjects": [
+   "politics"
+  ],
+  "place": "Abuja",
+  "body": "After Abacha's death, the Provisional Ruling Council under General Abdulsalami Abubakar commuted the death sentences passed on Diya and others to prison terms.",
+  "sources": [
+   "diyacable",
+   "diyawiki"
+  ]
+ },
+ {
+  "key": "ng-2020-abacha-loot",
+  "date": "2020-05-04",
+  "title": "US and Jersey return $311.7 million of Abacha assets",
+  "category": "news",
+  "subjects": [
+   "economy",
+   "politics"
+  ],
+  "place": null,
+  "body": "The US Department of Justice transferred more than $311.7 million, forfeited in Jersey and traced to the corruption of former military ruler Sani Abacha and his associates, to Nigeria for infrastructure projects.",
+  "sources": [
+   "doj20",
+   "reuters20"
+  ]
+ },
+ {
+  "key": "ng-1992-simbiat-dies",
+  "date": "1992-11-10",
+  "title": "Simbiat Abiola dies",
+  "category": "people",
+  "subjects": [
+   "politics"
+  ],
+  "place": null,
+  "body": "Alhaja Simbiat Abiola, first wife of MKO Abiola and mother of five of his children, died of cancer aged 54. She had played a large part in building the Abiola business empire.",
+  "sources": [
+   "simbiatguardian",
+   "simbiatcable"
+  ]
+ },
+ {
+  "key": "ng-born-kudirat",
+  "date": "1951",
+  "title": "Kudirat Abiola is born",
+  "category": "people",
+  "subjects": [
+   "heroes",
+   "politics"
+  ],
+  "place": "Zaria",
+  "body": "Kudirat Olayinka Adeyemi, later Kudirat Abiola, was born in Zaria. She led the campaign for her husband's mandate after his arrest in 1994.",
+  "sources": [
+   "kudirat",
+   "kudiratenc"
+  ]
+ },
+ {
+  "key": "ng-2012-kudirat-verdict",
+  "date": "2012",
+  "title": "High Court sentences Al-Mustapha and Shofolahan to death",
+  "category": "news",
+  "subjects": [
+   "security",
+   "politics"
+  ],
+  "place": "Lagos",
+  "body": "A Lagos High Court convicted Major Hamza Al-Mustapha, Abacha's former chief security officer, and Lateef Shofolahan of the 1996 murder of Kudirat Abiola and sentenced them to death. The Court of Appeal later overturned the verdict.",
+  "sources": [
+   "kudiratvg12",
+   "kudiratyn"
+  ]
+ },
+ {
+  "key": "ng-2013-mustapha-acquitted",
+  "date": "2013-07-12",
+  "title": "Court of Appeal acquits Al-Mustapha and Shofolahan",
+  "category": "news",
+  "subjects": [
+   "security",
+   "politics"
+  ],
+  "place": "Lagos",
+  "body": "The Court of Appeal in Lagos set aside the convictions in the Kudirat Abiola murder case, ruling that the evidence did not support them, and discharged and acquitted both men. No one stands convicted of her killing.",
+  "sources": [
+   "mustaphavg",
+   "mustaphactv"
+  ]
+ },
+ {
+  "key": "ng-2026-kudirat-supreme-court",
+  "date": "2026-01-22",
+  "title": "Supreme Court ends the Kudirat Abiola murder case",
+  "category": "news",
+  "subjects": [
+   "security",
+   "politics"
+  ],
+  "place": "Abuja",
+  "body": "The Supreme Court dismissed the Lagos State appeal seeking to re-open the trial of Hamza Al-Mustapha, leaving the 2013 acquittal in place.",
+  "sources": [
+   "kudiratsc",
+   "kudiratscvg"
+  ]
+ },
+ {
+  "key": "ng-born-ige",
+  "date": "1930-09-13",
+  "title": "Bola Ige is born",
+  "category": "people",
+  "subjects": [
+   "politics"
+  ],
+  "place": "Esa Oke",
+  "body": "Bola Ige, lawyer, governor of old Oyo State and later Attorney General of the Federation, was born in Esa Oke, in present-day Osun State.",
+  "sources": [
+   "igefmino",
+   "igewiki"
+  ]
+ },
+ {
+  "key": "ng-2000-ige-ag",
+  "date": "2000-01-03",
+  "title": "Bola Ige becomes Attorney General",
+  "category": "government",
+  "subjects": [
+   "politics"
+  ],
+  "place": "Abuja",
+  "body": "Bola Ige, until then Minister of Power and Steel, became Minister of Justice and Attorney General of the Federation in the Obasanjo government.",
+  "sources": [
+   "igewiki"
+  ]
+ },
+ {
+  "key": "ng-2001-ige-killed",
+  "date": "2001-12-23",
+  "title": "Attorney General Bola Ige is shot dead",
+  "category": "news",
+  "subjects": [
+   "politics",
+   "security",
+   "big-news"
+  ],
+  "place": "Bodija, Ibadan",
+  "body": "Gunmen killed Bola Ige, the serving Attorney General and Minister of Justice, at his home in Bodija, Ibadan. Despite later prosecutions, no one has been convicted of his murder.",
+  "sources": [
+   "igefmino",
+   "igeirin"
+  ]
+ },
+ {
+  "key": "ng-2002-ige-arraigned",
+  "date": "2002-10",
+  "title": "Eleven people are charged with Bola Ige's murder",
+  "category": "news",
+  "subjects": [
+   "security",
+   "politics"
+  ],
+  "place": "Ibadan",
+  "body": "Prosecutors charged 11 people in Ibadan with the murder of Bola Ige. The case did not end in a conviction.",
+  "sources": [
+   "igeirin02"
+  ]
+ },
+ {
+  "key": "ng-born-akintola",
+  "date": "1910-07-06",
+  "title": "Samuel Ladoke Akintola is born",
+  "category": "people",
+  "subjects": [
+   "politics"
+  ],
+  "place": "Ogbomosho",
+  "body": "Samuel Ladoke Akintola, lawyer, orator and Premier of the Western Region from 1960 to 1966, was born in Ogbomosho. One source gives 10 July.",
+  "sources": [
+   "akintolawiki",
+   "akintolabd",
+   "akintolahv"
+  ]
+ },
+ {
+  "key": "ng-1962-western-emergency",
+  "date": "1962-05-29",
+  "title": "State of emergency in the Western Region",
+  "category": "government",
+  "subjects": [
+   "politics",
+   "big-news"
+  ],
+  "place": "Ibadan",
+  "body": "After the split between Obafemi Awolowo and Premier Akintola in the Action Group led to fighting in the Western House of Assembly, Parliament declared a state of emergency and the Prime Minister appointed Dr Moses Majekodunmi administrator.",
+  "sources": [
+   "emerg62",
+   "emerg62hv"
+  ]
+ },
+ {
+  "key": "ng-1963-akintola-returns",
+  "date": "1963-01-01",
+  "title": "Akintola returns as Western Premier",
+  "category": "government",
+  "subjects": [
+   "politics"
+  ],
+  "place": "Ibadan",
+  "body": "At the end of the emergency, Samuel Ladoke Akintola was restored as Premier of the Western Region.",
+  "sources": [
+   "akintolahv"
+  ]
+ },
+ {
+  "key": "ng-1966-akintola-killed",
+  "date": "1966-01-15",
+  "title": "Premier Akintola is killed in the first coup",
+  "category": "people",
+  "subjects": [
+   "politics",
+   "military"
+  ],
+  "place": "Ibadan",
+  "body": "Samuel Ladoke Akintola, Premier of the Western Region, was killed at his home in Ibadan during the military coup of 15 January 1966.",
+  "sources": [
+   "akintolawiki",
+   "akintolajfk"
+  ]
+ },
+ {
+  "key": "ng-1963-enahoro-sentenced",
+  "date": "1963-09-07",
+  "title": "Anthony Enahoro is jailed for 15 years",
+  "category": "news",
+  "subjects": [
+   "politics"
+  ],
+  "place": "Lagos",
+  "body": "Anthony Enahoro, deputy leader of the Action Group, was sentenced to 15 years for treasonable felony after being returned from Britain to stand trial.",
+  "sources": [
+   "enahoro63",
+   "awotime"
+  ]
+ },
+ {
+  "key": "ng-1963-awolowo-sentenced",
+  "date": "1963-09-11",
+  "title": "Obafemi Awolowo is jailed for treasonable felony",
+  "category": "news",
+  "subjects": [
+   "politics",
+   "big-news"
+  ],
+  "place": "Lagos",
+  "body": "Justice George Sowemimo convicted Obafemi Awolowo, leader of the opposition, of treasonable felony and sentenced him to ten years in prison after a trial lasting months.",
+  "sources": [
+   "awotime",
+   "awotribune",
+   "awoallocutus"
+  ]
+ },
+ {
+  "key": "ng-1966-awolowo-freed",
+  "date": "1966-08-02",
+  "title": "Gowon frees and pardons Awolowo",
+  "category": "government",
+  "subjects": [
+   "politics"
+  ],
+  "place": "Calabar",
+  "body": "Days after taking power, Yakubu Gowon released Obafemi Awolowo from Calabar prison with a full pardon. Anthony Enahoro and others convicted in the treason trial were pardoned too.",
+  "sources": [
+   "awofree",
+   "awofreesp"
+  ]
+ },
+ {
+  "key": "ng-born-idiagbon",
+  "date": "1943-09-14",
+  "title": "Tunde Idiagbon is born",
+  "category": "people",
+  "subjects": [
+   "military",
+   "politics"
+  ],
+  "place": "Ilorin",
+  "body": "Babatunde Idiagbon, Chief of Staff at Supreme Headquarters and second-in-command in the 1984 to 1985 military government, was born in Ilorin. Some sources give 1942.",
+  "sources": [
+   "idiagbonwiki",
+   "idiagbonbp"
+  ]
+ },
+ {
+  "key": "ng-1984-wai",
+  "date": "1984-03-20",
+  "title": "War Against Indiscipline is launched",
+  "category": "government",
+  "subjects": [
+   "politics"
+  ],
+  "place": "Lagos",
+  "body": "Tunde Idiagbon launched the War Against Indiscipline, starting with orderly queuing. Later phases covered work ethics, patriotism, corruption and sanitation. Critics accused soldiers of abuses in its name.",
+  "sources": [
+   "idiagbonwiki",
+   "waidt",
+   "waiwiki"
+  ]
+ },
+ {
+  "key": "ng-1984-dikko",
+  "date": "1984-07-05",
+  "title": "Plot to kidnap Umaru Dikko is foiled at Stansted",
+  "category": "news",
+  "subjects": [
+   "politics",
+   "security"
+  ],
+  "place": "London",
+  "body": "British police found former transport minister Umaru Dikko drugged in a crate about to be flown to Nigeria from Stansted Airport. The kidnap, which Britain linked to the Nigerian government, caused a diplomatic crisis.",
+  "sources": [
+   "dikkohansard",
+   "dikkowiki"
+  ]
+ },
+ {
+  "key": "ng-1999-idiagbon-dies",
+  "date": "1999-03-24",
+  "title": "Tunde Idiagbon dies",
+  "category": "people",
+  "subjects": [
+   "military",
+   "politics"
+  ],
+  "place": "Ilorin",
+  "body": "Major-General Tunde Idiagbon died in Ilorin after a brief illness, aged 55.",
+  "sources": [
+   "idiagbonwiki",
+   "idiagbonpilot"
+  ]
+ },
+ {
+  "key": "ng-2015-concession",
+  "date": "2015-03-31",
+  "title": "Jonathan concedes; first defeat of a sitting president",
+  "category": "politics",
+  "subjects": [
+   "politics",
+   "big-news"
+  ],
+  "place": "Abuja",
+  "body": "President Goodluck Jonathan phoned Muhammadu Buhari to concede the election, the first time a sitting Nigerian president lost power at the ballot box.",
+  "sources": [
+   "concedenpr",
+   "concedeworld"
+  ]
+ },
+ {
+  "key": "ng-2017-buhari-returns",
+  "date": "2017-03-10",
+  "title": "Buhari returns from seven weeks of medical leave",
+  "category": "politics",
+  "subjects": [
+   "politics",
+   "health"
+  ],
+  "place": "Abuja",
+  "body": "President Buhari returned from London after about seven weeks of treatment for an undisclosed illness. Vice President Yemi Osinbajo acted as president while he was away.",
+  "sources": [
+   "buhari17cfr",
+   "buhari17aj"
+  ]
+ },
+ {
+  "key": "ng-2003-marshall-harry",
+  "date": "2003-03-05",
+  "title": "Opposition leader Marshall Harry is killed in Abuja",
+  "category": "news",
+  "subjects": [
+   "politics",
+   "security"
+  ],
+  "place": "Abuja",
+  "body": "Gunmen killed Marshall Harry, national vice-chairman (South-South) of the opposition ANPP, at his Abuja home weeks before the 2003 elections. The killing is unsolved.",
+  "sources": [
+   "harryhrw",
+   "harryvoa"
+  ]
+ },
+ {
+  "key": "ng-2004-plateau-emergency",
+  "date": "2004-05-18",
+  "title": "State of emergency in Plateau State",
+  "category": "government",
+  "subjects": [
+   "politics",
+   "security"
+  ],
+  "place": "Jos",
+  "body": "President Obasanjo declared a state of emergency in Plateau State after deadly violence, suspending Governor Joshua Dariye and the House of Assembly for six months.",
+  "sources": [
+   "plateausr",
+   "plateaualuko"
+  ]
+ },
+ {
+  "key": "ng-2005-alams-bail",
+  "date": "2005-11",
+  "title": "Alamieyeseigha skips bail in London",
+  "category": "news",
+  "subjects": [
+   "politics"
+  ],
+  "place": "Yenagoa",
+  "body": "Bayelsa governor Diepreye Alamieyeseigha, charged with money laundering in London, skipped bail and reappeared in Bayelsa. Nigerian officials said he travelled in disguise; he denied this.",
+  "sources": [
+   "alamsmg",
+   "alamsirin",
+   "alamswiki"
+  ]
+ },
+ {
+  "key": "ng-2005-alams-impeached",
+  "date": "2005-12-09",
+  "title": "Bayelsa governor Alamieyeseigha is impeached",
+  "category": "politics",
+  "subjects": [
+   "politics"
+  ],
+  "place": "Yenagoa",
+  "body": "Bayelsa lawmakers impeached Governor Alamieyeseigha, who was arrested at once. Days later he was charged in Lagos with corruption and money laundering. Goodluck Jonathan, his deputy, became governor.",
+  "sources": [
+   "alamsmg",
+   "alamsmg2",
+   "alamswiki"
+  ]
+ },
+ {
+  "key": "ng-2006-third-term",
+  "date": "2006-05-16",
+  "title": "Senate rejects the third-term amendment",
+  "category": "politics",
+  "subjects": [
+   "politics",
+   "big-news"
+  ],
+  "place": "Abuja",
+  "body": "The Senate threw out a constitutional amendment that would have let President Obasanjo run for a third term in 2007. Obasanjo had never said publicly that he wanted one; two days later he accepted the result.",
+  "sources": [
+   "thirdmg",
+   "thirdvoa",
+   "thirdnbc"
+  ]
+ },
+ {
+  "key": "ng-2006-funsho-williams",
+  "date": "2006-07-27",
+  "title": "Funsho Williams is murdered in Lagos",
+  "category": "news",
+  "subjects": [
+   "politics",
+   "security"
+  ],
+  "place": "Lagos",
+  "body": "Funsho Williams, a PDP governorship aspirant in Lagos State, was murdered at his home. His killing remains unsolved.",
+  "sources": [
+   "killdawodu",
+   "killhrw07"
+  ]
+ },
+ {
+  "key": "ng-2006-daramola",
+  "date": "2006-08",
+  "title": "Ekiti aspirant Ayo Daramola is murdered",
+  "category": "news",
+  "subjects": [
+   "politics",
+   "security"
+  ],
+  "place": "Ekiti",
+  "body": "Dr Ayo Daramola, a PDP governorship aspirant in Ekiti State, was killed in his home. Arrests were made, but Human Rights Watch reported that those behind the killing were never identified or prosecuted.",
+  "sources": [
+   "killhrw07",
+   "killdawodu"
+  ]
+ },
+ {
+  "key": "ng-2007-etteh",
+  "date": "2007-10-30",
+  "title": "Speaker Patricia Etteh resigns over the renovation scandal",
+  "category": "politics",
+  "subjects": [
+   "politics"
+  ],
+  "place": "Abuja",
+  "body": "Patricia Etteh, the first woman to be Speaker of the House of Representatives, resigned with her deputy after a House panel found she had broken its rules over ₦628 million in contracts for renovating official homes and buying cars.",
+  "sources": [
+   "ettehsr",
+   "ettehvoa"
+  ]
+ },
+ {
+  "key": "ng-2010-doctrine-necessity",
+  "date": "2010-02-09",
+  "title": "Jonathan becomes acting president",
+  "category": "politics",
+  "subjects": [
+   "politics",
+   "big-news"
+  ],
+  "place": "Abuja",
+  "body": "With President Yar'Adua in hospital abroad since November, the National Assembly invoked the 'doctrine of necessity' to make Vice President Goodluck Jonathan acting president.",
+  "sources": [
+   "necessitydt",
+   "necessitycable"
+  ]
+ },
+ {
+  "key": "ng-2012-occupy",
+  "date": "2012-01-09",
+  "title": "Nationwide strike over fuel subsidy removal",
+  "category": "news",
+  "subjects": [
+   "economy",
+   "politics",
+   "big-news"
+  ],
+  "place": null,
+  "body": "After the fuel subsidy was removed on 1 January, more than doubling the petrol price, unions began a general strike as Occupy Nigeria protests spread. It ended on 16 January when the subsidy was partly restored.",
+  "sources": [
+   "occupywiki",
+   "occupyswat"
+  ]
+ },
+ {
+  "key": "ng-2012-ibori",
+  "date": "2012-04-17",
+  "title": "Ex-governor James Ibori is jailed in London",
+  "category": "news",
+  "subjects": [
+   "politics",
+   "economy"
+  ],
+  "place": "London",
+  "body": "James Ibori, governor of Delta State from 1999 to 2007, was sentenced to 13 years at Southwark Crown Court after pleading guilty to fraud and money laundering.",
+  "sources": [
+   "iborigov",
+   "iborihrw"
+  ]
+ },
+ {
+  "key": "ng-2014-sanusi",
+  "date": "2014-02-20",
+  "title": "Jonathan suspends central bank governor Sanusi",
+  "category": "politics",
+  "subjects": [
+   "economy",
+   "politics"
+  ],
+  "place": "Abuja",
+  "body": "President Jonathan suspended Lamido Sanusi, citing \"financial recklessness and misconduct\", weeks after Sanusi told the Senate that about $20 billion in oil revenue had not been paid into the federation account.",
+  "sources": [
+   "sanusivoa",
+   "sanusigv"
+  ]
+ },
+ {
+  "key": "ng-2015-dasuki",
+  "date": "2015-12-01",
+  "title": "Ex-security adviser Sambo Dasuki is arrested",
+  "category": "news",
+  "subjects": [
+   "politics",
+   "security"
+  ],
+  "place": "Abuja",
+  "body": "The DSS arrested Sambo Dasuki, national security adviser under President Jonathan, over alleged fraud in arms procurement funds, the case known as the $2 billion arms deal.",
+  "sources": [
+   "dasukiwiki",
+   "dasukiaa"
+  ]
+ },
+ {
+  "key": "ng-2023-emefiele",
+  "date": "2023-06-09",
+  "title": "Tinubu suspends CBN governor Emefiele",
+  "category": "politics",
+  "subjects": [
+   "economy",
+   "politics"
+  ],
+  "place": "Abuja",
+  "body": "President Tinubu suspended Godwin Emefiele as Governor of the Central Bank, citing an investigation of his office and planned financial-sector reforms.",
+  "sources": [
+   "emefielenm",
+   "emefieleicir"
+  ]
+ },
+ {
+  "key": "ng-2023-pid",
+  "date": "2023-10-23",
+  "title": "London court sets aside the $11 billion P&ID award",
+  "category": "news",
+  "subjects": [
+   "economy",
+   "big-news"
+  ],
+  "place": "London",
+  "body": "The English Commercial Court set aside an arbitration award against Nigeria that had grown with interest to over $11 billion, finding it had been obtained by fraud.",
+  "sources": [
+   "pidph",
+   "pidmishcon"
+  ]
+ },
+ {
+  "key": "ng-2023-supreme-court",
+  "date": "2023-10-26",
+  "title": "Supreme Court upholds Tinubu's election",
+  "category": "politics",
+  "subjects": [
+   "politics",
+   "big-news"
+  ],
+  "place": "Abuja",
+  "body": "The Supreme Court dismissed the appeals of Atiku Abubakar and Peter Obi and affirmed Bola Tinubu's victory in the February 2023 presidential election.",
+  "sources": [
+   "scaj23",
+   "scctv23"
+  ]
+ },
+ {
+  "key": "ng-2024-betta-edu",
+  "date": "2024-01-08",
+  "title": "Minister Betta Edu is suspended",
+  "category": "politics",
+  "subjects": [
+   "politics"
+  ],
+  "place": "Abuja",
+  "body": "President Tinubu suspended Betta Edu, Minister of Humanitarian Affairs and Poverty Alleviation, over an alleged ₦585 million funds scandal. She was formally removed later in 2024.",
+  "sources": [
+   "edubd",
+   "eduicir"
+  ]
+ },
+ {
+  "key": "ng-2024-endbadgovernance",
+  "date": "2024-08-01",
+  "title": "#EndBadGovernance protests begin",
+  "category": "news",
+  "subjects": [
+   "politics",
+   "economy",
+   "security"
+  ],
+  "place": null,
+  "body": "Nationwide protests over hardship and governance ran from 1 to 10 August. Amnesty International said police killed at least 24 people in six northern states.",
+  "sources": [
+   "endbadai",
+   "endbadaa"
+  ]
+ },
+ {
+  "key": "ng-2025-rivers-emergency",
+  "date": "2025-03-18",
+  "title": "State of emergency in Rivers State",
+  "category": "government",
+  "subjects": [
+   "politics"
+  ],
+  "place": "Port Harcourt",
+  "body": "President Tinubu declared a state of emergency in Rivers State, suspending Governor Siminalayi Fubara, his deputy and the House of Assembly for six months and appointing a sole administrator.",
+  "sources": [
+   "riversicir",
+   "riversldr"
+  ]
+ },
+ {
+  "key": "ng-2025-rivers-ends",
+  "date": "2025-09-17",
+  "title": "Rivers emergency rule ends",
+  "category": "government",
+  "subjects": [
+   "politics"
+  ],
+  "place": "Port Harcourt",
+  "body": "President Tinubu announced the end of emergency rule in Rivers State, with elected government resuming on 18 September.",
+  "sources": [
+   "riversend"
+  ]
+ }
+]

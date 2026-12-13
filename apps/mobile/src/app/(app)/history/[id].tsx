@@ -6,7 +6,7 @@ import { Banner, Button, Card, Empty, Header, ListRow, Row, Screen, Section, Ser
 import { formatDate } from '../../../lib/dates';
 import { aliveIn } from '../../../lib/familyDates';
 import { fullName } from '../../../lib/family';
-import { getEntry } from '../../../lib/history';
+import { getEntry, listTimelines } from '../../../lib/history';
 import { canEdit, usePeople, useStore } from '../../../lib/store';
 import { categoryLabel, subjectLabel } from '../../../lib/subjects';
 import { listPosts } from '../../../lib/timeline';
@@ -17,8 +17,8 @@ export default function EntryPage() {
   const people = usePeople();
   const role = useStore((s) => s.role);
   const { data, error, loading } = useLoad(async () => {
-    const [e, posts] = await Promise.all([getEntry(id), listPosts('public', { historyEntryId: id })]);
-    return { e, posts };
+    const [e, posts, timelines] = await Promise.all([getEntry(id), listPosts('public', { historyEntryId: id }), listTimelines().catch(() => [])]);
+    return { e, posts, timelines: timelines.filter((t) => e?.timelines?.includes(t.id)) };
   }, [id]);
   const e = data?.e;
 
@@ -45,6 +45,14 @@ export default function EntryPage() {
             </View>
             {e.body ? <T v="story" style={{ marginTop: 16, fontSize: 17, lineHeight: 28 }}>{e.body}</T> : null}
             {e.org_id ? <Button title="Suggested by a verified organization" kind="ghost" small icon="bank" onPress={() => router.push(`/orgs/${e.org_id}`)} style={{ alignSelf: 'flex-start', marginTop: 8 }} /> : null}
+
+            {data?.timelines.length ? (
+              <Section title="Part of these timelines">
+                <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
+                  {data.timelines.map((t) => <Button key={t.id} title={t.title} kind="secondary" small icon="clock" onPress={() => router.push(`/history/timeline/${t.id}`)} />)}
+                </View>
+              </Section>
+            ) : null}
 
             {alive.length ? (
               <Section title="In your family tree">
