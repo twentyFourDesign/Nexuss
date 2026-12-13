@@ -8,7 +8,12 @@
     "userInterfaceStyle": "light",
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.nexussapp.app"
+      "bundleIdentifier": "com.nexussapp.app",
+      "icon": {
+        "light": "./assets/icon.png",
+        "dark": "./assets/ios-icon-dark.png",
+        "tinted": "./assets/ios-icon-tinted.png"
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -18,17 +23,31 @@
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false,
-      "package": "com.nexussapp.app"
+      "package": "com.nexussapp.app",
+      "icon": "./assets/icon.png"
     },
     "web": {
       "favicon": "./assets/favicon.png",
       "output": "single",
-      "bundler": "metro"
+      "bundler": "metro",
+      "name": "Nexuss",
+      "shortName": "Nexuss",
+      "description": "Map your family's lineage, keep its stories, and see the Nigerian history it lived through.",
+      "themeColor": "#0E793C",
+      "backgroundColor": "#F9F8F6"
     },
     "plugins": [
       "expo-router",
       "expo-font",
-      "expo-splash-screen",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 220,
+          "resizeMode": "contain",
+          "backgroundColor": "#F9F8F6"
+        }
+      ],
       "expo-image",
       "expo-web-browser",
       [
@@ -42,7 +61,8 @@
       [
         "expo-notifications",
         {
-          "color": "#0E793C"
+          "color": "#0E793C",
+          "icon": "./assets/notification-icon.png"
         }
       ],
       [
@@ -55,6 +75,9 @@
     "scheme": "nexuss",
     "experiments": {
       "typedRoutes": false
-    }
+    },
+    "description": "Nexuss maps family lineage, the places families moved through and the civic history they lived in. Connecting Nigeria's Stories.",
+    "primaryColor": "#0E793C",
+    "backgroundColor": "#F9F8F6"
   }
 }

@@ -49,6 +49,7 @@ export default function You() {
           <ListRow icon="cart" title="Store and plans" sub={st.plan ? `${st.plan.plan === 'family' ? 'Family' : 'Plus'} plan` : 'Free plan'} onPress={() => router.push('/store')} />
           <ListRow icon="bank" title="Organizations" sub="Pages for companies, associations, NGOs and government" onPress={() => router.push('/orgs')} />
           <ListRow icon="bell" title="Today in History" sub="Daily memorable dates" onPress={() => router.push('/settings/notifications')} />
+          <ListRow icon="star" title="About Nexuss" sub="Take the tour again" onPress={() => router.push({ pathname: '/welcome', params: { replay: '1' } })} />
           {st.isAdmin ? <ListRow icon="shield" title="Review queue" sub="Nexuss admin" onPress={() => router.push('/admin')} /> : null}
           {mode === 'cloud' ? <ListRow icon="plus" title="Join another family tree" sub="Enter a code a relative sent you" onPress={() => router.push('/join')} /> : null}
         </Card>

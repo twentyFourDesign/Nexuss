@@ -10,7 +10,8 @@ import { router, Stack } from 'expo-router';
 import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
 import * as Notifications from 'expo-notifications';
-import { useEffect } from 'react';
+import { useCallback, useEffect, useState } from 'react';
+import { BrandSplash } from '../components/BrandSplash';
 import { notificationsSupported, scheduleTodayInHistory } from '../lib/notify';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { useStore } from '../lib/store';
@@ -25,6 +26,8 @@ export default function RootLayout() {
   });
   const hydrated = useStore((s) => s.hydrated);
   const ready = (fontsLoaded || !!fontError) && hydrated;
+  const [launched, setLaunched] = useState(false);
+  const onLaunched = useCallback(() => setLaunched(true), []);
 
   useEffect(() => {
     if (!ready) return;
@@ -48,7 +51,9 @@ export default function RootLayout() {
         <Stack.Screen name="(app)" />
         <Stack.Screen name="setup" />
         <Stack.Screen name="join" />
+        <Stack.Screen name="welcome" options={{ animation: 'fade' }} />
       </Stack>
+      {launched ? null : <BrandSplash onDone={onLaunched} />}
     </SafeAreaProvider>
   );
 }
