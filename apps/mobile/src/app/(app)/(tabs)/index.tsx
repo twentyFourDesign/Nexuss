@@ -8,6 +8,8 @@ import { dateSortKey } from '../../../lib/dates';
 import { childrenOf, connected, parentsOf } from '../../../lib/family';
 import { canEdit, usePeople, useRecords, useRels, useStore } from '../../../lib/store';
 import { color } from '../../../theme';
+import { DateBox, useLoad } from '../../../components/history';
+import { onThisDay } from '../../../lib/history';
 
 function greeting() {
   const h = new Date().getHours();
@@ -71,6 +73,8 @@ export default function Home() {
         </Row>
       </Card>
 
+      <TodayCard />
+
       {steps.length ? (
         <Section title="Next steps">
           <Card style={{ paddingVertical: 4 }}>
@@ -85,6 +89,24 @@ export default function Home() {
         )}
       </Section>
     </Screen>
+  );
+}
+
+function TodayCard() {
+  const now = new Date();
+  const { data } = useLoad(() => onThisDay(now.getMonth() + 1, now.getDate()));
+  const top = data?.[0];
+  return (
+    <Card onPress={() => router.push('/history/today')} style={{ marginTop: 12 }} accessibilityLabel="Today in History">
+      <Row gap={14} style={{ alignItems: 'flex-start' }}>
+        <DateBox e={{ day: now.getDate(), month: now.getMonth() + 1, year: null }} size={52} />
+        <View style={{ flex: 1 }}>
+          <T v="eyebrow">Today in History</T>
+          <Serif size={16} style={{ marginTop: 2 }}>{top ? `${top.year}: ${top.title}` : 'See what happened on this day'}</Serif>
+          {data && data.length > 1 ? <T v="caption">and {data.length - 1} more</T> : null}
+        </View>
+      </Row>
+    </Card>
   );
 }
 

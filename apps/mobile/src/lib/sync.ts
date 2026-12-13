@@ -36,6 +36,8 @@ async function syncOnce() {
     await push();
     await pull();
     await refreshTrees();
+    const { data: admin } = await supabase.rpc('is_admin');
+    useStore.getState()._patch({ isAdmin: admin === true });
     const left = useStore.getState().outbox.filter((c) => c.error);
     useStore.getState()._patch({
       syncStatus: left.length ? 'error' : 'idle',

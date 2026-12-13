@@ -21,7 +21,7 @@ export default function RecordPage() {
   const meta = [formatDate(r.event_date), r.place].filter(Boolean).join(' · ');
 
   return (
-    <Screen footer={canEdit(role) ? <Button title="Edit" kind="secondary" onPress={() => router.push({ pathname: '/record/edit', params: { id: r.id } })} /> : undefined}>
+    <Screen footer={<Row>{canEdit(role) ? <Button title="Edit" kind="secondary" onPress={() => router.push({ pathname: '/record/edit', params: { id: r.id } })} style={{ flex: 1 }} /> : null}<Button title="Share to Timeline" icon="share" onPress={() => router.push({ pathname: '/timeline/share', params: { record: r.id } })} style={{ flex: 1.4 }} /></Row>}>
       <Header back="Back" title="" />
       <T v="eyebrow">{KIND_LABEL[r.kind]}{meta ? ` · ${meta}` : ''}</T>
       <Serif size={26} style={{ marginTop: 6, marginBottom: 14 }}>{r.title}</Serif>

@@ -31,6 +31,9 @@ interface State {
   uploads: Upload[];
   trees: TreeSummary[];
   selfSkipped: boolean;
+  isAdmin: boolean;
+  /** Today in History notifications. */
+  notify: { enabled: boolean; hour: number; minute: number; subjects: string[]; familyDates: boolean };
   outbox: Change[];
   lastPulledAt: string | null;
   syncStatus: SyncStatus;
@@ -56,12 +59,14 @@ interface Actions {
   deleteMedia(id: string): void;
   queueUpload(u: Omit<Upload, 'attempts'>): void;
   skipSelf(): void;
+  setNotify(n: Partial<State['notify']>): void;
   _patch(p: Partial<State>): void;
 }
 
 const empty: Omit<State, 'hydrated'> = {
   mode: null, userId: null, email: null, treeId: null, treeName: 'My family', role: 'owner', selfId: null, focusId: null,
-  members: [], people: {}, relationships: {}, records: {}, media: {}, localFiles: {}, uploads: [], trees: [], selfSkipped: false,
+  members: [], people: {}, relationships: {}, records: {}, media: {}, localFiles: {}, uploads: [], trees: [], selfSkipped: false, isAdmin: false,
+  notify: { enabled: false, hour: 7, minute: 0, subjects: [], familyDates: true },
   outbox: [], lastPulledAt: null,
   syncStatus: 'idle', syncError: null, lastSyncedAt: null,
 };
@@ -183,6 +188,7 @@ export const useStore = create<State & Actions>()(
           onChange();
         },
         skipSelf() { set({ selfSkipped: true }); },
+        setNotify(n) { set({ notify: { ...get().notify, ...n } }); },
         _patch(p) { set(p); },
       };
     },

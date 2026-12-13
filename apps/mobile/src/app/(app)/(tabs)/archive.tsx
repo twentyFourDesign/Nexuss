@@ -3,7 +3,8 @@ import { useState } from 'react';
 import { View } from 'react-native';
 import { RecordCard } from '../../../components/RecordCard';
 import { PersonAvatar } from '../../../components/media';
-import { Button, Card, Chips, Empty, Field, Header, ListRow, Screen, T } from '../../../components/ui';
+import { Button, Card, Chips, Empty, Field, Header, Icon, ListRow, Row, Screen, T } from '../../../components/ui';
+import { color } from '../../../theme';
 import { dateSortKey, lifespan } from '../../../lib/dates';
 import { fullName } from '../../../lib/family';
 import { canEdit, usePeople, useRecords, useStore } from '../../../lib/store';
@@ -31,6 +32,13 @@ export default function Archive() {
   return (
     <Screen>
       <Header title="Archive" sub="Everything your family has saved." right={canEdit(role) ? <Button title="Add" icon="plus" small onPress={() => router.push('/add')} style={{ paddingHorizontal: 14 }} /> : undefined} />
+      <View style={{ flexDirection: 'row', gap: 8, marginBottom: 14, flexWrap: 'wrap' }}>
+        {([['Timeline', 'share', '/timeline', 'Shared by families'], ['Country history', 'globe', '/history', 'Verified by admins'], ['Today in History', 'cal', '/history/today', 'Memorable dates']] as const).map(([t, i, href, sub]) => (
+          <Card key={href} onPress={() => router.push(href)} style={{ flexGrow: 1, flexBasis: 150, paddingVertical: 10, paddingHorizontal: 12 }} accessibilityLabel={t}>
+            <Row gap={10}><Icon name={i} color={color.emerald} /><View><T v="h3" style={{ fontSize: 14 }}>{t}</T><T v="caption">{sub}</T></View></Row>
+          </Card>
+        ))}
+      </View>
       <Field label="Search" value={q} onChangeText={setQ} placeholder="Names, places, words in a story" returnKeyType="search" />
       <Chips value={f} onChange={setF} options={[
         { value: 'all', label: 'All records' }, { value: 'story', label: 'Stories' }, { value: 'milestone', label: 'Milestones' },

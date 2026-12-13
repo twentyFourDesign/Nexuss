@@ -13,16 +13,16 @@ const TITLES: Record<RecordKind, { add: string; ph: string; body: string }> = {
 };
 
 export default function EditRecord() {
-  const params = useLocalSearchParams<{ id?: string; kind?: RecordKind; person?: string }>();
+  const params = useLocalSearchParams<{ id?: string; kind?: RecordKind; person?: string; title?: string; date?: string; place?: string }>();
   const { records, saveRecord, deleteRecord } = useStore();
   const people = usePeople();
   const existing = params.id ? records[params.id] : undefined;
 
   const [kind, setKind] = useState<RecordKind>(existing?.kind ?? params.kind ?? 'story');
-  const [title, setTitle] = useState(existing?.title ?? '');
+  const [title, setTitle] = useState(existing?.title ?? params.title ?? '');
   const [body, setBody] = useState(existing?.body ?? '');
-  const [date, setDate] = useState<PartialDate | null | undefined>(existing?.event_date ?? null);
-  const [place, setPlace] = useState(existing?.place ?? '');
+  const [date, setDate] = useState<PartialDate | null | undefined>(existing?.event_date ?? (params.date || null));
+  const [place, setPlace] = useState(existing?.place ?? params.place ?? '');
   const [who, setWho] = useState<string[]>(existing?.person_ids ?? (params.person ? [params.person] : []));
   const [err, setErr] = useState<Record<string, string>>({});
 
@@ -41,7 +41,7 @@ export default function EditRecord() {
       <Header back="Back" title={existing ? 'Edit record' : TITLES[kind].add} />
       <Chips value={kind} onChange={setKind} options={[{ value: 'story', label: 'Story' }, { value: 'milestone', label: 'Milestone' }, { value: 'document', label: 'Document' }]} />
       <Field label="Title" value={title} onChangeText={setTitle} error={err.title} placeholder={TITLES[kind].ph} maxLength={200} />
-      <DateField label="When (optional)" value={existing?.event_date ?? null} onChange={setDate} error={err.date} />
+      <DateField label="When (optional)" value={existing?.event_date ?? (params.date || null)} onChange={setDate} error={err.date} />
       <Field label="Where (optional)" value={place} onChangeText={setPlace} placeholder="Town or city" />
       <Field label={kind === 'document' ? 'Description' : 'The story'} value={body} onChangeText={setBody} multiline placeholder={TITLES[kind].body} maxLength={20000} />
       <T v="label" style={{ marginTop: 4, marginBottom: 8 }}>Who is in it</T>

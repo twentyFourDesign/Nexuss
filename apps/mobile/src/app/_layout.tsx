@@ -6,10 +6,12 @@ import { Outfit_500Medium } from '@expo-google-fonts/outfit/500Medium';
 import { Outfit_600SemiBold } from '@expo-google-fonts/outfit/600SemiBold';
 import { Outfit_700Bold } from '@expo-google-fonts/outfit/700Bold';
 import { useFonts } from 'expo-font';
-import { Stack } from 'expo-router';
+import { router, Stack } from 'expo-router';
 import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
+import * as Notifications from 'expo-notifications';
 import { useEffect } from 'react';
+import { notificationsSupported, scheduleTodayInHistory } from '../lib/notify';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { useStore } from '../lib/store';
 import { startAutoSync, syncNow } from '../lib/sync';
@@ -28,7 +30,13 @@ export default function RootLayout() {
     if (!ready) return;
     void SplashScreen.hideAsync().catch(() => {});
     startAutoSync();
-    void syncNow();
+    void syncNow().then(() => scheduleTodayInHistory()).catch(() => {});
+    if (!notificationsSupported) return;
+    const sub = Notifications.addNotificationResponseReceivedListener((r) => {
+      const url = r.notification.request.content.data?.url;
+      if (typeof url === 'string') router.push(url as never);
+    });
+    return () => sub.remove();
   }, [ready]);
 
   if (!ready) return null;

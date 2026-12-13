@@ -101,3 +101,45 @@ export interface Change {
   attempts: number;
   error?: string;
 }
+
+export type EntryStatus = 'pending' | 'changes' | 'approved' | 'declined';
+export interface Source { title: string; url?: string }
+export interface HistoryEntry {
+  id: string;
+  title: string;
+  body: string;
+  event_date: PartialDate | null;
+  year: number | null;
+  month: number | null;
+  day: number | null;
+  recurring: boolean;
+  place: string | null;
+  category: string;
+  subjects: string[];
+  sources: Source[];
+  status: EntryStatus;
+  featured: boolean;
+  review_note: string | null;
+  submitted_by: string | null;
+  published_at: string | null;
+  created_at: string;
+}
+
+export interface PublicPost {
+  id: string;
+  author_id: string;
+  author_name: string | null;
+  title: string;
+  body: string;
+  event_date: PartialDate | null;
+  place: string | null;
+  kind: 'story' | 'milestone' | 'document' | 'photo';
+  history_entry_id: string | null;
+  allow_comments: boolean;
+  status: 'public' | 'hidden' | 'removed';
+  created_at: string;
+  reactions?: number;
+  comments?: number;
+  mine?: boolean;
+}
+export interface PostComment { id: string; post_id: string; user_id: string; author_name: string | null; body: string; created_at: string }
