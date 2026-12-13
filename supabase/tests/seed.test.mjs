@@ -2,6 +2,7 @@ import fs from 'fs';
 import { setup } from './harness.mjs';
 const { db, q, as, ok, fails, U, done } = await setup();
 const data = JSON.parse(fs.readFileSync(new URL('../../data/history/nigeria-1900.json', import.meta.url), 'utf8'));
+const timelines = JSON.parse(fs.readFileSync(new URL('../../data/history/timelines.json', import.meta.url), 'utf8'));
 const A = U(1);
 await db.exec(`insert into auth.users values ('${A}','a@x.ng')`);
 
@@ -15,9 +16,16 @@ ok((await n('month = 10 and day = 1')) === data.filter((e) => e.date.slice(5) ==
 ok((await n('recurring and (month is null or day is null)')) === 0, 'yearly observances have a day and month');
 ok((await n(`featured and 'big-news' = any(subjects)`)) > 0, 'some events are featured as headlines');
 
+// Named timelines are readable by everyone and match the data.
+const tl = await as(null, () => q(`select id from history_timelines order by sort`));
+ok(tl.map((r) => r.id).join() === timelines.map((t) => t.id).join(), `all ${timelines.length} timelines are loaded, in order`);
+const abacha = timelines.find((t) => t.id === 'abacha-years');
+ok((await n(`'abacha-years' = any(timelines)`, null)) === abacha.entries.length, 'a timeline lists exactly its events');
+ok(await fails(() => as(A, () => db.query(`insert into history_timelines (id,title,period,summary) values ('mine','Mine','now','x')`))), 'only migrations add timelines');
+
 // Running the seed again updates rows instead of adding copies.
 await db.exec(fs.readFileSync(new URL('../migrations/20261218000000_history_seed.sql', import.meta.url), 'utf8'));
-ok((await n()) === data.length, 'seed can run twice without duplicates');
+ok((await n()) === data.length && (await q(`select count(*)::int n from history_timelines`))[0].n === timelines.length, 'seed can run twice without duplicates');
 
 // The review guard is back on after seeding.
 const src = `'[{"title":"National Archives","url":"https://example.org"}]'`;

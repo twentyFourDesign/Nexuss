@@ -45,6 +45,19 @@ export default function HistoryHome() {
               </Row>
             </Card>
 
+            <Card onPress={() => router.push('/history/timelines')} style={{ marginTop: 10 }} accessibilityLabel="Timelines">
+              <Row gap={14}>
+                <View style={{ width: 52, height: 52, borderRadius: 26, backgroundColor: color.sand, alignItems: 'center', justifyContent: 'center' }}>
+                  <Icon name="clock" color={color.emerald} />
+                </View>
+                <View style={{ flex: 1 }}>
+                  <T v="h3">Timelines</T>
+                  <T v="caption">Babangida, Abacha, the Abiolas, Awolowo, politics since 1999 and more</T>
+                </View>
+                <Icon name="chev" color={color.muted} />
+              </Row>
+            </Card>
+
             <Section title="Browse by category">
               <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
                 {CATEGORIES.map((c) => (

@@ -762,5 +762,441 @@
   "balewa": {
     "title": "Abubakar Tafawa Balewa (Wikipedia)",
     "url": "https://www.wikipedia.org/wiki/Tafawa_Balewa"
+  },
+  "ibbwiki": {
+    "title": "Ibrahim Babangida (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Ibrahim_Babangida"
+  },
+  "ibblegit": {
+    "title": "General Ibrahim Badamasi Babangida: profile (Legit.ng)",
+    "url": "https://www.legit.ng/tags/general-ibrahim-badamasi-babangida-ibb"
+  },
+  "vatsawiki": {
+    "title": "Mamman Jiya Vatsa (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mamman_Jiya_Vatsa"
+  },
+  "vatsasun": {
+    "title": "1986 coup: Vatsa family appeals for state pardon (The Sun)",
+    "url": "https://sunnewsonline.com/1986-coup-vatsa-family-appeals-for-state-pardon/"
+  },
+  "giwawiki": {
+    "title": "Dele Giwa (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Dele_Giwa"
+  },
+  "giwacpj": {
+    "title": "When the sun set in Nigeria: Dele Giwa's awful murder (Committee to Protect Journalists)",
+    "url": "https://cpj.org/2009/10/nigerian-editor-dele-giwas-unsolved-murder/"
+  },
+  "giwaicir": {
+    "title": "MRA demands justice 40 years after Dele Giwa's assassination (ICIR)",
+    "url": "https://www.icirnigeria.org/mra-demands-justice-40-years-after-dele-giwas-assassination/"
+  },
+  "csm93": {
+    "title": "Nigeria chronology, 1985 to 1993 (Christian Science Monitor)",
+    "url": "https://csmonitor.com/1993/0818/18063.html"
+  },
+  "dawodu89": {
+    "title": "History and the tragedy of 1989 (Dawodu.com)",
+    "url": "https://dawodu.com/articles/history-and-the-tragedy-of-1989-476"
+  },
+  "c130wiki": {
+    "title": "1992 Nigerian Air Force C-130 crash (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/1992_Nigerian_Air_Force_C-130_crash"
+  },
+  "c130asn": {
+    "title": "NAF911 accident record (Aviation Safety Network)",
+    "url": "https://asn.flightsafety.org/wikibase/325429"
+  },
+  "c130thisday": {
+    "title": "Remembering NAF's forgotten heroes (ThisDay)",
+    "url": "https://www.thisdaylive.com/2017/01/31/remembering-nafs-forgotten-heroes/"
+  },
+  "ibbbooksh": {
+    "title": "President Tinubu commends Gen. Babangida for admitting MKO Abiola's victory (State House)",
+    "url": "https://statehouse.gov.ng/?p=52951"
+  },
+  "ibbbookthisday": {
+    "title": "32 years after, IBB accepts responsibility, regrets annulment of June 12 poll (ThisDay)",
+    "url": "https://www.thisdaylive.com/2025/02/21/32-years-after-ibb-accepts-responsibility-regrets-annulment-of-june-12-poll"
+  },
+  "nadecowiki": {
+    "title": "National Democratic Coalition (Nigeria) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/National_Democratic_Coalition_(Nigeria)"
+  },
+  "nadecoirb": {
+    "title": "Founding and organizers of NADECO (Immigration and Refugee Board of Canada, via ecoi.net)",
+    "url": "https://www.ecoi.net/de/dokument/188886"
+  },
+  "hrw95": {
+    "title": "Human Rights Watch World Report 1995: Nigeria (Refworld)",
+    "url": "https://www.refworld.org/node/22055"
+  },
+  "epetedocable": {
+    "title": "The speech that got Abiola arrested (TheCable)",
+    "url": "https://www.thecable.ng/?p=61834"
+  },
+  "amnesty94": {
+    "title": "Moshood Abiola: arrest and detention, 1994 (Amnesty International)",
+    "url": "https://www.amnesty.org/ar/wp-content/uploads/2021/06/afr440091994en.pdf"
+  },
+  "obj95ai": {
+    "title": "Nigeria: arrests over an alleged coup plot, March 1995 (Amnesty International)",
+    "url": "https://www.amnesty.org/ar/wp-content/uploads/2021/06/afr440011995en.pdf"
+  },
+  "obj95penn": {
+    "title": "Arrest of General Obasanjo, 17 March 1995 (University of Pennsylvania African Studies Center)",
+    "url": "https://www.africa.upenn.edu/Urgent_Action/DC_obsanjo.html"
+  },
+  "trial95ai": {
+    "title": "Nigeria: 40 convicted by the Special Military Tribunal, July 1995 (Amnesty International)",
+    "url": "https://www.amnesty.org/en/wp-content/uploads/2021/06/afr440091995en.pdf"
+  },
+  "travesty95": {
+    "title": "Nigeria: A travesty of justice, secret treason trials (Amnesty International, via Refworld)",
+    "url": "https://www.refworld.org/reference/countryrep/amnesty/1995/en/95539"
+  },
+  "smywiki": {
+    "title": "Shehu Musa Yar'Adua (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Shehu_Musa_Yar%27Adua"
+  },
+  "smyai": {
+    "title": "Death in custody: Shehu Musa Yar'Adua, 9 December 1997 (Amnesty International)",
+    "url": "https://www.amnesty.org/ar/wp-content/uploads/2021/06/afr440271997en.pdf"
+  },
+  "smyips": {
+    "title": "Death of jailed general Yar'Adua puts spotlight on political prisoners (IPS)",
+    "url": "https://www.ipsnews.net/?p=56731"
+  },
+  "diyaai97": {
+    "title": "Nigeria: Lieutenant-General Oladipo Diya and others arrested, 22 December 1997 (Amnesty International)",
+    "url": "https://www.amnesty.org/en/wp-content/uploads/2021/06/afr440301997en.pdf"
+  },
+  "diyaai98": {
+    "title": "Nigeria: five convicted of treason and sentenced to death, 28 April 1998 (Amnesty International)",
+    "url": "https://www.amnesty.org/fr/wp-content/uploads/2021/06/afr440261998en.pdf"
+  },
+  "diyaguardian": {
+    "title": "Malu and his verdict on Diya, others (The Guardian)",
+    "url": "https://guardian.ng/?p=452302"
+  },
+  "diyacable": {
+    "title": "Malu and his unconfirmed verdict on Diya and others (TheCable)",
+    "url": "https://www.thecable.ng/?p=212048"
+  },
+  "diyawiki": {
+    "title": "Oladipo Diya (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Oladipo_Diya"
+  },
+  "mg98": {
+    "title": "US, UK condemn Abacha (Mail & Guardian, 21 April 1998)",
+    "url": "https://mg.co.za/article/1998-04-21-us-uk-condemn-abacha/"
+  },
+  "hrw99": {
+    "title": "Human Rights Watch World Report 1999: Nigeria (Refworld)",
+    "url": "https://www.refworld.org/reference/annualreport/hrw/1999/en/22877"
+  },
+  "doj20": {
+    "title": "U.S. repatriates over $311.7 million in assets stolen by former Nigerian dictator (U.S. Department of Justice)",
+    "url": "https://www.justice.gov/opa/pr/us-repatriates-over-3117-million-assets-nigerian-people-were-stolen-former-nigerian-dictator"
+  },
+  "reuters20": {
+    "title": "Nigeria receives $311 mln of Abacha assets from United States, Jersey (Reuters)",
+    "url": "https://ng.investing.com/news/commodities-news/update-1nigeria-receives-311-mln-of-abacha-assets-from-united-states-jersey-attorney-general-185431"
+  },
+  "simbiatcable": {
+    "title": "Wura Abiola remembers mum, Simbiat, on 30th death anniversary (TheCable)",
+    "url": "https://www.thecable.ng/?p=773748"
+  },
+  "simbiatguardian": {
+    "title": "25 years after, Kola Abiola remembers late mum, Simbiat (The Guardian)",
+    "url": "https://guardian.ng/saturday-magazine/25-years-after-kola-abiola-remembers-late-mum-simbiat/"
+  },
+  "kudiratenc": {
+    "title": "Abiola, Moshood Kashimawo Olawale (Encyclopedia.com)",
+    "url": "https://encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/abiola-moshood-kashimawo-olawale"
+  },
+  "kudiratvg12": {
+    "title": "The judgment that nailed Al-Mustapha (Vanguard, 2012)",
+    "url": "https://www.vanguardngr.com/?p=241489"
+  },
+  "kudiratyn": {
+    "title": "Supreme Court lets Lagos appeal Al-Mustapha acquittal (YNaija)",
+    "url": "https://ynaija.com/?p=502391"
+  },
+  "mustaphavg": {
+    "title": "Kudirat Abiola's murder: Appeal Court frees Mustapha, Shofolahan (Vanguard)",
+    "url": "https://www.vanguardngr.com/?p=403650"
+  },
+  "mustaphactv": {
+    "title": "Appeal Court dismisses murder charges against Al-Mustapha (Channels TV)",
+    "url": "https://www.channelstv.com/2013/07/12/appeal-court-dismisses-murder-charges-against-al-mustapha/"
+  },
+  "kudiratsc": {
+    "title": "Kudirat Abiola's murder: Supreme Court dismisses appeal seeking to re-open Al-Mustapha's trial (ThisDay)",
+    "url": "https://www.thisdaylive.com/2026/01/22/kudirat-abiolas-murder-s-court-dismisses-appeal-seeking-to-re-open-major-al-mustaphas-trial/"
+  },
+  "kudiratscvg": {
+    "title": "Kudirat Abiola's murder: Supreme Court dismisses case against Al-Mustapha (Vanguard)",
+    "url": "https://www.vanguardngr.com/?p=2807982"
+  },
+  "igefmino": {
+    "title": "23rd December in Nigeria's history (Federal Ministry of Information)",
+    "url": "https://fmino.gov.ng/23rd-december-nigerias-history/"
+  },
+  "igewiki": {
+    "title": "Bola Ige (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Bola_Ige"
+  },
+  "igeirin": {
+    "title": "Justice minister shot dead (The New Humanitarian, 24 December 2001)",
+    "url": "https://www.thenewhumanitarian.org/news/2001/12/24/justice-minister-shot-dead"
+  },
+  "igeirin02": {
+    "title": "11 arraigned for murder of former minister (The New Humanitarian, October 2002)",
+    "url": "https://www.thenewhumanitarian.org/news/2002/10/15/11-arraigned-murder-former-minister-0"
+  },
+  "akintolawiki": {
+    "title": "Ladoke Akintola (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Ladoke_Akintola"
+  },
+  "akintolabd": {
+    "title": "Samuel Ladoke Akintola: politician, lawyer, aristocrat, orator (BusinessDay)",
+    "url": "https://businessday.ng/uncategorized/article/samuel-ladoke-akintola-deft-politician-lawyer-aristocrat-orator/"
+  },
+  "akintolahv": {
+    "title": "Samuel Ladoke Akintola, last Premier of the Western Region (HistoryVille)",
+    "url": "https://www.thehistoryville.com/?p=4134"
+  },
+  "akintolajfk": {
+    "title": "Samuel Ladoke Akintola (JFK Library, National Archives)",
+    "url": "https://jfk.artifacts.archives.gov/people/515/samuel-ladoke-akintola"
+  },
+  "emerg62": {
+    "title": "The crisis in Western Nigeria, May 1962, from the speeches of Tafawa Balewa (Dawodu.com)",
+    "url": "https://dawodu.com/articles/the-crisis-in-western-nigeria-may-1962-1160"
+  },
+  "emerg62hv": {
+    "title": "The 1962 Western Region crisis (HistoryVille)",
+    "url": "https://thehistoryville.com/?p=4260"
+  },
+  "awotime": {
+    "title": "Nigeria: Verdict in Lagos (TIME, 1963)",
+    "url": "https://content.time.com/time/subscriber/article/0,33009,870529,00.html"
+  },
+  "awotribune": {
+    "title": "Wale Adebanwi on Awolowo's conviction (Tribune)",
+    "url": "https://tribuneonlineng.com/wale-adebanwi-mama-h-i-d-30"
+  },
+  "awoallocutus": {
+    "title": "Obafemi Awolowo's allocutus, 11 September 1963 (Dawodu.com)",
+    "url": "https://dawodu.com/articles/obafemi-awolowos-allocutus-1353"
+  },
+  "enahoro63": {
+    "title": "Enahoro to appeal against 15-year gaol term (Press, 9 September 1963, Papers Past)",
+    "url": "https://paperspast.natlib.govt.nz/newspapers/CHP19630909.2.121"
+  },
+  "awofree": {
+    "title": "Wale Adebanwi on Awolowo's release and pardon (Tribune)",
+    "url": "https://tribuneonlineng.com/diamond-head-jewel-lion-wale-adebanwi-mama-hid-33"
+  },
+  "awofreesp": {
+    "title": "Bayo Onanuga on Enahoro's 1966 pardon (Sundiata Post)",
+    "url": "https://sundiatapost.com/?p=465419"
+  },
+  "idiagbonwiki": {
+    "title": "Tunde Idiagbon (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Tunde_Idiagbon"
+  },
+  "idiagbonbp": {
+    "title": "Idiagbon: reminiscences of an exceptional hero (Blueprint)",
+    "url": "https://www.blueprint.ng/idiagbon-reminiscences-of-an-exceptional-hero/"
+  },
+  "idiagbonpilot": {
+    "title": "Remembering Idiagbon, 20 years after (The National Pilot)",
+    "url": "https://thenationalpilot.ng/?p=27821"
+  },
+  "waidt": {
+    "title": "Imperative of War Against Indiscipline (Daily Trust)",
+    "url": "https://dailytrust.com/?p=386352"
+  },
+  "waiwiki": {
+    "title": "War Against Indiscipline (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/War_Against_Indiscipline"
+  },
+  "dikkohansard": {
+    "title": "Mr Umaru Dikko (Abduction), House of Commons, 6 July 1984 (Hansard)",
+    "url": "https://api.parliament.uk/historic-hansard/commons/1984/jul/06/mr-umaru-dikko-abduction"
+  },
+  "dikkowiki": {
+    "title": "Umaru Dikko (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Umaru_Dikko"
+  },
+  "concedenpr": {
+    "title": "Nigerian president concedes election to opposition candidate (NPR)",
+    "url": "https://www.npr.org/sections/thetwo-way/2015/03/31/396599292/nigerian-president-said-to-concede-election-to-opposition-candidate"
+  },
+  "concedeworld": {
+    "title": "Goodnight for Goodluck: Nigeria's president concedes election defeat (The World)",
+    "url": "https://theworld.org/stories/2015-03-31/goodnight-goodluck-nigerias-president-concedes-election-defeat"
+  },
+  "dasukiwiki": {
+    "title": "$2 billion arms deal (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/$2_billion_arms_deal"
+  },
+  "dasukiaa": {
+    "title": "Nigeria arrests ex-national security chief for arms fraud (Anadolu Agency)",
+    "url": "https://aa.com.tr/en/africa/nigeria-arrests-ex-national-security-chief-for-arms-fraud/484090"
+  },
+  "buhari17cfr": {
+    "title": "President Buhari returns to office (Council on Foreign Relations)",
+    "url": "https://www.cfr.org/articles/president-buhari-returns-office"
+  },
+  "buhari17aj": {
+    "title": "Muhammadu Buhari returns home from London medical leave (Al Jazeera)",
+    "url": "https://www.aljazeera.com/amp/news/2017/3/10/muhammadu-buhari-returns-home-from-london-medical-leave"
+  },
+  "thirdmg": {
+    "title": "Nigerian Senate rejects third term for Obasanjo (Mail & Guardian, 16 May 2006)",
+    "url": "https://mg.co.za/?p=455143"
+  },
+  "thirdvoa": {
+    "title": "Nigerian Senate denies third term for Obasanjo (VOA, via GlobalSecurity.org)",
+    "url": "https://www.globalsecurity.org/military/library/news/2006/05/mil-060516-voa07.htm"
+  },
+  "thirdnbc": {
+    "title": "Nigerian Senate rejects third term for Obasanjo (NBC News)",
+    "url": "https://www.nbcnews.com/id/wbna12815916"
+  },
+  "harryhrw": {
+    "title": "Testing Democracy: political violence in Nigeria, Marshall Harry (Human Rights Watch, 2003)",
+    "url": "https://hrw.org/reports/2003/nigeria0403/nigeria0403-03.htm"
+  },
+  "harryvoa": {
+    "title": "Senior opposition official killed in Abuja (VOA, 5 March 2003)",
+    "url": "https://www.voanews.com/a/a-13-a-2003-03-05-12-senior-67303237/381107.html"
+  },
+  "plateausr": {
+    "title": "Tinubu's emergency declaration in Rivers State marks Nigeria's sixth in 20 years (Sahara Reporters)",
+    "url": "https://saharareporters.com/2025/03/18/tinubus-emergency-declaration-rivers-state-marks-nigerias-sixth-20-years"
+  },
+  "plateaualuko": {
+    "title": "From May 1962 to May 1963: state of emergency in Western Nigeria and in Nigeria (Dawodu.com)",
+    "url": "https://dawodu.com/aluko90.htm"
+  },
+  "alamswiki": {
+    "title": "Diepreye Alamieyeseigha (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Diepreye_Alamieyeseigha"
+  },
+  "alamsmg": {
+    "title": "Fugitive Nigerian state governor apprehended (Mail & Guardian, 10 December 2005)",
+    "url": "https://mg.co.za/?p=392486"
+  },
+  "alamsmg2": {
+    "title": "Nigerian governor charged with corruption (Mail & Guardian, 20 December 2005)",
+    "url": "https://mg.co.za/?p=467540"
+  },
+  "alamsirin": {
+    "title": "Alamieyeseigha skipped bail and returned to Bayelsa (The New Humanitarian, December 2005)",
+    "url": "https://www.thenewhumanitarian.org/news/2005/12/12-0"
+  },
+  "killhrw07": {
+    "title": "Nigeria: background briefing on political violence, 2007 (Human Rights Watch)",
+    "url": "https://www.hrw.org/legacy/backgrounder/africa/nigeria0407/4.htm"
+  },
+  "killdawodu": {
+    "title": "Circus of unresolved killings (Dawodu.com)",
+    "url": "https://dawodu.com/articles/circus-of-unresolved-killings-328"
+  },
+  "ettehsr": {
+    "title": "Etteh, deputy resign (Sahara Reporters, 30 October 2007)",
+    "url": "https://saharareporters.com/2007/10/30/etteh-deputy-resign-after-humiliation"
+  },
+  "ettehvoa": {
+    "title": "Nigerian House Speaker resigns over corruption scandal (VOA)",
+    "url": "https://www.voanews.com/a/a-13-2007-10-30-voa62/331061.html"
+  },
+  "necessitydt": {
+    "title": "Doctrine of necessity to the rescue (Daily Trust)",
+    "url": "https://dailytrust.com/doctrine-of-necessity-to-the-rescue/"
+  },
+  "necessitycable": {
+    "title": "Otedola on the acting president logjam of 2010 (TheCable)",
+    "url": "https://www.thecable.ng/sit-on-yaraduas-chair-otedola-tells-full-story-of-advice-to-jonathan-on-the-acting-president-logjam"
+  },
+  "iborigov": {
+    "title": "Nigeria: Ibori jailed in fight against corruption (GOV.UK)",
+    "url": "https://www.gov.uk/government/news/nigeria-ibori-jailed-in-fight-against-corruption"
+  },
+  "iborihrw": {
+    "title": "Nigeria: UK conviction a blow against corruption (Human Rights Watch)",
+    "url": "https://www.hrw.org/news/2012/04/17/nigeria-uk-conviction-blow-against-corruption"
+  },
+  "occupywiki": {
+    "title": "Occupy Nigeria (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Occupy_Nigeria"
+  },
+  "occupyswat": {
+    "title": "Nigerians protest removal of fuel subsidy, 2012 (Global Nonviolent Action Database, Swarthmore College)",
+    "url": "https://nvdatabase.swarthmore.edu/index.php/node/4825"
+  },
+  "sanusivoa": {
+    "title": "Nigeria bank chief suspended after oil money allegation (VOA)",
+    "url": "https://www.voanews.com/a/nigeria-bank-chief-suspended-after-oil-money-allegation/1855611.html"
+  },
+  "sanusigv": {
+    "title": "Nigerian president suspends central bank head (Global Voices)",
+    "url": "https://globalvoices.org/2014/02/20/nigerian-president-suspends-central-bank-head-for-financial-recklessness/"
+  },
+  "emefielenm": {
+    "title": "President Bola Tinubu suspends CBN Governor Godwin Emefiele (Nairametrics)",
+    "url": "https://nairametrics.com/2023/06/09/president-bola-tinubu-suspends-cbn-governor-godwin-emefiele/"
+  },
+  "emefieleicir": {
+    "title": "Tinubu suspends CBN governor Emefiele (ICIR)",
+    "url": "https://www.icirnigeria.org/tinubu-suspends-cbn-governor-emefiele/"
+  },
+  "edubd": {
+    "title": "From Betta Edu to Emefiele: high-profile suspensions under Tinubu (BusinessDay)",
+    "url": "https://businessday.ng/news/article/from-betta-edu-to-emefiele-here-are-5-high-profile-suspensions-under-tinubu"
+  },
+  "eduicir": {
+    "title": "Tinubu two years: key government sackings and suspensions (ICIR)",
+    "url": "https://www.icirnigeria.org/tinubu-two-years-key-government-sackings-and-suspensions/"
+  },
+  "pidph": {
+    "title": "English court sets aside multibillion-dollar award procured by fraud (Paul Hastings)",
+    "url": "https://www.paulhastings.com/insights/client-alerts/ph-arbitration-speedread-english-court-sets-aside-multibillion-dollar-award"
+  },
+  "pidmishcon": {
+    "title": "Nigeria sets aside $11 billion arbitration award (Mishcon de Reya)",
+    "url": "https://www.mishcon.com/news/mishcon-de-reya-acts-for-the-federal-republic-of-nigeria-to-set-aside-11-billion-arbitration-award-following-landmark-ruling-finding-the-award-was-procured-by-fraud"
+  },
+  "scaj23": {
+    "title": "Nigeria's Supreme Court affirms Tinubu's presidential victory (Al Jazeera)",
+    "url": "https://www.aljazeera.com/news/2023/10/26/nigerias-supreme-court-affirms-tinubus-presidential-victory"
+  },
+  "scctv23": {
+    "title": "Supreme Court dismisses Atiku, Obi's appeals, affirms Tinubu as President (Channels TV)",
+    "url": "https://www.channelstv.com/2023/10/26/supreme-court-dismisses-atiku-obis-appeals-affirms-tinubu-as-president"
+  },
+  "endbadai": {
+    "title": "Nigeria: police used excessive force to quash #EndBadGovernance protests (Amnesty International)",
+    "url": "https://amnesty.org/en/latest/news/2024/11/nigeria-police-used-excessive-force-to-violently-quash-endbadgovernance-protests"
+  },
+  "endbadaa": {
+    "title": "Chronicling the #EndBadGovernance protest (allAfrica)",
+    "url": "https://allafrica.com/stories/202408070531.html"
+  },
+  "riversicir": {
+    "title": "Times a state of emergency was declared in Nigeria since 1999 (ICIR)",
+    "url": "https://www.icirnigeria.org/?p=245329"
+  },
+  "riversldr": {
+    "title": "Tinubu declares state of emergency in Rivers (Leadership)",
+    "url": "https://leadership.ng/?p=388854"
+  },
+  "riversend": {
+    "title": "Tinubu lifts state of emergency on Rivers (allAfrica)",
+    "url": "https://allafrica.com/stories/202509180065.html"
   }
 }

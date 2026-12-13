@@ -2883,5 +2883,939 @@
   "sources": [
    "uca"
   ]
+ },
+ {
+  "key": "ng-born-babangida",
+  "date": "1941-08-17",
+  "title": "Ibrahim Babangida is born",
+  "category": "people",
+  "subjects": [
+   "politics",
+   "military"
+  ],
+  "place": "Minna",
+  "body": "Ibrahim Badamasi Babangida, military head of state from 1985 to 1993, was born in Minna, in present-day Niger State.",
+  "sources": [
+   "ibbwiki",
+   "ibblegit"
+  ]
+ },
+ {
+  "key": "ng-1986-vatsa",
+  "date": "1986-03-05",
+  "title": "Mamman Vatsa and nine officers are executed",
+  "category": "news",
+  "subjects": [
+   "military",
+   "politics"
+  ],
+  "place": "Lagos",
+  "body": "Major-General Mamman Vatsa, a poet and former FCT minister, and nine other officers were executed by firing squad after a special military tribunal convicted them of plotting a coup against the Babangida government.",
+  "sources": [
+   "vatsawiki",
+   "vatsasun"
+  ]
+ },
+ {
+  "key": "ng-1986-giwa",
+  "date": "1986-10-19",
+  "title": "Journalist Dele Giwa is killed by a parcel bomb",
+  "category": "news",
+  "subjects": [
+   "security",
+   "politics"
+  ],
+  "place": "Ikeja, Lagos",
+  "body": "Dele Giwa, founding editor of Newswatch magazine, was killed when a parcel bomb exploded at his home in Ikeja. No one has been convicted of his murder; the case remains unsolved.",
+  "sources": [
+   "giwawiki",
+   "giwacpj",
+   "giwaicir"
+  ]
+ },
+ {
+  "key": "ng-1989-two-parties",
+  "date": "1989-10-07",
+  "title": "Babangida decrees a two-party system",
+  "category": "politics",
+  "subjects": [
+   "politics"
+  ],
+  "place": null,
+  "body": "The military government rejected all the political associations that had applied for registration and created two parties of its own, the Social Democratic Party (SDP) and the National Republican Convention (NRC).",
+  "sources": [
+   "csm93",
+   "dawodu89"
+  ]
+ },
+ {
+  "key": "ng-1992-c130",
+  "date": "1992-09-26",
+  "title": "Air Force C-130 crashes at Ejigbo, Lagos",
+  "category": "news",
+  "subjects": [
+   "military",
+   "big-news"
+  ],
+  "place": "Ejigbo, Lagos",
+  "body": "A Nigerian Air Force C-130 Hercules crashed into a swamp at Ejigbo minutes after take-off from Lagos, killing everyone on board. Most were middle-ranking officers on a staff college course; reported tolls range from 158 to 165.",
+  "sources": [
+   "c130wiki",
+   "c130asn",
+   "c130thisday"
+  ]
+ },
+ {
+  "key": "ng-2025-ibb-memoir",
+  "date": "2025-02-20",
+  "title": "Babangida says Abiola won the June 12 election",
+  "category": "politics",
+  "subjects": [
+   "politics",
+   "big-news"
+  ],
+  "place": "Abuja",
+  "body": "At the launch of his memoir, A Journey in Service, Ibrahim Babangida acknowledged for the first time that MKO Abiola won the 12 June 1993 presidential election, and said he regretted the annulment.",
+  "sources": [
+   "ibbbooksh",
+   "ibbbookthisday"
+  ]
+ },
+ {
+  "key": "ng-1994-nadeco",
+  "date": "1994-05-15",
+  "title": "NADECO is formed",
+  "category": "politics",
+  "subjects": [
+   "politics"
+  ],
+  "place": null,
+  "body": "The National Democratic Coalition, a broad pro-democracy alliance, was formed to call on the Abacha government to hand power to the winner of the 12 June 1993 election.",
+  "sources": [
+   "nadecowiki",
+   "nadecoirb"
+  ]
+ },
+ {
+  "key": "ng-1994-epetedo",
+  "date": "1994-06-11",
+  "title": "Abiola declares himself president at Epetedo",
+  "category": "politics",
+  "subjects": [
+   "politics",
+   "big-news"
+  ],
+  "place": "Epetedo, Lagos",
+  "body": "A year after the annulled election, MKO Abiola declared himself President of Nigeria at a rally in Epetedo, Lagos Island. The speech became known as the Epetedo Declaration.",
+  "sources": [
+   "epetedocable",
+   "hrw95"
+  ]
+ },
+ {
+  "key": "ng-1994-abiola-arrested",
+  "date": "1994-06-23",
+  "title": "MKO Abiola is arrested and charged with treason",
+  "category": "news",
+  "subjects": [
+   "politics",
+   "big-news"
+  ],
+  "place": "Lagos",
+  "body": "Police arrested MKO Abiola at his Lagos home. He was later charged with treason and remained in detention until his death in July 1998.",
+  "sources": [
+   "amnesty94",
+   "hrw95"
+  ]
+ },
+ {
+  "key": "ng-1995-obasanjo-arrested",
+  "date": "1995-03-13",
+  "title": "Olusegun Obasanjo is arrested over an alleged coup plot",
+  "category": "news",
+  "subjects": [
+   "politics",
+   "military"
+  ],
+  "place": "Ota",
+  "body": "Former head of state Olusegun Obasanjo was arrested at his home in Ota, one of dozens of soldiers and civilians detained over an alleged plot against the Abacha government. Shehu Musa Yar'Adua had been arrested days earlier.",
+  "sources": [
+   "obj95ai",
+   "obj95penn"
+  ]
+ },
+ {
+  "key": "ng-1995-coup-trial",
+  "date": "1995-07-14",
+  "title": "Secret tribunal convicts 40 in the alleged coup plot",
+  "category": "news",
+  "subjects": [
+   "politics",
+   "military"
+  ],
+  "place": null,
+  "body": "The government announced that a Special Military Tribunal had convicted 40 defendants. Obasanjo received a life sentence and Shehu Musa Yar'Adua a death sentence, later commuted. Amnesty International called the trials grossly unfair.",
+  "sources": [
+   "trial95ai",
+   "travesty95"
+  ]
+ },
+ {
+  "key": "ng-1997-shehu-yaradua-dies",
+  "date": "1997-12-08",
+  "title": "Shehu Musa Yar'Adua dies in detention",
+  "category": "people",
+  "subjects": [
+   "politics",
+   "military"
+  ],
+  "place": "Abakaliki",
+  "body": "Shehu Musa Yar'Adua, Obasanjo's deputy in the 1970s military government, died in custody in Abakaliki prison, aged 54, while serving his sentence from the 1995 trial.",
+  "sources": [
+   "smywiki",
+   "smyai",
+   "smyips"
+  ]
+ },
+ {
+  "key": "ng-1997-diya-arrested",
+  "date": "1997-12-21",
+  "title": "Abacha's deputy Oladipo Diya is arrested over a coup plot",
+  "category": "news",
+  "subjects": [
+   "politics",
+   "military"
+  ],
+  "place": "Abuja",
+  "body": "The government announced it had foiled a coup plot and arrested Lieutenant-General Oladipo Diya, the second-highest official in the Abacha government, with other senior officers and a civilian adviser.",
+  "sources": [
+   "diyaai97",
+   "diyaguardian"
+  ]
+ },
+ {
+  "key": "ng-1998-sole-candidate",
+  "date": "1998-04",
+  "title": "All five parties adopt Abacha as presidential candidate",
+  "category": "politics",
+  "subjects": [
+   "politics"
+  ],
+  "place": null,
+  "body": "All five government-registered parties nominated General Sani Abacha as their candidate for the presidential election planned for August 1998. Britain and the United States said a single-candidate vote could not be free or fair.",
+  "sources": [
+   "mg98",
+   "hrw99"
+  ]
+ },
+ {
+  "key": "ng-1998-diya-sentenced",
+  "date": "1998-04-28",
+  "title": "Diya and five others are sentenced to death",
+  "category": "news",
+  "subjects": [
+   "politics",
+   "military"
+  ],
+  "place": "Jos",
+  "body": "A Special Military Tribunal sentenced Oladipo Diya and five other defendants to death for treason over the alleged 1997 coup plot.",
+  "sources": [
+   "diyaai98",
+   "diyaguardian"
+  ]
+ },
+ {
+  "key": "ng-1998-sentences-commuted",
+  "date": "1998-07-09",
+  "title": "Death sentences on Diya and others are commuted",
+  "category": "government",
+  "subjects": [
+   "politics"
+  ],
+  "place": "Abuja",
+  "body": "After Abacha's death, the Provisional Ruling Council under General Abdulsalami Abubakar commuted the death sentences passed on Diya and others to prison terms.",
+  "sources": [
+   "diyacable",
+   "diyawiki"
+  ]
+ },
+ {
+  "key": "ng-2020-abacha-loot",
+  "date": "2020-05-04",
+  "title": "US and Jersey return $311.7 million of Abacha assets",
+  "category": "news",
+  "subjects": [
+   "economy",
+   "politics"
+  ],
+  "place": null,
+  "body": "The US Department of Justice transferred more than $311.7 million, forfeited in Jersey and traced to the corruption of former military ruler Sani Abacha and his associates, to Nigeria for infrastructure projects.",
+  "sources": [
+   "doj20",
+   "reuters20"
+  ]
+ },
+ {
+  "key": "ng-1992-simbiat-dies",
+  "date": "1992-11-10",
+  "title": "Simbiat Abiola dies",
+  "category": "people",
+  "subjects": [
+   "politics"
+  ],
+  "place": null,
+  "body": "Alhaja Simbiat Abiola, first wife of MKO Abiola and mother of five of his children, died of cancer aged 54. She had played a large part in building the Abiola business empire.",
+  "sources": [
+   "simbiatguardian",
+   "simbiatcable"
+  ]
+ },
+ {
+  "key": "ng-born-kudirat",
+  "date": "1951",
+  "title": "Kudirat Abiola is born",
+  "category": "people",
+  "subjects": [
+   "heroes",
+   "politics"
+  ],
+  "place": "Zaria",
+  "body": "Kudirat Olayinka Adeyemi, later Kudirat Abiola, was born in Zaria. She led the campaign for her husband's mandate after his arrest in 1994.",
+  "sources": [
+   "kudirat",
+   "kudiratenc"
+  ]
+ },
+ {
+  "key": "ng-2012-kudirat-verdict",
+  "date": "2012",
+  "title": "High Court sentences Al-Mustapha and Shofolahan to death",
+  "category": "news",
+  "subjects": [
+   "security",
+   "politics"
+  ],
+  "place": "Lagos",
+  "body": "A Lagos High Court convicted Major Hamza Al-Mustapha, Abacha's former chief security officer, and Lateef Shofolahan of the 1996 murder of Kudirat Abiola and sentenced them to death. The Court of Appeal later overturned the verdict.",
+  "sources": [
+   "kudiratvg12",
+   "kudiratyn"
+  ]
+ },
+ {
+  "key": "ng-2013-mustapha-acquitted",
+  "date": "2013-07-12",
+  "title": "Court of Appeal acquits Al-Mustapha and Shofolahan",
+  "category": "news",
+  "subjects": [
+   "security",
+   "politics"
+  ],
+  "place": "Lagos",
+  "body": "The Court of Appeal in Lagos set aside the convictions in the Kudirat Abiola murder case, ruling that the evidence did not support them, and discharged and acquitted both men. No one stands convicted of her killing.",
+  "sources": [
+   "mustaphavg",
+   "mustaphactv"
+  ]
+ },
+ {
+  "key": "ng-2026-kudirat-supreme-court",
+  "date": "2026-01-22",
+  "title": "Supreme Court ends the Kudirat Abiola murder case",
+  "category": "news",
+  "subjects": [
+   "security",
+   "politics"
+  ],
+  "place": "Abuja",
+  "body": "The Supreme Court dismissed the Lagos State appeal seeking to re-open the trial of Hamza Al-Mustapha, leaving the 2013 acquittal in place.",
+  "sources": [
+   "kudiratsc",
+   "kudiratscvg"
+  ]
+ },
+ {
+  "key": "ng-born-ige",
+  "date": "1930-09-13",
+  "title": "Bola Ige is born",
+  "category": "people",
+  "subjects": [
+   "politics"
+  ],
+  "place": "Esa Oke",
+  "body": "Bola Ige, lawyer, governor of old Oyo State and later Attorney General of the Federation, was born in Esa Oke, in present-day Osun State.",
+  "sources": [
+   "igefmino",
+   "igewiki"
+  ]
+ },
+ {
+  "key": "ng-2000-ige-ag",
+  "date": "2000-01-03",
+  "title": "Bola Ige becomes Attorney General",
+  "category": "government",
+  "subjects": [
+   "politics"
+  ],
+  "place": "Abuja",
+  "body": "Bola Ige, until then Minister of Power and Steel, became Minister of Justice and Attorney General of the Federation in the Obasanjo government.",
+  "sources": [
+   "igewiki"
+  ]
+ },
+ {
+  "key": "ng-2001-ige-killed",
+  "date": "2001-12-23",
+  "title": "Attorney General Bola Ige is shot dead",
+  "category": "news",
+  "subjects": [
+   "politics",
+   "security",
+   "big-news"
+  ],
+  "place": "Bodija, Ibadan",
+  "body": "Gunmen killed Bola Ige, the serving Attorney General and Minister of Justice, at his home in Bodija, Ibadan. Despite later prosecutions, no one has been convicted of his murder.",
+  "sources": [
+   "igefmino",
+   "igeirin"
+  ]
+ },
+ {
+  "key": "ng-2002-ige-arraigned",
+  "date": "2002-10",
+  "title": "Eleven people are charged with Bola Ige's murder",
+  "category": "news",
+  "subjects": [
+   "security",
+   "politics"
+  ],
+  "place": "Ibadan",
+  "body": "Prosecutors charged 11 people in Ibadan with the murder of Bola Ige. The case did not end in a conviction.",
+  "sources": [
+   "igeirin02"
+  ]
+ },
+ {
+  "key": "ng-born-akintola",
+  "date": "1910-07-06",
+  "title": "Samuel Ladoke Akintola is born",
+  "category": "people",
+  "subjects": [
+   "politics"
+  ],
+  "place": "Ogbomosho",
+  "body": "Samuel Ladoke Akintola, lawyer, orator and Premier of the Western Region from 1960 to 1966, was born in Ogbomosho. One source gives 10 July.",
+  "sources": [
+   "akintolawiki",
+   "akintolabd",
+   "akintolahv"
+  ]
+ },
+ {
+  "key": "ng-1962-western-emergency",
+  "date": "1962-05-29",
+  "title": "State of emergency in the Western Region",
+  "category": "government",
+  "subjects": [
+   "politics",
+   "big-news"
+  ],
+  "place": "Ibadan",
+  "body": "After the split between Obafemi Awolowo and Premier Akintola in the Action Group led to fighting in the Western House of Assembly, Parliament declared a state of emergency and the Prime Minister appointed Dr Moses Majekodunmi administrator.",
+  "sources": [
+   "emerg62",
+   "emerg62hv"
+  ]
+ },
+ {
+  "key": "ng-1963-akintola-returns",
+  "date": "1963-01-01",
+  "title": "Akintola returns as Western Premier",
+  "category": "government",
+  "subjects": [
+   "politics"
+  ],
+  "place": "Ibadan",
+  "body": "At the end of the emergency, Samuel Ladoke Akintola was restored as Premier of the Western Region.",
+  "sources": [
+   "akintolahv"
+  ]
+ },
+ {
+  "key": "ng-1966-akintola-killed",
+  "date": "1966-01-15",
+  "title": "Premier Akintola is killed in the first coup",
+  "category": "people",
+  "subjects": [
+   "politics",
+   "military"
+  ],
+  "place": "Ibadan",
+  "body": "Samuel Ladoke Akintola, Premier of the Western Region, was killed at his home in Ibadan during the military coup of 15 January 1966.",
+  "sources": [
+   "akintolawiki",
+   "akintolajfk"
+  ]
+ },
+ {
+  "key": "ng-1963-enahoro-sentenced",
+  "date": "1963-09-07",
+  "title": "Anthony Enahoro is jailed for 15 years",
+  "category": "news",
+  "subjects": [
+   "politics"
+  ],
+  "place": "Lagos",
+  "body": "Anthony Enahoro, deputy leader of the Action Group, was sentenced to 15 years for treasonable felony after being returned from Britain to stand trial.",
+  "sources": [
+   "enahoro63",
+   "awotime"
+  ]
+ },
+ {
+  "key": "ng-1963-awolowo-sentenced",
+  "date": "1963-09-11",
+  "title": "Obafemi Awolowo is jailed for treasonable felony",
+  "category": "news",
+  "subjects": [
+   "politics",
+   "big-news"
+  ],
+  "place": "Lagos",
+  "body": "Justice George Sowemimo convicted Obafemi Awolowo, leader of the opposition, of treasonable felony and sentenced him to ten years in prison after a trial lasting months.",
+  "sources": [
+   "awotime",
+   "awotribune",
+   "awoallocutus"
+  ]
+ },
+ {
+  "key": "ng-1966-awolowo-freed",
+  "date": "1966-08-02",
+  "title": "Gowon frees and pardons Awolowo",
+  "category": "government",
+  "subjects": [
+   "politics"
+  ],
+  "place": "Calabar",
+  "body": "Days after taking power, Yakubu Gowon released Obafemi Awolowo from Calabar prison with a full pardon. Anthony Enahoro and others convicted in the treason trial were pardoned too.",
+  "sources": [
+   "awofree",
+   "awofreesp"
+  ]
+ },
+ {
+  "key": "ng-born-idiagbon",
+  "date": "1943-09-14",
+  "title": "Tunde Idiagbon is born",
+  "category": "people",
+  "subjects": [
+   "military",
+   "politics"
+  ],
+  "place": "Ilorin",
+  "body": "Babatunde Idiagbon, Chief of Staff at Supreme Headquarters and second-in-command in the 1984 to 1985 military government, was born in Ilorin. Some sources give 1942.",
+  "sources": [
+   "idiagbonwiki",
+   "idiagbonbp"
+  ]
+ },
+ {
+  "key": "ng-1984-wai",
+  "date": "1984-03-20",
+  "title": "War Against Indiscipline is launched",
+  "category": "government",
+  "subjects": [
+   "politics"
+  ],
+  "place": "Lagos",
+  "body": "Tunde Idiagbon launched the War Against Indiscipline, starting with orderly queuing. Later phases covered work ethics, patriotism, corruption and sanitation. Critics accused soldiers of abuses in its name.",
+  "sources": [
+   "idiagbonwiki",
+   "waidt",
+   "waiwiki"
+  ]
+ },
+ {
+  "key": "ng-1984-dikko",
+  "date": "1984-07-05",
+  "title": "Plot to kidnap Umaru Dikko is foiled at Stansted",
+  "category": "news",
+  "subjects": [
+   "politics",
+   "security"
+  ],
+  "place": "London",
+  "body": "British police found former transport minister Umaru Dikko drugged in a crate about to be flown to Nigeria from Stansted Airport. The kidnap, which Britain linked to the Nigerian government, caused a diplomatic crisis.",
+  "sources": [
+   "dikkohansard",
+   "dikkowiki"
+  ]
+ },
+ {
+  "key": "ng-1999-idiagbon-dies",
+  "date": "1999-03-24",
+  "title": "Tunde Idiagbon dies",
+  "category": "people",
+  "subjects": [
+   "military",
+   "politics"
+  ],
+  "place": "Ilorin",
+  "body": "Major-General Tunde Idiagbon died in Ilorin after a brief illness, aged 55.",
+  "sources": [
+   "idiagbonwiki",
+   "idiagbonpilot"
+  ]
+ },
+ {
+  "key": "ng-2015-concession",
+  "date": "2015-03-31",
+  "title": "Jonathan concedes; first defeat of a sitting president",
+  "category": "politics",
+  "subjects": [
+   "politics",
+   "big-news"
+  ],
+  "place": "Abuja",
+  "body": "President Goodluck Jonathan phoned Muhammadu Buhari to concede the election, the first time a sitting Nigerian president lost power at the ballot box.",
+  "sources": [
+   "concedenpr",
+   "concedeworld"
+  ]
+ },
+ {
+  "key": "ng-2017-buhari-returns",
+  "date": "2017-03-10",
+  "title": "Buhari returns from seven weeks of medical leave",
+  "category": "politics",
+  "subjects": [
+   "politics",
+   "health"
+  ],
+  "place": "Abuja",
+  "body": "President Buhari returned from London after about seven weeks of treatment for an undisclosed illness. Vice President Yemi Osinbajo acted as president while he was away.",
+  "sources": [
+   "buhari17cfr",
+   "buhari17aj"
+  ]
+ },
+ {
+  "key": "ng-2003-marshall-harry",
+  "date": "2003-03-05",
+  "title": "Opposition leader Marshall Harry is killed in Abuja",
+  "category": "news",
+  "subjects": [
+   "politics",
+   "security"
+  ],
+  "place": "Abuja",
+  "body": "Gunmen killed Marshall Harry, national vice-chairman (South-South) of the opposition ANPP, at his Abuja home weeks before the 2003 elections. The killing is unsolved.",
+  "sources": [
+   "harryhrw",
+   "harryvoa"
+  ]
+ },
+ {
+  "key": "ng-2004-plateau-emergency",
+  "date": "2004-05-18",
+  "title": "State of emergency in Plateau State",
+  "category": "government",
+  "subjects": [
+   "politics",
+   "security"
+  ],
+  "place": "Jos",
+  "body": "President Obasanjo declared a state of emergency in Plateau State after deadly violence, suspending Governor Joshua Dariye and the House of Assembly for six months.",
+  "sources": [
+   "plateausr",
+   "plateaualuko"
+  ]
+ },
+ {
+  "key": "ng-2005-alams-bail",
+  "date": "2005-11",
+  "title": "Alamieyeseigha skips bail in London",
+  "category": "news",
+  "subjects": [
+   "politics"
+  ],
+  "place": "Yenagoa",
+  "body": "Bayelsa governor Diepreye Alamieyeseigha, charged with money laundering in London, skipped bail and reappeared in Bayelsa. Nigerian officials said he travelled in disguise; he denied this.",
+  "sources": [
+   "alamsmg",
+   "alamsirin",
+   "alamswiki"
+  ]
+ },
+ {
+  "key": "ng-2005-alams-impeached",
+  "date": "2005-12-09",
+  "title": "Bayelsa governor Alamieyeseigha is impeached",
+  "category": "politics",
+  "subjects": [
+   "politics"
+  ],
+  "place": "Yenagoa",
+  "body": "Bayelsa lawmakers impeached Governor Alamieyeseigha, who was arrested at once. Days later he was charged in Lagos with corruption and money laundering. Goodluck Jonathan, his deputy, became governor.",
+  "sources": [
+   "alamsmg",
+   "alamsmg2",
+   "alamswiki"
+  ]
+ },
+ {
+  "key": "ng-2006-third-term",
+  "date": "2006-05-16",
+  "title": "Senate rejects the third-term amendment",
+  "category": "politics",
+  "subjects": [
+   "politics",
+   "big-news"
+  ],
+  "place": "Abuja",
+  "body": "The Senate threw out a constitutional amendment that would have let President Obasanjo run for a third term in 2007. Obasanjo had never said publicly that he wanted one; two days later he accepted the result.",
+  "sources": [
+   "thirdmg",
+   "thirdvoa",
+   "thirdnbc"
+  ]
+ },
+ {
+  "key": "ng-2006-funsho-williams",
+  "date": "2006-07-27",
+  "title": "Funsho Williams is murdered in Lagos",
+  "category": "news",
+  "subjects": [
+   "politics",
+   "security"
+  ],
+  "place": "Lagos",
+  "body": "Funsho Williams, a PDP governorship aspirant in Lagos State, was murdered at his home. His killing remains unsolved.",
+  "sources": [
+   "killdawodu",
+   "killhrw07"
+  ]
+ },
+ {
+  "key": "ng-2006-daramola",
+  "date": "2006-08",
+  "title": "Ekiti aspirant Ayo Daramola is murdered",
+  "category": "news",
+  "subjects": [
+   "politics",
+   "security"
+  ],
+  "place": "Ekiti",
+  "body": "Dr Ayo Daramola, a PDP governorship aspirant in Ekiti State, was killed in his home. Arrests were made, but Human Rights Watch reported that those behind the killing were never identified or prosecuted.",
+  "sources": [
+   "killhrw07",
+   "killdawodu"
+  ]
+ },
+ {
+  "key": "ng-2007-etteh",
+  "date": "2007-10-30",
+  "title": "Speaker Patricia Etteh resigns over the renovation scandal",
+  "category": "politics",
+  "subjects": [
+   "politics"
+  ],
+  "place": "Abuja",
+  "body": "Patricia Etteh, the first woman to be Speaker of the House of Representatives, resigned with her deputy after a House panel found she had broken its rules over ₦628 million in contracts for renovating official homes and buying cars.",
+  "sources": [
+   "ettehsr",
+   "ettehvoa"
+  ]
+ },
+ {
+  "key": "ng-2010-doctrine-necessity",
+  "date": "2010-02-09",
+  "title": "Jonathan becomes acting president",
+  "category": "politics",
+  "subjects": [
+   "politics",
+   "big-news"
+  ],
+  "place": "Abuja",
+  "body": "With President Yar'Adua in hospital abroad since November, the National Assembly invoked the 'doctrine of necessity' to make Vice President Goodluck Jonathan acting president.",
+  "sources": [
+   "necessitydt",
+   "necessitycable"
+  ]
+ },
+ {
+  "key": "ng-2012-occupy",
+  "date": "2012-01-09",
+  "title": "Nationwide strike over fuel subsidy removal",
+  "category": "news",
+  "subjects": [
+   "economy",
+   "politics",
+   "big-news"
+  ],
+  "place": null,
+  "body": "After the fuel subsidy was removed on 1 January, more than doubling the petrol price, unions began a general strike as Occupy Nigeria protests spread. It ended on 16 January when the subsidy was partly restored.",
+  "sources": [
+   "occupywiki",
+   "occupyswat"
+  ]
+ },
+ {
+  "key": "ng-2012-ibori",
+  "date": "2012-04-17",
+  "title": "Ex-governor James Ibori is jailed in London",
+  "category": "news",
+  "subjects": [
+   "politics",
+   "economy"
+  ],
+  "place": "London",
+  "body": "James Ibori, governor of Delta State from 1999 to 2007, was sentenced to 13 years at Southwark Crown Court after pleading guilty to fraud and money laundering.",
+  "sources": [
+   "iborigov",
+   "iborihrw"
+  ]
+ },
+ {
+  "key": "ng-2014-sanusi",
+  "date": "2014-02-20",
+  "title": "Jonathan suspends central bank governor Sanusi",
+  "category": "politics",
+  "subjects": [
+   "economy",
+   "politics"
+  ],
+  "place": "Abuja",
+  "body": "President Jonathan suspended Lamido Sanusi, citing \"financial recklessness and misconduct\", weeks after Sanusi told the Senate that about $20 billion in oil revenue had not been paid into the federation account.",
+  "sources": [
+   "sanusivoa",
+   "sanusigv"
+  ]
+ },
+ {
+  "key": "ng-2015-dasuki",
+  "date": "2015-12-01",
+  "title": "Ex-security adviser Sambo Dasuki is arrested",
+  "category": "news",
+  "subjects": [
+   "politics",
+   "security"
+  ],
+  "place": "Abuja",
+  "body": "The DSS arrested Sambo Dasuki, national security adviser under President Jonathan, over alleged fraud in arms procurement funds, the case known as the $2 billion arms deal.",
+  "sources": [
+   "dasukiwiki",
+   "dasukiaa"
+  ]
+ },
+ {
+  "key": "ng-2023-emefiele",
+  "date": "2023-06-09",
+  "title": "Tinubu suspends CBN governor Emefiele",
+  "category": "politics",
+  "subjects": [
+   "economy",
+   "politics"
+  ],
+  "place": "Abuja",
+  "body": "President Tinubu suspended Godwin Emefiele as Governor of the Central Bank, citing an investigation of his office and planned financial-sector reforms.",
+  "sources": [
+   "emefielenm",
+   "emefieleicir"
+  ]
+ },
+ {
+  "key": "ng-2023-pid",
+  "date": "2023-10-23",
+  "title": "London court sets aside the $11 billion P&ID award",
+  "category": "news",
+  "subjects": [
+   "economy",
+   "big-news"
+  ],
+  "place": "London",
+  "body": "The English Commercial Court set aside an arbitration award against Nigeria that had grown with interest to over $11 billion, finding it had been obtained by fraud.",
+  "sources": [
+   "pidph",
+   "pidmishcon"
+  ]
+ },
+ {
+  "key": "ng-2023-supreme-court",
+  "date": "2023-10-26",
+  "title": "Supreme Court upholds Tinubu's election",
+  "category": "politics",
+  "subjects": [
+   "politics",
+   "big-news"
+  ],
+  "place": "Abuja",
+  "body": "The Supreme Court dismissed the appeals of Atiku Abubakar and Peter Obi and affirmed Bola Tinubu's victory in the February 2023 presidential election.",
+  "sources": [
+   "scaj23",
+   "scctv23"
+  ]
+ },
+ {
+  "key": "ng-2024-betta-edu",
+  "date": "2024-01-08",
+  "title": "Minister Betta Edu is suspended",
+  "category": "politics",
+  "subjects": [
+   "politics"
+  ],
+  "place": "Abuja",
+  "body": "President Tinubu suspended Betta Edu, Minister of Humanitarian Affairs and Poverty Alleviation, over an alleged ₦585 million funds scandal. She was formally removed later in 2024.",
+  "sources": [
+   "edubd",
+   "eduicir"
+  ]
+ },
+ {
+  "key": "ng-2024-endbadgovernance",
+  "date": "2024-08-01",
+  "title": "#EndBadGovernance protests begin",
+  "category": "news",
+  "subjects": [
+   "politics",
+   "economy",
+   "security"
+  ],
+  "place": null,
+  "body": "Nationwide protests over hardship and governance ran from 1 to 10 August. Amnesty International said police killed at least 24 people in six northern states.",
+  "sources": [
+   "endbadai",
+   "endbadaa"
+  ]
+ },
+ {
+  "key": "ng-2025-rivers-emergency",
+  "date": "2025-03-18",
+  "title": "State of emergency in Rivers State",
+  "category": "government",
+  "subjects": [
+   "politics"
+  ],
+  "place": "Port Harcourt",
+  "body": "President Tinubu declared a state of emergency in Rivers State, suspending Governor Siminalayi Fubara, his deputy and the House of Assembly for six months and appointing a sole administrator.",
+  "sources": [
+   "riversicir",
+   "riversldr"
+  ]
+ },
+ {
+  "key": "ng-2025-rivers-ends",
+  "date": "2025-09-17",
+  "title": "Rivers emergency rule ends",
+  "category": "government",
+  "subjects": [
+   "politics"
+  ],
+  "place": "Port Harcourt",
+  "body": "President Tinubu announced the end of emergency rule in Rivers State, with elected government resuming on 18 September.",
+  "sources": [
+   "riversend"
+  ]
  }
 ]

@@ -1,8 +1,9 @@
+import { HISTORY_TIMELINES } from './historyData';
 import { SAMPLE_HISTORY } from './sampleHistory';
 import { byDate, headlineOrder, matchEntry, safeSearch, type EntryFilter } from './historyFilter';
 import { useStore } from './store';
 import { supabase } from './supabase';
-import type { HistoryEntry, Source } from './types';
+import type { HistoryEntry, HistoryTimeline, Source } from './types';
 
 const cloud = () => (useStore.getState().mode === 'cloud' && supabase ? supabase : null);
 const friendly = (e: { message: string }) => new Error(e.message.replace(/^.*?ERROR:\s*/, ''));
@@ -19,6 +20,7 @@ export async function listEntries(f: EntryFilter = {}, limit = 200): Promise<His
   if (f.month) q = q.eq('month', f.month);
   if (f.day) q = q.eq('day', f.day);
   if (f.featured) q = q.eq('featured', true);
+  if (f.timeline) q = q.contains('timelines', [f.timeline]);
   const s = f.q ? safeSearch(f.q) : '';
   if (s) q = q.or(`title.ilike.%${s}%,body.ilike.%${s}%,place.ilike.%${s}%`);
   const { data, error } = await q.order('year').order('month').order('day').limit(limit);
@@ -36,6 +38,31 @@ export async function getEntry(id: string): Promise<HistoryEntry | null> {
 
 /** Entries on this day of the year, the headline first (see headlineOrder). */
 export const onThisDay = async (month: number, day: number) => headlineOrder(await listEntries({ month, day }));
+
+export interface TimelineSummary extends HistoryTimeline { count: number }
+
+/** The named timelines, in order, each with how many approved entries it holds. */
+export async function listTimelines(): Promise<TimelineSummary[]> {
+  const sb = cloud();
+  if (!sb) return HISTORY_TIMELINES.map((t) => ({ ...t, count: SAMPLE_HISTORY.filter((e) => matchEntry(e, { timeline: t.id })).length }));
+  const [tl, rows] = await Promise.all([
+    sb.from('history_timelines').select('*').order('sort'),
+    sb.from('history_entries').select('timelines').eq('status', 'approved').neq('timelines', '{}'),
+  ]);
+  if (tl.error) throw friendly(tl.error);
+  const counts: Record<string, number> = {};
+  for (const r of (rows.data ?? []) as { timelines: string[] }[]) for (const id of r.timelines ?? []) counts[id] = (counts[id] ?? 0) + 1;
+  return (tl.data as HistoryTimeline[]).map((t) => ({ ...t, count: counts[t.id] ?? 0 }));
+}
+
+export async function getTimeline(id: string): Promise<{ timeline: HistoryTimeline | null; entries: HistoryEntry[] }> {
+  const sb = cloud();
+  const [timeline, entries] = await Promise.all([
+    sb ? sb.from('history_timelines').select('*').eq('id', id).maybeSingle().then((r) => r.data as HistoryTimeline | null) : Promise.resolve(HISTORY_TIMELINES.find((t) => t.id === id) ?? null),
+    listEntries({ timeline: id }),
+  ]);
+  return { timeline, entries };
+}
 
 export async function categoryCounts(): Promise<Record<string, number>> {
   const sb = cloud();
