@@ -5,7 +5,8 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import Svg, { Path } from 'react-native-svg';
 import { Button, Card, Empty, Icon, Row, T, useWide } from '../../../components/ui';
 import { lifespan } from '../../../lib/dates';
-import { fullName, initials } from '../../../lib/family';
+import { fullName } from '../../../lib/family';
+import { PersonAvatar } from '../../../components/media';
 import { canEdit, usePeople, useRels, useStore } from '../../../lib/store';
 import { layoutTree } from '../../../lib/treeLayout';
 import { color, font } from '../../../theme';
@@ -55,10 +56,10 @@ export default function TreeScreen() {
               return (
                 <Pressable key={n.id} accessibilityRole="button" accessibilityLabel={`${fullName(p)}${p.birth_date ? ', ' + lifespan(p.birth_date, p.death_date, p.is_living) : ''}`}
                   onPress={() => setSelected(on ? null : n.id)}
-                  style={{ position: 'absolute', left: n.x - 54, top: n.y - R, width: 108, alignItems: 'center' }}>
-                  <View style={{ width: R * 2, height: R * 2, borderRadius: R, alignItems: 'center', justifyContent: 'center',
-                    backgroundColor: p.is_living ? color.emerald : color.bronze, borderWidth: on || me ? 3 : 0, borderColor: on ? color.slate : color.bronzeTint }}>
-                    <Text style={{ color: color.white, fontFamily: font.semibold, fontSize: 16 }}>{initials(p)}</Text>
+                  style={{ position: 'absolute', left: n.x - 54, top: n.y - R - 3, width: 108, alignItems: 'center' }}>
+                  <View style={{ width: R * 2 + 6, height: R * 2 + 6, borderRadius: R + 3, alignItems: 'center', justifyContent: 'center',
+                    borderWidth: 3, borderColor: on ? color.slate : me ? color.bronze : 'transparent' }}>
+                    <PersonAvatar person={p} size={R * 2} />
                   </View>
                   <Text numberOfLines={1} style={{ fontFamily: font.semibold, fontSize: 13, color: color.slate, marginTop: 6, maxWidth: 108 }}>{p.given_name || 'Unnamed'}</Text>
                   <Text numberOfLines={1} style={{ fontFamily: font.regular, fontSize: 11, color: color.muted }}>{lifespan(p.birth_date, p.death_date, p.is_living) || (me ? 'You' : ' ')}</Text>

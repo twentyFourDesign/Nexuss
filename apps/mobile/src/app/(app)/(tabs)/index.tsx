@@ -34,6 +34,9 @@ export default function Home() {
         break;
       }
     }
+    if (role === 'owner' && useStore.getState().mode === 'cloud' && useStore.getState().members.length < 2) {
+      steps.push({ title: 'Invite your family', sub: 'Parents and cousins can add what they know', go: () => router.push('/circle') });
+    }
     if (!records.length) steps.push({ title: 'Write your first story', sub: 'A memory, in your own words', go: () => router.push({ pathname: '/record/edit', params: { kind: 'story' } }) });
     const unlinked = me ? people.filter((p) => !connected(me.id, rels).has(p.id)) : [];
     if (unlinked.length) steps.push({ title: `Link ${unlinked.length} ${unlinked.length === 1 ? 'person' : 'people'} to the tree`, sub: 'They are in your archive but not connected to anyone', go: () => router.push(`/person/${unlinked[0].id}`) });

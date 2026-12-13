@@ -2,20 +2,22 @@ import { router } from 'expo-router';
 import { useState } from 'react';
 import { View } from 'react-native';
 import { RecordCard } from '../../../components/RecordCard';
-import { Avatar, Button, Card, Chips, Empty, Field, Header, ListRow, Screen, T } from '../../../components/ui';
+import { PersonAvatar } from '../../../components/media';
+import { Button, Card, Chips, Empty, Field, Header, ListRow, Screen, T } from '../../../components/ui';
 import { dateSortKey, lifespan } from '../../../lib/dates';
-import { fullName, initials } from '../../../lib/family';
+import { fullName } from '../../../lib/family';
 import { canEdit, usePeople, useRecords, useStore } from '../../../lib/store';
 import type { RecordKind } from '../../../lib/types';
 
-type Filter = 'all' | RecordKind | 'people';
+type Filter = 'all' | RecordKind | 'people' | 'photos';
 
 export default function Archive() {
   const { people: byId, role } = useStore();
   const records = useRecords();
   const people = usePeople();
   const [q, setQ] = useState('');
-  const [f, setF] = useState<Filter>('all');
+  const [f, setFilter] = useState<Filter>('all');
+  const setF = (v: Filter) => (v === 'photos' ? router.push('/gallery') : setFilter(v));
   const needle = q.trim().toLowerCase();
 
   const recs = records
@@ -32,14 +34,14 @@ export default function Archive() {
       <Field label="Search" value={q} onChangeText={setQ} placeholder="Names, places, words in a story" returnKeyType="search" />
       <Chips value={f} onChange={setF} options={[
         { value: 'all', label: 'All records' }, { value: 'story', label: 'Stories' }, { value: 'milestone', label: 'Milestones' },
-        { value: 'document', label: 'Documents' }, { value: 'people', label: `People (${people.length})` },
+        { value: 'document', label: 'Documents' }, { value: 'people', label: `People (${people.length})` }, { value: 'photos', label: 'Photos' },
       ]} />
       {f === 'people' ? (
         ppl.length ? (
           <Card style={{ paddingVertical: 4 }}>
             {ppl.map((p) => (
               <ListRow key={p.id} title={fullName(p)} sub={[lifespan(p.birth_date, p.death_date, p.is_living), p.birth_place].filter(Boolean).join(' · ')}
-                onPress={() => router.push(`/person/${p.id}`)} right={<Avatar label={initials(p)} size={32} tone={p.is_living ? 'emerald' : 'bronze'} />} />
+                onPress={() => router.push(`/person/${p.id}`)} right={<PersonAvatar person={p} size={32} />} />
             ))}
           </Card>
         ) : <Empty icon="search" title="No one found" body="Try another spelling, or search by town." />

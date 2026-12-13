@@ -25,6 +25,7 @@ export default function Add() {
             <ListRow icon="user" title="A relative" sub="Add a parent, child, partner or sibling" onPress={() => go(() => router.push(selfId ? `/person/${selfId}?add=1` : '/person/edit'))} />
             <ListRow icon="edit" title="A story" sub="A memory, in your own words" onPress={() => go(() => router.push({ pathname: '/record/edit', params: { kind: 'story' } }))} />
             <ListRow icon="flag" title="A milestone" sub="A birth, wedding, move or other event" onPress={() => go(() => router.push({ pathname: '/record/edit', params: { kind: 'milestone' } }))} />
+            <ListRow icon="image" title="A photo" sub="Old photos, then tag who is in them" onPress={() => go(() => router.push('/gallery'))} />
             <ListRow icon="file" title="A document" sub="Describe a certificate, letter or record you keep" onPress={() => go(() => router.push({ pathname: '/record/edit', params: { kind: 'document' } }))} />
           </View>
         ) : (

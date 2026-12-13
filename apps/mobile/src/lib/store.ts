@@ -4,7 +4,7 @@ import { create } from 'zustand';
 import { createJSONStorage, persist } from 'zustand/middleware';
 import { demoFamily } from './demo';
 import { enqueue } from './syncCore';
-import type { Change, FamilyRecord, Person, RelKind, Relationship, Role, TableName, TreeMember } from './types';
+import type { Change, FamilyRecord, Media, Person, RelKind, Relationship, Role, TableName, TreeMember, TreeSummary, Upload } from './types';
 
 export const newId = () => randomUUID();
 const now = () => new Date().toISOString();
@@ -25,6 +25,12 @@ interface State {
   people: Record<string, Person>;
   relationships: Record<string, Relationship>;
   records: Record<string, FamilyRecord>;
+  media: Record<string, Media>;
+  /** Files kept on this device, by media id. */
+  localFiles: Record<string, string>;
+  uploads: Upload[];
+  trees: TreeSummary[];
+  selfSkipped: boolean;
   outbox: Change[];
   lastPulledAt: string | null;
   syncStatus: SyncStatus;
@@ -46,12 +52,17 @@ interface Actions {
   unlink(relId: string): void;
   saveRecord(r: Partial<FamilyRecord> & { id?: string }): FamilyRecord;
   deleteRecord(id: string): void;
+  saveMedia(m: Partial<Media> & { id?: string }): Media;
+  deleteMedia(id: string): void;
+  queueUpload(u: Omit<Upload, 'attempts'>): void;
+  skipSelf(): void;
   _patch(p: Partial<State>): void;
 }
 
 const empty: Omit<State, 'hydrated'> = {
   mode: null, userId: null, email: null, treeId: null, treeName: 'My family', role: 'owner', selfId: null, focusId: null,
-  members: [], people: {}, relationships: {}, records: {}, outbox: [], lastPulledAt: null,
+  members: [], people: {}, relationships: {}, records: {}, media: {}, localFiles: {}, uploads: [], trees: [], selfSkipped: false,
+  outbox: [], lastPulledAt: null,
   syncStatus: 'idle', syncError: null, lastSyncedAt: null,
 };
 
@@ -63,7 +74,7 @@ export const useStore = create<State & Actions>()(
   persist(
     (set, get) => {
       /** Applies a row locally and queues it for the server (cloud mode only). */
-      const put = <T extends Person | Relationship | FamilyRecord>(table: TableName, row: T) => {
+      const put = <T extends Person | Relationship | FamilyRecord | Media>(table: TableName, row: T) => {
         const s = get();
         const patch = { [table]: { ...s[table], [row.id]: row } } as Partial<State>;
         if (s.mode === 'cloud') patch.outbox = enqueue(s.outbox, table, row, newId(), now());
@@ -84,7 +95,7 @@ export const useStore = create<State & Actions>()(
             ...empty, mode: 'demo', userId: 'demo', treeId, treeName: 'Okafor family (sample)', role: 'owner',
             selfId: fam.selfId, focusId: fam.selfId,
             people: byId(fam.people), relationships: byId(fam.relationships), records: byId(fam.records),
-            members: [{ tree_id: treeId, user_id: 'demo', role: 'owner', display_name: 'You' }],
+            members: [{ tree_id: treeId, user_id: 'demo', role: 'owner', display_name: 'Adaeze Okafor' }],
           });
         },
         startCloud(userId, email) {
@@ -95,7 +106,9 @@ export const useStore = create<State & Actions>()(
         },
         setTree(treeId, name, role) {
           const s = get();
-          if (s.treeId && s.treeId !== treeId) set({ people: {}, relationships: {}, records: {}, outbox: [], lastPulledAt: null, selfId: null, focusId: null });
+          if (s.treeId && s.treeId !== treeId) {
+            set({ people: {}, relationships: {}, records: {}, media: {}, outbox: [], uploads: [], lastPulledAt: null, selfId: null, focusId: null, selfSkipped: false, members: [] });
+          }
           set({ treeId, treeName: name, role });
         },
         reset() { set({ ...empty }); },
@@ -146,6 +159,30 @@ export const useStore = create<State & Actions>()(
           const r = get().records[id];
           if (r) put('records', { ...r, deleted_at: now(), updated_at: now() });
         },
+        saveMedia(m) {
+          const s = get();
+          const prev = m.id ? s.media[m.id] : undefined;
+          const row: Media = {
+            kind: 'photo', storage_path: '', mime_type: null, width: null, height: null, duration_ms: null, size_bytes: null,
+            caption: null, taken_date: null, language: null, person_ids: [], record_id: null, deleted_at: null,
+            ...prev, ...m, id: m.id ?? newId(), tree_id: s.treeId!, ...stamp(), created_by: prev?.created_by ?? s.userId,
+          };
+          return put('media', row);
+        },
+        deleteMedia(id) {
+          const s = get();
+          const m = s.media[id];
+          if (!m) return;
+          for (const p of Object.values(s.people)) if (p.photo_media_id === id) get().savePerson({ id: p.id, photo_media_id: null });
+          put('media', { ...m, deleted_at: now(), updated_at: now() });
+        },
+        queueUpload(u) {
+          const s = get();
+          set({ localFiles: { ...s.localFiles, [u.mediaId]: u.uri } });
+          if (s.mode === 'cloud') set({ uploads: [...get().uploads.filter((x) => x.mediaId !== u.mediaId), { ...u, attempts: 0 }] });
+          onChange();
+        },
+        skipSelf() { set({ selfSkipped: true }); },
         _patch(p) { set(p); },
       };
     },
@@ -163,4 +200,5 @@ const alive = <T extends { deleted_at: string | null }>(m: Record<string, T>) =>
 export const usePeople = () => alive(useStore((s) => s.people));
 export const useRels = () => alive(useStore((s) => s.relationships));
 export const useRecords = () => alive(useStore((s) => s.records));
+export const useMedia = () => alive(useStore((s) => s.media));
 export const canEdit = (role: Role) => role === 'owner' || role === 'editor';

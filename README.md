@@ -18,7 +18,18 @@ This repository holds the app (iOS, Android and web from one codebase) and its S
 | Desktop | On wide screens (900 px and up, mainly the web app) a sidebar replaces the bottom tabs. |
 | Demo mode | "Explore a sample family" works without an account or a backend. |
 
-Not in this milestone (planned next): inviting relatives to the family circle, photos and media, public Timeline, Country history, Memorable Dates, hints, oral history recording, store and payments, organizations.
+### Milestone 2: family circle and photos
+
+| Area | What works |
+| --- | --- |
+| Invites | Owners make an 8-character code (edit or view only, one use, 14 days) and share it by WhatsApp or SMS. Relatives enter it under "Join a family tree". |
+| Roles | Owner, editor, viewer. Owners change roles and remove members; members can leave. A tree always keeps at least one owner. |
+| This is me | After joining, a relative finds themselves in the tree and claims that person, or adds themselves. |
+| Several trees | Someone in more than one family tree switches between them under You. |
+| Photos | Choose or take a photo, caption it, date it and tag who is in it. Set a profile photo. Attach photos to stories and documents. A gallery for the whole family. |
+| Offline photos | Photos are copied into the app first and uploaded when online; the app shows how many are waiting. On the web, photos need a connection. |
+
+Files are stored in a private Supabase Storage bucket, `media`, under `<tree id>/<media id>.<ext>`. Only members of that tree can open them, through links that expire after an hour.
 
 ## Layout
 
@@ -61,7 +72,7 @@ npx expo lint
 npm run build:web       # web build into apps/mobile/dist
 
 cd ../..
-npm install && npm run test:db   # database access rules
+npm install && npm run test:db   # database access rules (one file per milestone)
 ```
 
 ## How sync works
