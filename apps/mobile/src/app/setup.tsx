@@ -77,9 +77,14 @@ export default function Setup() {
           <Chips label="Sex" value={sex} onChange={setSex} options={[{ value: 'female', label: 'Female' }, { value: 'male', label: 'Male' }, { value: 'unknown', label: 'Prefer not to say' }]} />
           <DateField label="Date of birth (optional)" value={null} onChange={setBirth} error={err.birth} />
           {mode === 'cloud' ? (
-            <Pressable accessibilityRole="button" onPress={() => router.push('/join')} style={{ minHeight: 48, justifyContent: 'center', marginTop: 8 }}>
-              <T v="h3" style={{ color: color.emerald }}>A relative sent me an invite code</T>
-            </Pressable>
+            <View>
+              <Pressable accessibilityRole="button" onPress={() => router.push('/join')} style={{ minHeight: 48, justifyContent: 'center', marginTop: 8 }}>
+                <T v="h3" style={{ color: color.emerald }}>A relative sent me an invite code</T>
+              </Pressable>
+              <Pressable accessibilityRole="button" onPress={() => { skipSelf(); router.replace('/orgs/new'); }} style={{ minHeight: 48, justifyContent: 'center' }}>
+                <T v="h3" style={{ color: color.emerald }}>{"I'm setting up a page for an organization"}</T>
+              </Pressable>
+            </View>
           ) : null}
         </View>
       )}

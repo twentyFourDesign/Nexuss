@@ -73,7 +73,22 @@ All prices and delivery fees are placeholders in `supabase/migrations/2026121600
 3. In the Paystack dashboard, set the webhook URL to `https://<project>.supabase.co/functions/v1/paystack-webhook`.
 4. Use test keys first. Switch to live keys only after a test payment shows as paid in the app.
 
+### Milestone 6: organization accounts
+
+| Area | What works |
+| --- | --- |
+| Types | Corporate, Social (clubs, associations, alumni, age grades), NGO and Government. Anyone signed in can create a page. |
+| Verification | Corporate: CAC RC number and certificate. NGO: CAC trustees number and certificate. Government: an official .gov.ng email. Social: a letter and two officers. Documents go to a private bucket only the owner and admins can open. Admins verify, ask for more or decline with a note. Changing the name or legal details of a verified page sends it back for checking. |
+| Public page | Verified pages are public, with the organization's history as a timeline, followers and a Follow button. Unverified pages are visible only to their team. |
+| Posts | Memorable dates, milestones and announcements. Contributors write drafts; editors and owners publish. A published memorable date can be suggested to Memorable Dates, where it goes through normal admin review, credited to the organization. |
+| Team | Owner, editor, contributor; team codes like family invites; an organization always keeps an owner. |
+| Privacy | Organizations are never members of a family tree, so they cannot see any. Who follows an organization is private. |
+
 Files are stored in a private Supabase Storage bucket, `media`, under `<tree id>/<media id>.<ext>`. Only members of that tree can open them, through links that expire after an hour.
+
+## Status
+
+All six milestones are built. Before launch: connect Supabase and Paystack (below), check the sample history entries against sources, set real prices, and test on real phones with `npx expo run:ios` / `run:android` or an EAS development build.
 
 ## Layout
 

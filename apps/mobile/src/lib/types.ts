@@ -123,6 +123,7 @@ export interface HistoryEntry {
   submitted_by: string | null;
   published_at: string | null;
   created_at: string;
+  org_id?: string | null;
 }
 
 export interface PublicPost {

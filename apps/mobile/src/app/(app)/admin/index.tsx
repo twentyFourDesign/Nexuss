@@ -5,12 +5,14 @@ import { EntryCard, LoadState, useLoad } from '../../../components/history';
 import { Banner, Button, Card, Chips, Empty, Header, Row, Screen, T } from '../../../components/ui';
 import { openReports, resolveReport, reviewQueue, type Report } from '../../../lib/history';
 import { useStore } from '../../../lib/store';
+import { pendingOrgs, typeLabel } from '../../../lib/orgs';
+import { OrgMark } from '../../../components/orgs';
 
 /** Nexuss admins: entries waiting for review, and reports from users. */
 export default function Admin() {
   const isAdmin = useStore((s) => s.isAdmin);
-  const [tab, setTab] = useState<'queue' | 'reports'>('queue');
-  const { data, error, loading, reload } = useLoad(async () => ({ queue: await reviewQueue(), reports: await openReports() }));
+  const [tab, setTab] = useState<'queue' | 'reports' | 'orgs'>('queue');
+  const { data, error, loading, reload } = useLoad(async () => ({ queue: await reviewQueue(), reports: await openReports(), orgs: await pendingOrgs() }));
   const [err, setErr] = useState<string | null>(null);
 
   if (!isAdmin) return <Screen><Empty icon="lock" title="Admins only" body="This area is for Nexuss editors who review history entries." /></Screen>;
@@ -20,10 +22,16 @@ export default function Admin() {
   return (
     <Screen>
       <Header back="Back" title="Review queue" sub="Nothing goes public until an admin approves it." right={<Button title="Post an entry" icon="plus" small onPress={() => router.push('/history/submit')} style={{ paddingHorizontal: 14 }} />} />
-      <Chips value={tab} onChange={setTab} options={[{ value: 'queue', label: `Pending ${data?.queue.length ?? ''}` }, { value: 'reports', label: `Reports ${data?.reports.length ?? ''}` }]} />
+      <Chips value={tab} onChange={setTab} options={[{ value: 'queue', label: `Pending ${data?.queue.length ?? ''}` }, { value: 'reports', label: `Reports ${data?.reports.length ?? ''}` }, { value: 'orgs', label: `Organizations ${data?.orgs.length ?? ''}` }]} />
       {err ? <Banner tone="red"><T v="body">{err}</T></Banner> : null}
       <LoadState loading={loading} error={error} empty={!data}>
-        {tab === 'queue' ? (
+        {tab === 'orgs' ? (
+          data?.orgs.length ? data.orgs.map((o) => (
+            <Card key={o.id} onPress={() => router.push(`/admin/org/${o.id}`)} style={{ marginBottom: 10 }} accessibilityLabel={o.name}>
+              <Row gap={12}><OrgMark org={o} size={44} /><View style={{ flex: 1 }}><T v="h3">{o.name}</T><T v="caption">{typeLabel(o.type)} · waiting since {new Date(o.created_at).toLocaleDateString()}</T></View></Row>
+            </Card>
+          )) : <Empty icon="bank" title="No organizations waiting" body="Verification requests appear here." />
+        ) : tab === 'queue' ? (
           data?.queue.length ? data.queue.map((e) => (
             <View key={e.id}>
               <T v="caption" style={{ marginBottom: 4 }}>Waiting since {new Date(e.created_at).toLocaleDateString()} · {e.sources.length} {e.sources.length === 1 ? 'source' : 'sources'}</T>
